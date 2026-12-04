@@ -15,7 +15,12 @@ jitter and 5° yaw jitter). [Instructor grader](https://github.com/MohismLab/mas
 | 1,000 | 8/40 | 3.46875 | 0.29375 | 13 | 0 | 0 | [JSON](milestone-1000/kicking.json) · [CSV](milestone-1000/kicking.csv) |
 | 2,000 | 8/40 | 3.46875 | 0.29375 | 13 | 0 | 0 | [JSON](milestone-2000/kicking.json) · [CSV](milestone-2000/kicking.csv) |
 | 3,000 | 8/40 | 3.59375 | 0.31875 | 14 | 1 | 2,739 | [JSON](milestone-3000/kicking.json) · [CSV](milestone-3000/kicking.csv) |
+| 4,000 | 8/40 | 3.59375 | 0.31875 | 14 | 1 | 2,739 | [JSON](milestone-4000/kicking.json) · [CSV](milestone-4000/kicking.csv) |
 
 Round 0 denotes the instructor's starting policy. The public reports use
 `best.pt` in place of the workstation path and retain the checkpoint SHA-256,
 per-episode results, and scores.
+
+A PyTorch rollout worker exited at round 3,992. Training resumed from the
+round-3,975 checkpoint with the same settings and completed the round-4,000
+assessment.
