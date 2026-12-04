@@ -10,10 +10,11 @@ selected so far by the separate 22-episode validation. The 40 course episodes
 use fixed seeds 20261103–20261142 and perturbed default resets (5 cm position
 jitter and 5° yaw jitter). [Instructor grader](https://github.com/MohismLab/master_project_q1_robot_soccer/tree/a16664cc2ff785dac42943b9ce3b55958f51cd3d)
 
-| Round | Goals | Score / 15 | Mean progress (0–1) | Falls | Accepted Actor updates | Selected at round | Reports |
+| Round | Verified successes | Score / 15 | Mean progress (0–1) | Falls | Accepted Actor updates | Selected at round | Reports |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | 1,000 | 8/40 | 3.46875 | 0.29375 | 13 | 0 | 0 | [JSON](milestone-1000/kicking.json) · [CSV](milestone-1000/kicking.csv) |
 | 2,000 | 8/40 | 3.46875 | 0.29375 | 13 | 0 | 0 | [JSON](milestone-2000/kicking.json) · [CSV](milestone-2000/kicking.csv) |
+| 3,000 | 8/40 | 3.59375 | 0.31875 | 14 | 1 | 2,739 | [JSON](milestone-3000/kicking.json) · [CSV](milestone-3000/kicking.csv) |
 
 Round 0 denotes the instructor's starting policy. The public reports use
 `best.pt` in place of the workstation path and retain the checkpoint SHA-256,
