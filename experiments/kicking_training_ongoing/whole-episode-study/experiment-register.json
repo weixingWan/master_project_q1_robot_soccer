@@ -1908,6 +1908,22 @@
   },
   "instructor_episode_code_on_independent_starts": {
     "9274800-24": {
+      "portable-gated": {
+        "n": 24,
+        "goals": 8,
+        "contacts": 11,
+        "falls": 6,
+        "effective": 11,
+        "score": 5.46875
+      },
+      "portable-gated-search": {
+        "n": 24,
+        "goals": 0,
+        "contacts": 1,
+        "falls": 3,
+        "effective": 1,
+        "score": 0.15625
+      },
       "teacher": {
         "n": 24,
         "goals": 3,

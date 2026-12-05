@@ -1,0 +1,34 @@
+{
+  "arms": {
+    "incumbent": [
+      0,
+      0
+    ],
+    "shorter": [
+      -0.24,
+      0
+    ],
+    "longer": [
+      0.24,
+      0
+    ],
+    "left": [
+      0,
+      0.12
+    ],
+    "right": [
+      0,
+      -0.12
+    ],
+    "long-left": [
+      0.24,
+      0.12
+    ],
+    "long-right": [
+      0.24,
+      -0.12
+    ]
+  },
+  "control_sha256": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "procedure": "Whole-episode goal ranking on six hash-training starts. Confirm the winner against control on twelve independent 0.8 m starts. Check 24 fresh layouts if confirmed. More goals and at most one extra fall versus control at each stage. No public assessment episodes."
+}

@@ -1,0 +1,717 @@
+{
+  "train_screen": {
+    "drive-through": {
+      "n": 15,
+      "upright_goals": 3,
+      "contacts": 9,
+      "falls": 0,
+      "terminal_counts": {
+        "timeout": 5,
+        "goal": 3,
+        "out": 7
+      },
+      "groups": {
+        "distance": {
+          "0.4": {
+            "n": 6,
+            "upright_goals": 3,
+            "contacts": 4,
+            "falls": 0,
+            "terminal_counts": {
+              "goal": 3,
+              "timeout": 2,
+              "out": 1
+            }
+          },
+          "0.8": {
+            "n": 6,
+            "upright_goals": 0,
+            "contacts": 2,
+            "falls": 0,
+            "terminal_counts": {
+              "timeout": 3,
+              "out": 3
+            }
+          },
+          "1.5": {
+            "n": 3,
+            "upright_goals": 0,
+            "contacts": 3,
+            "falls": 0,
+            "terminal_counts": {
+              "out": 3
+            }
+          }
+        },
+        "heading_degrees": {
+          "-60.0": {
+            "n": 6,
+            "upright_goals": 0,
+            "contacts": 2,
+            "falls": 0,
+            "terminal_counts": {
+              "timeout": 4,
+              "out": 2
+            }
+          },
+          "0.0": {
+            "n": 4,
+            "upright_goals": 2,
+            "contacts": 4,
+            "falls": 0,
+            "terminal_counts": {
+              "goal": 2,
+              "out": 2
+            }
+          },
+          "60.0": {
+            "n": 5,
+            "upright_goals": 1,
+            "contacts": 3,
+            "falls": 0,
+            "terminal_counts": {
+              "out": 3,
+              "timeout": 1,
+              "goal": 1
+            }
+          }
+        }
+      },
+      "matched_settle": {
+        "matched": 15,
+        "control": {
+          "n": 15,
+          "upright_goals": 4,
+          "contacts": 8,
+          "falls": 1,
+          "terminal_counts": {
+            "timeout": 5,
+            "goal": 5,
+            "out": 4,
+            "fall": 1
+          }
+        },
+        "candidate": {
+          "n": 15,
+          "upright_goals": 3,
+          "contacts": 9,
+          "falls": 0,
+          "terminal_counts": {
+            "timeout": 5,
+            "goal": 3,
+            "out": 7
+          }
+        },
+        "rescued": 1,
+        "lost": 2,
+        "paired_exact_two_sided_p": 1.0
+      }
+    },
+    "early-runup": {
+      "n": 24,
+      "upright_goals": 12,
+      "contacts": 20,
+      "falls": 2,
+      "terminal_counts": {
+        "out": 8,
+        "goal": 12,
+        "fall": 2,
+        "timeout": 2
+      },
+      "groups": {
+        "distance": {
+          "0.4": {
+            "n": 6,
+            "upright_goals": 4,
+            "contacts": 5,
+            "falls": 0,
+            "terminal_counts": {
+              "goal": 4,
+              "timeout": 1,
+              "out": 1
+            }
+          },
+          "0.8": {
+            "n": 6,
+            "upright_goals": 1,
+            "contacts": 4,
+            "falls": 2,
+            "terminal_counts": {
+              "out": 3,
+              "fall": 2,
+              "goal": 1
+            }
+          },
+          "1.5": {
+            "n": 6,
+            "upright_goals": 1,
+            "contacts": 5,
+            "falls": 0,
+            "terminal_counts": {
+              "out": 4,
+              "timeout": 1,
+              "goal": 1
+            }
+          },
+          "3.0": {
+            "n": 6,
+            "upright_goals": 6,
+            "contacts": 6,
+            "falls": 0,
+            "terminal_counts": {
+              "goal": 6
+            }
+          }
+        },
+        "heading_degrees": {
+          "-60.0": {
+            "n": 8,
+            "upright_goals": 3,
+            "contacts": 6,
+            "falls": 1,
+            "terminal_counts": {
+              "out": 3,
+              "goal": 3,
+              "fall": 1,
+              "timeout": 1
+            }
+          },
+          "0.0": {
+            "n": 8,
+            "upright_goals": 5,
+            "contacts": 7,
+            "falls": 1,
+            "terminal_counts": {
+              "goal": 5,
+              "out": 2,
+              "fall": 1
+            }
+          },
+          "60.0": {
+            "n": 8,
+            "upright_goals": 4,
+            "contacts": 7,
+            "falls": 0,
+            "terminal_counts": {
+              "goal": 4,
+              "timeout": 1,
+              "out": 3
+            }
+          }
+        }
+      },
+      "matched_settle": {
+        "matched": 24,
+        "control": {
+          "n": 24,
+          "upright_goals": 10,
+          "contacts": 14,
+          "falls": 1,
+          "terminal_counts": {
+            "timeout": 8,
+            "goal": 11,
+            "out": 4,
+            "fall": 1
+          }
+        },
+        "candidate": {
+          "n": 24,
+          "upright_goals": 12,
+          "contacts": 20,
+          "falls": 2,
+          "terminal_counts": {
+            "goal": 12,
+            "timeout": 2,
+            "fall": 2,
+            "out": 8
+          }
+        },
+        "rescued": 4,
+        "lost": 2,
+        "paired_exact_two_sided_p": 0.6875
+      }
+    },
+    "trajectory-replay": {
+      "n": 24,
+      "upright_goals": 1,
+      "contacts": 5,
+      "falls": 22,
+      "terminal_counts": {
+        "fall": 22,
+        "goal": 1,
+        "out": 1
+      },
+      "groups": {
+        "distance": {
+          "0.4": {
+            "n": 6,
+            "upright_goals": 1,
+            "contacts": 3,
+            "falls": 4,
+            "terminal_counts": {
+              "fall": 4,
+              "goal": 1,
+              "out": 1
+            }
+          },
+          "0.8": {
+            "n": 6,
+            "upright_goals": 0,
+            "contacts": 2,
+            "falls": 6,
+            "terminal_counts": {
+              "fall": 6
+            }
+          },
+          "1.5": {
+            "n": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "falls": 6,
+            "terminal_counts": {
+              "fall": 6
+            }
+          },
+          "3.0": {
+            "n": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "falls": 6,
+            "terminal_counts": {
+              "fall": 6
+            }
+          }
+        },
+        "heading_degrees": {
+          "-60.0": {
+            "n": 8,
+            "upright_goals": 0,
+            "contacts": 1,
+            "falls": 7,
+            "terminal_counts": {
+              "fall": 7,
+              "out": 1
+            }
+          },
+          "0.0": {
+            "n": 8,
+            "upright_goals": 1,
+            "contacts": 4,
+            "falls": 7,
+            "terminal_counts": {
+              "fall": 7,
+              "goal": 1
+            }
+          },
+          "60.0": {
+            "n": 8,
+            "upright_goals": 0,
+            "contacts": 0,
+            "falls": 8,
+            "terminal_counts": {
+              "fall": 8
+            }
+          }
+        }
+      },
+      "matched_settle": {
+        "matched": 24,
+        "control": {
+          "n": 24,
+          "upright_goals": 10,
+          "contacts": 14,
+          "falls": 1,
+          "terminal_counts": {
+            "timeout": 8,
+            "goal": 11,
+            "out": 4,
+            "fall": 1
+          }
+        },
+        "candidate": {
+          "n": 24,
+          "upright_goals": 1,
+          "contacts": 5,
+          "falls": 22,
+          "terminal_counts": {
+            "fall": 22,
+            "out": 1,
+            "goal": 1
+          }
+        },
+        "rescued": 0,
+        "lost": 9,
+        "paired_exact_two_sided_p": 0.00390625
+      }
+    },
+    "trajectory-sensors": {
+      "n": 24,
+      "upright_goals": 3,
+      "contacts": 10,
+      "falls": 10,
+      "terminal_counts": {
+        "out": 3,
+        "fall": 10,
+        "goal": 3,
+        "timeout": 8
+      },
+      "groups": {
+        "distance": {
+          "0.4": {
+            "n": 6,
+            "upright_goals": 2,
+            "contacts": 5,
+            "falls": 1,
+            "terminal_counts": {
+              "goal": 2,
+              "timeout": 2,
+              "fall": 1,
+              "out": 1
+            }
+          },
+          "0.8": {
+            "n": 6,
+            "upright_goals": 0,
+            "contacts": 4,
+            "falls": 2,
+            "terminal_counts": {
+              "out": 2,
+              "timeout": 2,
+              "fall": 2
+            }
+          },
+          "1.5": {
+            "n": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "falls": 3,
+            "terminal_counts": {
+              "timeout": 3,
+              "fall": 3
+            }
+          },
+          "3.0": {
+            "n": 6,
+            "upright_goals": 1,
+            "contacts": 1,
+            "falls": 4,
+            "terminal_counts": {
+              "fall": 4,
+              "goal": 1,
+              "timeout": 1
+            }
+          }
+        },
+        "heading_degrees": {
+          "-60.0": {
+            "n": 8,
+            "upright_goals": 1,
+            "contacts": 3,
+            "falls": 1,
+            "terminal_counts": {
+              "out": 2,
+              "timeout": 4,
+              "goal": 1,
+              "fall": 1
+            }
+          },
+          "0.0": {
+            "n": 8,
+            "upright_goals": 2,
+            "contacts": 4,
+            "falls": 4,
+            "terminal_counts": {
+              "goal": 2,
+              "fall": 4,
+              "timeout": 2
+            }
+          },
+          "60.0": {
+            "n": 8,
+            "upright_goals": 0,
+            "contacts": 3,
+            "falls": 5,
+            "terminal_counts": {
+              "fall": 5,
+              "timeout": 2,
+              "out": 1
+            }
+          }
+        }
+      },
+      "matched_settle": {
+        "matched": 24,
+        "control": {
+          "n": 24,
+          "upright_goals": 10,
+          "contacts": 14,
+          "falls": 1,
+          "terminal_counts": {
+            "timeout": 8,
+            "goal": 11,
+            "out": 4,
+            "fall": 1
+          }
+        },
+        "candidate": {
+          "n": 24,
+          "upright_goals": 3,
+          "contacts": 10,
+          "falls": 10,
+          "terminal_counts": {
+            "timeout": 8,
+            "out": 3,
+            "goal": 3,
+            "fall": 10
+          }
+        },
+        "rescued": 0,
+        "lost": 7,
+        "paired_exact_two_sided_p": 0.015625
+      }
+    }
+  },
+  "paired_transfer": {
+    "matched": 120,
+    "control": {
+      "n": 120,
+      "upright_goals": 35,
+      "contacts": 69,
+      "falls": 17,
+      "terminal_counts": {
+        "fall": 17,
+        "timeout": 42,
+        "goal": 35,
+        "out": 26
+      }
+    },
+    "candidate": {
+      "n": 120,
+      "upright_goals": 48,
+      "contacts": 93,
+      "falls": 17,
+      "terminal_counts": {
+        "timeout": 21,
+        "fall": 17,
+        "out": 33,
+        "goal": 49
+      }
+    },
+    "rescued": 17,
+    "lost": 4,
+    "paired_exact_two_sided_p": 0.007197380065917969,
+    "cohorts": [
+      {
+        "matched": 40,
+        "control": {
+          "n": 40,
+          "upright_goals": 12,
+          "contacts": 24,
+          "falls": 7,
+          "terminal_counts": {
+            "fall": 7,
+            "timeout": 12,
+            "goal": 12,
+            "out": 9
+          }
+        },
+        "candidate": {
+          "n": 40,
+          "upright_goals": 12,
+          "contacts": 30,
+          "falls": 5,
+          "terminal_counts": {
+            "timeout": 9,
+            "fall": 5,
+            "out": 13,
+            "goal": 13
+          }
+        },
+        "rescued": 2,
+        "lost": 2,
+        "paired_exact_two_sided_p": 1.0
+      },
+      {
+        "matched": 40,
+        "control": {
+          "n": 40,
+          "upright_goals": 12,
+          "contacts": 21,
+          "falls": 3,
+          "terminal_counts": {
+            "goal": 12,
+            "timeout": 17,
+            "out": 8,
+            "fall": 3
+          }
+        },
+        "candidate": {
+          "n": 40,
+          "upright_goals": 19,
+          "contacts": 30,
+          "falls": 5,
+          "terminal_counts": {
+            "goal": 19,
+            "out": 8,
+            "timeout": 8,
+            "fall": 5
+          }
+        },
+        "rescued": 7,
+        "lost": 0,
+        "paired_exact_two_sided_p": 0.015625
+      },
+      {
+        "matched": 40,
+        "control": {
+          "n": 40,
+          "upright_goals": 11,
+          "contacts": 24,
+          "falls": 7,
+          "terminal_counts": {
+            "out": 9,
+            "timeout": 13,
+            "goal": 11,
+            "fall": 7
+          }
+        },
+        "candidate": {
+          "n": 40,
+          "upright_goals": 17,
+          "contacts": 33,
+          "falls": 7,
+          "terminal_counts": {
+            "fall": 7,
+            "timeout": 4,
+            "goal": 17,
+            "out": 12
+          }
+        },
+        "rescued": 8,
+        "lost": 2,
+        "paired_exact_two_sided_p": 0.109375
+      }
+    ],
+    "by_start_distance_m": {
+      "0.4": {
+        "matched": 36,
+        "control": {
+          "n": 36,
+          "upright_goals": 17,
+          "contacts": 25,
+          "falls": 1,
+          "terminal_counts": {
+            "goal": 17,
+            "fall": 1,
+            "timeout": 11,
+            "out": 7
+          }
+        },
+        "candidate": {
+          "n": 36,
+          "upright_goals": 19,
+          "contacts": 30,
+          "falls": 0,
+          "terminal_counts": {
+            "goal": 19,
+            "out": 10,
+            "timeout": 7
+          }
+        },
+        "rescued": 3,
+        "lost": 1,
+        "paired_exact_two_sided_p": 0.625
+      },
+      "0.8": {
+        "matched": 36,
+        "control": {
+          "n": 36,
+          "upright_goals": 5,
+          "contacts": 22,
+          "falls": 3,
+          "terminal_counts": {
+            "fall": 3,
+            "timeout": 16,
+            "goal": 5,
+            "out": 12
+          }
+        },
+        "candidate": {
+          "n": 36,
+          "upright_goals": 5,
+          "contacts": 24,
+          "falls": 4,
+          "terminal_counts": {
+            "timeout": 12,
+            "goal": 6,
+            "out": 14,
+            "fall": 4
+          }
+        },
+        "rescued": 2,
+        "lost": 2,
+        "paired_exact_two_sided_p": 1.0
+      },
+      "1.5": {
+        "matched": 30,
+        "control": {
+          "n": 30,
+          "upright_goals": 3,
+          "contacts": 8,
+          "falls": 8,
+          "terminal_counts": {
+            "fall": 8,
+            "goal": 3,
+            "out": 4,
+            "timeout": 15
+          }
+        },
+        "candidate": {
+          "n": 30,
+          "upright_goals": 14,
+          "contacts": 25,
+          "falls": 8,
+          "terminal_counts": {
+            "fall": 8,
+            "out": 6,
+            "goal": 14,
+            "timeout": 2
+          }
+        },
+        "rescued": 12,
+        "lost": 1,
+        "paired_exact_two_sided_p": 0.00341796875
+      },
+      "3.0": {
+        "matched": 18,
+        "control": {
+          "n": 18,
+          "upright_goals": 10,
+          "contacts": 14,
+          "falls": 5,
+          "terminal_counts": {
+            "out": 3,
+            "goal": 10,
+            "fall": 5
+          }
+        },
+        "candidate": {
+          "n": 18,
+          "upright_goals": 10,
+          "contacts": 14,
+          "falls": 5,
+          "terminal_counts": {
+            "out": 3,
+            "goal": 10,
+            "fall": 5
+          }
+        },
+        "rescued": 0,
+        "lost": 0,
+        "paired_exact_two_sided_p": 1.0
+      }
+    }
+  },
+  "transfer_planned": 120,
+  "teacher_course_seeds_used": false
+}

@@ -1010,7 +1010,7 @@
       "layout": 0,
       "trajectory": "portable/recovery-data/6884000.npz",
       "metadata": "portable/recovery-data/6884000.json",
-      "bytes": 204914,
+      "bytes": 2142589,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 712
@@ -1020,7 +1020,7 @@
       "layout": 3,
       "trajectory": "portable/recovery-data/6884003.npz",
       "metadata": "portable/recovery-data/6884003.json",
-      "bytes": 46396,
+      "bytes": 480138,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 159
@@ -1030,7 +1030,7 @@
       "layout": 15,
       "trajectory": "portable/recovery-data/6884015.npz",
       "metadata": "portable/recovery-data/6884015.json",
-      "bytes": 82476,
+      "bytes": 848611,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 286
@@ -1040,7 +1040,7 @@
       "layout": 18,
       "trajectory": "portable/recovery-data/6884018.npz",
       "metadata": "portable/recovery-data/6884018.json",
-      "bytes": 113824,
+      "bytes": 1180411,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 398
@@ -1050,7 +1050,7 @@
       "layout": 21,
       "trajectory": "portable/recovery-data/6884021.npz",
       "metadata": "portable/recovery-data/6884021.json",
-      "bytes": 88627,
+      "bytes": 911938,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 308
@@ -1060,7 +1060,7 @@
       "layout": 23,
       "trajectory": "portable/recovery-data/6884023.npz",
       "metadata": "portable/recovery-data/6884023.json",
-      "bytes": 104308,
+      "bytes": 1073512,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 363
@@ -1070,7 +1070,7 @@
       "layout": 2,
       "trajectory": "portable/recovery-data/6884042.npz",
       "metadata": "portable/recovery-data/6884042.json",
-      "bytes": 53237,
+      "bytes": 563523,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 188
@@ -1080,7 +1080,7 @@
       "layout": 19,
       "trajectory": "portable/recovery-data/6884059.npz",
       "metadata": "portable/recovery-data/6884059.json",
-      "bytes": 111918,
+      "bytes": 1151655,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 390
@@ -1090,7 +1090,7 @@
       "layout": 20,
       "trajectory": "portable/recovery-data/6884100.npz",
       "metadata": "portable/recovery-data/6884100.json",
-      "bytes": 113583,
+      "bytes": 1183167,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 399
@@ -1100,7 +1100,7 @@
       "layout": 2,
       "trajectory": "portable/recovery-data/6885002.npz",
       "metadata": "portable/recovery-data/6885002.json",
-      "bytes": 53709,
+      "bytes": 562331,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 187
@@ -1110,7 +1110,7 @@
       "layout": 3,
       "trajectory": "portable/recovery-data/6885003.npz",
       "metadata": "portable/recovery-data/6885003.json",
-      "bytes": 51735,
+      "bytes": 534978,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 177
@@ -1120,7 +1120,7 @@
       "layout": 21,
       "trajectory": "portable/recovery-data/6885021.npz",
       "metadata": "portable/recovery-data/6885021.json",
-      "bytes": 103856,
+      "bytes": 1070244,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 361
@@ -1130,7 +1130,7 @@
       "layout": 20,
       "trajectory": "portable/recovery-data/6885100.npz",
       "metadata": "portable/recovery-data/6885100.json",
-      "bytes": 104533,
+      "bytes": 1090965,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 368
@@ -1140,7 +1140,7 @@
       "layout": 2,
       "trajectory": "portable/recovery-data/6886002.npz",
       "metadata": "portable/recovery-data/6886002.json",
-      "bytes": 52977,
+      "bytes": 554048,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 184
@@ -1150,7 +1150,7 @@
       "layout": 3,
       "trajectory": "portable/recovery-data/6886003.npz",
       "metadata": "portable/recovery-data/6886003.json",
-      "bytes": 47245,
+      "bytes": 489369,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 162
@@ -1160,7 +1160,7 @@
       "layout": 13,
       "trajectory": "portable/recovery-data/6886013.npz",
       "metadata": "portable/recovery-data/6886013.json",
-      "bytes": 129757,
+      "bytes": 1335642,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 455
@@ -1170,7 +1170,7 @@
       "layout": 18,
       "trajectory": "portable/recovery-data/6886018.npz",
       "metadata": "portable/recovery-data/6886018.json",
-      "bytes": 102774,
+      "bytes": 1063642,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 360
@@ -1180,7 +1180,7 @@
       "layout": 19,
       "trajectory": "portable/recovery-data/6886019.npz",
       "metadata": "portable/recovery-data/6886019.json",
-      "bytes": 95449,
+      "bytes": 983796,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 332
@@ -1190,7 +1190,7 @@
       "layout": 21,
       "trajectory": "portable/recovery-data/6886021.npz",
       "metadata": "portable/recovery-data/6886021.json",
-      "bytes": 95244,
+      "bytes": 981275,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 331
@@ -1200,7 +1200,7 @@
       "layout": 22,
       "trajectory": "portable/recovery-data/6886022.npz",
       "metadata": "portable/recovery-data/6886022.json",
-      "bytes": 97264,
+      "bytes": 1005952,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 340
@@ -1210,7 +1210,7 @@
       "layout": 15,
       "trajectory": "portable/recovery-data/6886055.npz",
       "metadata": "portable/recovery-data/6886055.json",
-      "bytes": 97695,
+      "bytes": 1009203,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 340
@@ -1220,7 +1220,7 @@
       "layout": 20,
       "trajectory": "portable/recovery-data/6886060.npz",
       "metadata": "portable/recovery-data/6886060.json",
-      "bytes": 131792,
+      "bytes": 1369842,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 462
@@ -1230,7 +1230,7 @@
       "layout": 23,
       "trajectory": "portable/recovery-data/6886103.npz",
       "metadata": "portable/recovery-data/6886103.json",
-      "bytes": 157325,
+      "bytes": 1624249,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 552
@@ -1240,7 +1240,7 @@
       "layout": 1,
       "trajectory": "portable/recovery-data/6887001.npz",
       "metadata": "portable/recovery-data/6887001.json",
-      "bytes": 185372,
+      "bytes": 1929883,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 644
@@ -1250,7 +1250,7 @@
       "layout": 3,
       "trajectory": "portable/recovery-data/6887003.npz",
       "metadata": "portable/recovery-data/6887003.json",
-      "bytes": 50105,
+      "bytes": 519411,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 172
@@ -1260,7 +1260,7 @@
       "layout": 8,
       "trajectory": "portable/recovery-data/6887008.npz",
       "metadata": "portable/recovery-data/6887008.json",
-      "bytes": 684406,
+      "bytes": 7216521,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 2410
@@ -1270,7 +1270,7 @@
       "layout": 19,
       "trajectory": "portable/recovery-data/6887019.npz",
       "metadata": "portable/recovery-data/6887019.json",
-      "bytes": 113569,
+      "bytes": 1167592,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 396
@@ -1280,7 +1280,7 @@
       "layout": 20,
       "trajectory": "portable/recovery-data/6887020.npz",
       "metadata": "portable/recovery-data/6887020.json",
-      "bytes": 120043,
+      "bytes": 1249340,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 421
@@ -1290,7 +1290,7 @@
       "layout": 21,
       "trajectory": "portable/recovery-data/6887021.npz",
       "metadata": "portable/recovery-data/6887021.json",
-      "bytes": 96975,
+      "bytes": 999557,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 337
@@ -1300,7 +1300,7 @@
       "layout": 2,
       "trajectory": "portable/recovery-data/6887042.npz",
       "metadata": "portable/recovery-data/6887042.json",
-      "bytes": 53603,
+      "bytes": 566700,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 189
@@ -1310,7 +1310,7 @@
       "layout": 5,
       "trajectory": "portable/recovery-data/6887045.npz",
       "metadata": "portable/recovery-data/6887045.json",
-      "bytes": 187105,
+      "bytes": 1963987,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 657
@@ -1320,7 +1320,7 @@
       "layout": 18,
       "trajectory": "portable/recovery-data/6887058.npz",
       "metadata": "portable/recovery-data/6887058.json",
-      "bytes": 121001,
+      "bytes": 1259190,
       "source": "portable/recovery-data",
       "actor": "mixed-settle-rollin",
       "steps": 425

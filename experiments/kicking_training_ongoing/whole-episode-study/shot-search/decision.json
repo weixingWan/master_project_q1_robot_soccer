@@ -1,0 +1,71 @@
+{
+  "train": {
+    "incumbent": {
+      "n": 6,
+      "goals": 1,
+      "contacts": 4,
+      "effective": 3,
+      "falls": 1
+    },
+    "shorter": {
+      "n": 6,
+      "goals": 0,
+      "contacts": 3,
+      "effective": 2,
+      "falls": 1
+    },
+    "longer": {
+      "n": 6,
+      "goals": 0,
+      "contacts": 4,
+      "effective": 4,
+      "falls": 0
+    },
+    "left": {
+      "n": 6,
+      "goals": 1,
+      "contacts": 4,
+      "effective": 4,
+      "falls": 1
+    },
+    "right": {
+      "n": 6,
+      "goals": 2,
+      "contacts": 4,
+      "effective": 4,
+      "falls": 1
+    },
+    "long-left": {
+      "n": 6,
+      "goals": 1,
+      "contacts": 4,
+      "effective": 4,
+      "falls": 0
+    },
+    "long-right": {
+      "n": 6,
+      "goals": 0,
+      "contacts": 3,
+      "effective": 3,
+      "falls": 0
+    }
+  },
+  "challenger": "right",
+  "confirmation": {
+    "incumbent": {
+      "n": 12,
+      "goals": 4,
+      "contacts": 10,
+      "effective": 10,
+      "falls": 4
+    },
+    "right": {
+      "n": 12,
+      "goals": 2,
+      "contacts": 10,
+      "effective": 9,
+      "falls": 3
+    }
+  },
+  "status": "Rejected on confirmation starts"
+}

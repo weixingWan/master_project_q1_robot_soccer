@@ -194,7 +194,7 @@
     "layout": 19,
     "trajectory": "portable/recovery-data/6886019.npz",
     "metadata": "portable/recovery-data/6886019.json",
-    "bytes": 95449,
+    "bytes": 983796,
     "source": "portable/recovery-data",
     "actor": "mixed-settle-rollin",
     "steps": 332
@@ -214,7 +214,7 @@
     "layout": 21,
     "trajectory": "portable/recovery-data/6884021.npz",
     "metadata": "portable/recovery-data/6884021.json",
-    "bytes": 88627,
+    "bytes": 911938,
     "source": "portable/recovery-data",
     "actor": "mixed-settle-rollin",
     "steps": 308

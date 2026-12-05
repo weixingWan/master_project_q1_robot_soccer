@@ -9,6 +9,8 @@
 
 On the additional 40 starts the Actor made 35 foot contacts, produced 34 effective kicks and fell seven times. The teacher made 15 contacts, produced 10 effective kicks and fell 12 times. The 25/40 result is the actual course score. The second draw shows how much scoring can vary across perturbations. The official score distribution by starting distance was 10/12 at 0.4 m, 3/12 at 0.8 m, 7/10 at 1.5 m and 5/6 at 3 m. The checkpoint and both reports use the same SHA-256, `c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c`. [Private paired results](experiment-register.json)
 
+The extra 40 recovered 13 of the teacher’s misses and lost three of its goals. At 0.8 m the Actor again scored 3/12. This weakness repeated on both draws.
+
 ![Teacher failures by distance and matched frozen Actor comparison](kicking-results.png)
 
 The short film shows two complete official episodes at normal speed. Episode 17 starts at 1.5 m with a +60° heading and scores. Episode 7 starts at 0.8 m with a −60° heading and sends the ball out. Both replays matched the original grader for the initial pose, perturbation, first-touch time, terminal event and physics step count. [Playable goal and miss](course-submission/goal-and-miss.mp4) · [Replay metadata](course-submission/goal-and-miss.json)
@@ -60,6 +62,8 @@ The first screen used one matched training seed per layout. Every entrant ran th
 
 The longer run-up increased foot contacts to five of six at 1.5 m, but four of those six starts ended out of bounds. This exposes the shot-direction problem that the teacher’s frequent approach failures masked. On a second set of 24 starts, settled launch scored 8 goals with 4 falls against 5 goals with 10 falls for the teacher. On a third matched set it scored 8 goals with 4 falls against 5 with 9 falls. Each 24-start comparison has only one offset per layout. [Complete matched panels and paired outcomes](experiment-register.json)
 
+We then tested the longer run-up against the settled-launch demonstrator on 120 paired, hash-held-out starts with the course layout frequencies. The longer run-up scored 48/120 against 35/120 and increased contacts from 69 to 93, with 17 falls for each. It recovered 17 goals and lost four (paired exact two-sided p = 0.0072). At 1.5 m it scored 14/30 against 3/30. At 0.8 m each scored 5/36. Moving through the approach more reliably supplied a useful source of 1.5 m training examples, while the same intervention made little difference to 0.8 m conversion. This is a research controller and its 120-run check is independent of the submission grade. [Full paired transfer study](approach/results.json)
+
 ## Can the grader load the behavior?
 
 The instructor loads a standard 50-frame VisionPolicy. Research controllers can use an elapsed-step counter, so their raw screen results cannot serve as submission scores. We trained or compiled each submission candidate into the original network shape. Its deployment inputs consist of the same causal sensor history as the teacher's, with no simulator state, seed, layout label, future motion or extra runtime process.
@@ -91,6 +95,12 @@ The local library now indexes 129 complete training goals from 61 distinct pertu
 
 A portable example library contains one complete successful training trajectory from each layout, with its real initial conditions, observations, raw actions, control targets, contacts and outcome. Every example came from an intervention that could produce different actions from the original teacher. [24 trajectory examples](training-examples-24.tar.gz) · [Example index](training-examples-index.json)
 
+The recovery collector initially saved observations alone for 32 of these training episodes. We replayed those exact starts and restored the complete 20-array format. Each restored file reproduced the original observations bit for bit, first-touch time, and terminal goal. All 129 training trajectories passed the course dataset validator before we rebuilt the example archive. [Recovery verification](portable/recovery-verification.json)
+
 An extra strike correction trained on successful 0.8 m trajectories lowered held-out strike-action error from 0.0484 to 0.0272. In 12 new matched instructor-code episodes it scored 2 goals against 2 for the frozen Actor. It rescued one start and lost another. The submission keeps the frozen Actor. [Paired strike check](native_rl/strike-focus/summary.json)
+
+We also optimized a foot-placement adjustment directly against complete simulated goals. Six corrections and the incumbent ran on the same six training starts at 0.8 m. A small rightward adjustment won the training comparison, 2 goals to 1. On twelve new starts both Actors contacted ten balls but the adjusted version scored 2 goals against the incumbent’s 4. We rejected the adjustment before any public grading. Finding ball contact already survives many perturbations. Converting those contacts into accurate shots remains the harder step. [Outcome-based search and confirmation](shot-search/decision.json)
+
+As a separate ablation, a second learned launch mechanism scored 8/24 against its matched teacher’s 3/24 under the instructor’s episode code. Adding the selected direction correction to that different network produced 0/24. After changing the visual inputs, the startup action error rose from 0.024 to 0.188. Skills that work separately need a closed-loop test of their combination. [Ablation results](experiment-register.json)
 
 The official 40 are used only for reporting. A frozen submission is copied with its original grade JSON, CSV and checkpoint identity. The software revision for the grading environment is `a16664cc2ff785dac42943b9ce3b55958f51cd3d`. Diagnostic studies used the original physical model, controller limits, native timestep, field and goal.

@@ -1,0 +1,223 @@
+{
+  "native_reset": "course_v3_ball_offset with training_spawns=False, strict upright goals",
+  "native_panel": {
+    "blend-25": {
+      "episodes": 24,
+      "contacts": 12,
+      "stable_kicks": 9,
+      "upright_goals": 5,
+      "effective_kicks": 8,
+      "verified_goals": 5,
+      "falls": 8,
+      "mean_post_touch_displacement_m": 2.8042613757518056,
+      "mean_post_touch_progress_m": 1.762510620868026,
+      "paired_strict_goals": {
+        "newly_successful": 1,
+        "lost_successes": 1,
+        "exact_two_sided_p": 1.0
+      }
+    },
+    "blend-50": {
+      "episodes": 24,
+      "contacts": 10,
+      "stable_kicks": 9,
+      "upright_goals": 5,
+      "effective_kicks": 9,
+      "verified_goals": 5,
+      "falls": 4,
+      "mean_post_touch_displacement_m": 2.8871695202301813,
+      "mean_post_touch_progress_m": 2.1370243635139716,
+      "paired_strict_goals": {
+        "newly_successful": 1,
+        "lost_successes": 1,
+        "exact_two_sided_p": 1.0
+      }
+    },
+    "blend-75": {
+      "episodes": 24,
+      "contacts": 12,
+      "stable_kicks": 10,
+      "upright_goals": 7,
+      "effective_kicks": 9,
+      "verified_goals": 7,
+      "falls": 5,
+      "mean_post_touch_displacement_m": 3.047920592994928,
+      "mean_post_touch_progress_m": 2.2517207448374488,
+      "paired_strict_goals": {
+        "newly_successful": 4,
+        "lost_successes": 2,
+        "exact_two_sided_p": 0.6875
+      }
+    },
+    "distill": {
+      "episodes": 24,
+      "contacts": 5,
+      "stable_kicks": 5,
+      "upright_goals": 3,
+      "effective_kicks": 5,
+      "verified_goals": 3,
+      "falls": 15,
+      "mean_post_touch_displacement_m": 1.50166834566493,
+      "mean_post_touch_progress_m": 1.233372465060626,
+      "paired_strict_goals": {
+        "newly_successful": 3,
+        "lost_successes": 5,
+        "exact_two_sided_p": 0.7265625
+      }
+    },
+    "distill_feedback": {
+      "episodes": 24,
+      "contacts": 6,
+      "stable_kicks": 5,
+      "upright_goals": 2,
+      "effective_kicks": 5,
+      "verified_goals": 2,
+      "falls": 17,
+      "mean_post_touch_displacement_m": 1.5199533353623214,
+      "mean_post_touch_progress_m": 1.0277653914323726,
+      "paired_strict_goals": {
+        "newly_successful": 1,
+        "lost_successes": 4,
+        "exact_two_sided_p": 0.375
+      }
+    },
+    "distill_refined": {
+      "episodes": 24,
+      "contacts": 6,
+      "stable_kicks": 5,
+      "upright_goals": 2,
+      "effective_kicks": 5,
+      "verified_goals": 2,
+      "falls": 17,
+      "mean_post_touch_displacement_m": 1.5199533353623214,
+      "mean_post_touch_progress_m": 1.0277653914323726,
+      "paired_strict_goals": {
+        "newly_successful": 1,
+        "lost_successes": 4,
+        "exact_two_sided_p": 0.375
+      }
+    },
+    "gated": {
+      "episodes": 24,
+      "contacts": 13,
+      "stable_kicks": 11,
+      "upright_goals": 7,
+      "effective_kicks": 11,
+      "verified_goals": 7,
+      "falls": 7,
+      "mean_post_touch_displacement_m": 3.096749388188558,
+      "mean_post_touch_progress_m": 2.311439474131888,
+      "paired_strict_goals": {
+        "newly_successful": 4,
+        "lost_successes": 2,
+        "exact_two_sided_p": 0.6875
+      }
+    },
+    "reference_first": {
+      "episodes": 24,
+      "contacts": 14,
+      "stable_kicks": 13,
+      "upright_goals": 8,
+      "effective_kicks": 13,
+      "verified_goals": 8,
+      "falls": 2,
+      "mean_post_touch_displacement_m": 4.279497975726851,
+      "mean_post_touch_progress_m": 3.317901805244185,
+      "paired_strict_goals": {
+        "newly_successful": 4,
+        "lost_successes": 1,
+        "exact_two_sided_p": 0.375
+      }
+    },
+    "settle": {
+      "episodes": 24,
+      "contacts": 15,
+      "stable_kicks": 12,
+      "upright_goals": 8,
+      "effective_kicks": 12,
+      "verified_goals": 8,
+      "falls": 4,
+      "mean_post_touch_displacement_m": 4.293824522761048,
+      "mean_post_touch_progress_m": 3.1853806721023,
+      "paired_strict_goals": {
+        "newly_successful": 5,
+        "lost_successes": 2,
+        "exact_two_sided_p": 0.453125
+      }
+    },
+    "student_first": {
+      "episodes": 24,
+      "contacts": 11,
+      "stable_kicks": 11,
+      "upright_goals": 9,
+      "effective_kicks": 11,
+      "verified_goals": 9,
+      "falls": 10,
+      "mean_post_touch_displacement_m": 3.4766865732698693,
+      "mean_post_touch_progress_m": 2.9346105120184287,
+      "paired_strict_goals": {
+        "newly_successful": 6,
+        "lost_successes": 2,
+        "exact_two_sided_p": 0.2890625
+      }
+    },
+    "teacher": {
+      "episodes": 24,
+      "contacts": 10,
+      "stable_kicks": 8,
+      "upright_goals": 5,
+      "effective_kicks": 8,
+      "verified_goals": 5,
+      "falls": 9,
+      "mean_post_touch_displacement_m": 2.343852111006782,
+      "mean_post_touch_progress_m": 1.6423406543763859,
+      "paired_strict_goals": {
+        "newly_successful": 0,
+        "lost_successes": 0,
+        "exact_two_sided_p": 1.0
+      }
+    }
+  },
+  "exact_reset": "Original course _kicking_episode on fresh seeds 9274800..9274823, all 24 layouts",
+  "independent_grader_panel": {
+    "portable-gated": {
+      "n": 24,
+      "goals": 8,
+      "contacts": 11,
+      "falls": 6,
+      "effective": 11,
+      "score": 5.46875,
+      "paired_course_goals": {
+        "newly_successful": 6,
+        "lost_successes": 1,
+        "exact_two_sided_p": 0.125
+      }
+    },
+    "portable-gated-search": {
+      "n": 24,
+      "goals": 0,
+      "contacts": 1,
+      "falls": 3,
+      "effective": 1,
+      "score": 0.15625,
+      "paired_course_goals": {
+        "newly_successful": 0,
+        "lost_successes": 3,
+        "exact_two_sided_p": 0.25
+      }
+    },
+    "teacher": {
+      "n": 24,
+      "goals": 3,
+      "contacts": 8,
+      "falls": 11,
+      "effective": 4,
+      "score": 2.4479166666666665,
+      "paired_course_goals": {
+        "newly_successful": 0,
+        "lost_successes": 0,
+        "exact_two_sided_p": 1.0
+      }
+    }
+  }
+}
