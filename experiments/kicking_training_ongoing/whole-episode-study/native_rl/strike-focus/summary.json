@@ -1,0 +1,18 @@
+{
+  "mixed": {
+    "n": 12,
+    "goals": 2,
+    "contacts": 9,
+    "falls": 1,
+    "score": 4.6875
+  },
+  "strike-local": {
+    "n": 12,
+    "goals": 2,
+    "contacts": 10,
+    "falls": 1,
+    "score": 4.791666666666667
+  },
+  "new_goals": 1,
+  "lost_goals": 1
+}

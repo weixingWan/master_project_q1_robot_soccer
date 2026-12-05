@@ -1,0 +1,402 @@
+[
+  {
+    "seed": 9383200,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.02462804864457314,
+      -0.004921392055729902
+    ],
+    "yaw_offset_deg": -4.706149265895366,
+    "layout": 0
+  },
+  {
+    "seed": 9383201,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.03359648034467794,
+      -0.015373386001595959
+    ],
+    "yaw_offset_deg": 4.610621778733968,
+    "layout": 1
+  },
+  {
+    "seed": 9383202,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.03791698690425888,
+      -0.026240935510409742
+    ],
+    "yaw_offset_deg": -2.6075075128870564,
+    "layout": 2
+  },
+  {
+    "seed": 9383203,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.0035606379150449033,
+      0.003942982810170024
+    ],
+    "yaw_offset_deg": -0.5945512360375096,
+    "layout": 3
+  },
+  {
+    "seed": 9383204,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.002063243667942574,
+      -0.040420498362291675
+    ],
+    "yaw_offset_deg": -0.49441466009825596,
+    "layout": 4
+  },
+  {
+    "seed": 9383205,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.02127117926215259,
+      0.03870825636996079
+    ],
+    "yaw_offset_deg": -2.9334934812084255,
+    "layout": 5
+  },
+  {
+    "seed": 9383206,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.016367923677484957,
+      0.044267484467445196
+    ],
+    "yaw_offset_deg": 2.543813844823637,
+    "layout": 6
+  },
+  {
+    "seed": 9383207,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.01847666176063918,
+      0.042898569494774476
+    ],
+    "yaw_offset_deg": -1.7797606851679326,
+    "layout": 7
+  },
+  {
+    "seed": 9383208,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.010751515534125813,
+      0.04830515558452766
+    ],
+    "yaw_offset_deg": 4.172283835574751,
+    "layout": 8
+  },
+  {
+    "seed": 9383209,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.012091195192815141,
+      -0.04519212717407166
+    ],
+    "yaw_offset_deg": -1.2716623119428516,
+    "layout": 9
+  },
+  {
+    "seed": 9383210,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.03425365816708376,
+      0.021336307422143153
+    ],
+    "yaw_offset_deg": -2.302550984724383,
+    "layout": 10
+  },
+  {
+    "seed": 9383211,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.019733462475092556,
+      -0.020249560013102103
+    ],
+    "yaw_offset_deg": -0.5206327818280467,
+    "layout": 11
+  },
+  {
+    "seed": 9383212,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.030420593914655094,
+      0.010378121918420453
+    ],
+    "yaw_offset_deg": 2.1150596831287647,
+    "layout": 12
+  },
+  {
+    "seed": 9383213,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.046935141433540516,
+      -0.01118175599325324
+    ],
+    "yaw_offset_deg": -1.155748311069483,
+    "layout": 13
+  },
+  {
+    "seed": 9383214,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.025978370589333503,
+      0.033134842111289455
+    ],
+    "yaw_offset_deg": -4.969443519240883,
+    "layout": 14
+  },
+  {
+    "seed": 9383215,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.004056850298908725,
+      0.004536930601515523
+    ],
+    "yaw_offset_deg": 4.8296878848422775,
+    "layout": 15
+  },
+  {
+    "seed": 9383216,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.006040416275147738,
+      0.0013923117022266107
+    ],
+    "yaw_offset_deg": -2.218573350452516,
+    "layout": 16
+  },
+  {
+    "seed": 9383217,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.03393373625805678,
+      0.017248980349637524
+    ],
+    "yaw_offset_deg": 3.317785351073807,
+    "layout": 17
+  },
+  {
+    "seed": 9383218,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.004469496262248778,
+      0.0372939400722217
+    ],
+    "yaw_offset_deg": 3.7653200020647812,
+    "layout": 18
+  },
+  {
+    "seed": 9383219,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.033070834838530384,
+      -0.029674245694317977
+    ],
+    "yaw_offset_deg": -1.4782626386181432,
+    "layout": 19
+  },
+  {
+    "seed": 9383220,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.038710426783828925,
+      0.019775618157418025
+    ],
+    "yaw_offset_deg": -4.012936929324395,
+    "layout": 20
+  },
+  {
+    "seed": 9383221,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.024279166689170507,
+      0.037279469810961384
+    ],
+    "yaw_offset_deg": -0.7816876931214143,
+    "layout": 21
+  },
+  {
+    "seed": 9383222,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.012092948162992771,
+      0.024209363017508628
+    ],
+    "yaw_offset_deg": 2.9453708717283122,
+    "layout": 22
+  },
+  {
+    "seed": 9383223,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.021540212606357974,
+      -0.03602908923975747
+    ],
+    "yaw_offset_deg": 0.7554994624634626,
+    "layout": 23
+  },
+  {
+    "seed": 9383224,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.04544618430394856,
+      -0.002534682512601658
+    ],
+    "yaw_offset_deg": -3.593827330676537,
+    "layout": 0
+  },
+  {
+    "seed": 9383225,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.004224005768593567,
+      -0.0043425236288056
+    ],
+    "yaw_offset_deg": -3.7476677286313755,
+    "layout": 1
+  },
+  {
+    "seed": 9383226,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.02112437107894962,
+      -0.010649369037855516
+    ],
+    "yaw_offset_deg": -3.5239615361388408,
+    "layout": 2
+  },
+  {
+    "seed": 9383227,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.00435823599666344,
+      0.007092027460295228
+    ],
+    "yaw_offset_deg": -0.9919781396801506,
+    "layout": 3
+  },
+  {
+    "seed": 9383228,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.022257046610134817,
+      0.0336315973881375
+    ],
+    "yaw_offset_deg": -2.825907104735552,
+    "layout": 4
+  },
+  {
+    "seed": 9383229,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.015995678679146696,
+      -0.04337593032459065
+    ],
+    "yaw_offset_deg": 2.1081605810533137,
+    "layout": 5
+  },
+  {
+    "seed": 9383230,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.0023393559343815166,
+      -0.02092934741878269
+    ],
+    "yaw_offset_deg": 1.4625612554227905,
+    "layout": 6
+  },
+  {
+    "seed": 9383231,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.015992467817775174,
+      0.016874322621510292
+    ],
+    "yaw_offset_deg": -4.2883655423796805,
+    "layout": 7
+  },
+  {
+    "seed": 9383232,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.03823830216105015,
+      0.007674355384554994
+    ],
+    "yaw_offset_deg": 4.265708244640102,
+    "layout": 8
+  },
+  {
+    "seed": 9383233,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.02389323003758735,
+      -0.023834412839677206
+    ],
+    "yaw_offset_deg": 0.7361816797883645,
+    "layout": 9
+  },
+  {
+    "seed": 9383234,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      -0.03731057613546234,
+      -0.020936202752865046
+    ],
+    "yaw_offset_deg": 0.24557054564239955,
+    "layout": 10
+  },
+  {
+    "seed": 9383235,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.03872451557441783,
+      -0.0071578730249259315
+    ],
+    "yaw_offset_deg": -4.246399230454151,
+    "layout": 11
+  },
+  {
+    "seed": 9383236,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.03775419574491974,
+      0.030299208469909193
+    ],
+    "yaw_offset_deg": 0.7401561781977106,
+    "layout": 12
+  },
+  {
+    "seed": 9383237,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.004107133518783519,
+      -0.03910171169601245
+    ],
+    "yaw_offset_deg": 3.345072831743888,
+    "layout": 13
+  },
+  {
+    "seed": 9383238,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.04306068475861525,
+      -0.0026574867151292862
+    ],
+    "yaw_offset_deg": 0.7566255224459173,
+    "layout": 14
+  },
+  {
+    "seed": 9383239,
+    "case_id": "private-course-style",
+    "position_offset_xy_m": [
+      0.016651292926388443,
+      -0.0032622570355786123
+    ],
+    "yaw_offset_deg": -2.118055937052099,
+    "layout": 15
+  }
+]

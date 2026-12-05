@@ -1,0 +1,49 @@
+{
+  "trajectory_counts": {
+    "3": 831,
+    "19": 301,
+    "0": 201,
+    "2": 709,
+    "6": 121,
+    "4": 70,
+    "7": 25,
+    "18": 222,
+    "1": 78,
+    "5": 36,
+    "10": 35,
+    "11": 45,
+    "12": 15,
+    "8": 6,
+    "22": 4,
+    "23": 1,
+    "20": 1,
+    "9": 4,
+    "21": 1,
+    "14": 2,
+    "16": 1
+  },
+  "train_episodes": 370,
+  "offline_holdout_episodes": 83,
+  "weights_scale": 0.9853578522721294,
+  "frames": 44272,
+  "target": "earliest physical contact -17 through +10 steps, excluding the launch phase",
+  "native_check": "Six 0.8 m layouts with two fresh perturbations each, unchanged instructor _kicking_episode, paired with frozen mixed on identical starts.",
+  "strike": {
+    "frames": 1134,
+    "correction_rms": 0.026258450001478195,
+    "incumbent_error": 0.04835733771324158,
+    "candidate_error": 0.027240287512540817
+  },
+  "off_band": {
+    "frames": 3912,
+    "correction_rms": 0.01393605675548315,
+    "incumbent_error": 0.0,
+    "candidate_error": 0.01393605675548315
+  },
+  "launch": {
+    "frames": 997,
+    "correction_rms": 0.009111040271818638,
+    "incumbent_error": 0.0,
+    "candidate_error": 0.009111040271818638
+  }
+}

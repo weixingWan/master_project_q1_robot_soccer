@@ -1,0 +1,194 @@
+[
+  {
+    "seed": 9333600,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 7,
+    "training_delay": 8,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333601,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 7,
+    "training_delay": 6,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333602,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 6,
+    "training_delay": 5,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333603,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 8,
+    "training_delay": 6,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333604,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 5,
+    "training_delay": 5,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333605,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 5,
+    "training_delay": 5,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333606,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 4,
+    "training_delay": 5,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333607,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 5,
+    "training_delay": 7,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333608,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 5,
+    "training_delay": 6,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333609,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 3,
+    "training_delay": 5,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333610,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 6,
+    "training_delay": 7,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333611,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 6,
+    "training_delay": 6,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333612,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 6,
+    "training_delay": 7,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333613,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 5,
+    "training_delay": 5,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333614,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 6,
+    "training_delay": 6,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333615,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 4,
+    "training_delay": 6,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333616,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 7,
+    "training_delay": 6,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333617,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 6,
+    "training_delay": 6,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333618,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 4,
+    "training_delay": 6,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333619,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 7,
+    "training_delay": 6,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333620,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 8,
+    "training_delay": 6,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333621,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 5,
+    "training_delay": 6,
+    "same_rng_state": true
+  },
+  {
+    "seed": 9333622,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 6,
+    "training_delay": 7,
+    "same_rng_state": false
+  },
+  {
+    "seed": 9333623,
+    "same_qpos": true,
+    "same_qvel": true,
+    "grader_delay": 6,
+    "training_delay": 6,
+    "same_rng_state": false
+  }
+]

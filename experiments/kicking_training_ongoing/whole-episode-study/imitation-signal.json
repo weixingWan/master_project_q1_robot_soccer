@@ -1,0 +1,17 @@
+{
+  "teacher goals": {
+    "episodes": 17,
+    "startup_action_rmse": 1.3154146927263355e-07,
+    "later_action_rmse": 1.2800259696632565e-07
+  },
+  "settled goals": {
+    "episodes": 10,
+    "startup_action_rmse": 0.3102201819419861,
+    "later_action_rmse": 1.2375792834973254e-07
+  },
+  "run-up goals": {
+    "episodes": 12,
+    "startup_action_rmse": 0.31243714690208435,
+    "later_action_rmse": 0.008616318926215172
+  }
+}

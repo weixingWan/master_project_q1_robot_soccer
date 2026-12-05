@@ -1,0 +1,242 @@
+[
+  {
+    "seed": 3670000,
+    "layout": 0,
+    "trajectory": "native/screen/action-filter/3670000.npz",
+    "metadata": "native/screen/action-filter/3670000.json",
+    "bytes": 918459,
+    "source": "native/screen",
+    "actor": "action-filter",
+    "steps": 307
+  },
+  {
+    "seed": 3670001,
+    "layout": 1,
+    "trajectory": "native/screen/foot-line/3670001.npz",
+    "metadata": "native/screen/foot-line/3670001.json",
+    "bytes": 1195005,
+    "source": "native/screen",
+    "actor": "foot-line",
+    "steps": 396
+  },
+  {
+    "seed": 3670002,
+    "layout": 2,
+    "trajectory": "native/screen/goal-opening/3670002.npz",
+    "metadata": "native/screen/goal-opening/3670002.json",
+    "bytes": 445493,
+    "source": "native/screen",
+    "actor": "goal-opening",
+    "steps": 148
+  },
+  {
+    "seed": 3670003,
+    "layout": 3,
+    "trajectory": "native/screen/crouch/3670003.npz",
+    "metadata": "native/screen/crouch/3670003.json",
+    "bytes": 375400,
+    "source": "native/screen",
+    "actor": "crouch",
+    "steps": 124
+  },
+  {
+    "seed": 3680044,
+    "layout": 4,
+    "trajectory": "native/launchdata/settle/3680044.npz",
+    "metadata": "native/launchdata/settle/3680044.json",
+    "bytes": 8014441,
+    "source": "native/launchdata",
+    "actor": "settle",
+    "steps": 2694
+  },
+  {
+    "seed": 3670005,
+    "layout": 5,
+    "trajectory": "native/screen/search-waypoint/3670005.npz",
+    "metadata": "native/screen/search-waypoint/3670005.json",
+    "bytes": 1359210,
+    "source": "native/screen",
+    "actor": "search-waypoint",
+    "steps": 455
+  },
+  {
+    "seed": 3670086,
+    "layout": 6,
+    "trajectory": "native/screen/tilt-brake/3670086.npz",
+    "metadata": "native/screen/tilt-brake/3670086.json",
+    "bytes": 2652456,
+    "source": "native/screen",
+    "actor": "tilt-brake",
+    "steps": 888
+  },
+  {
+    "seed": 3670007,
+    "layout": 7,
+    "trajectory": "native/screen/search-waypoint/3670007.npz",
+    "metadata": "native/screen/search-waypoint/3670007.json",
+    "bytes": 1054307,
+    "source": "native/screen",
+    "actor": "search-waypoint",
+    "steps": 354
+  },
+  {
+    "seed": 3670008,
+    "layout": 8,
+    "trajectory": "native/screen/search-waypoint/3670008.npz",
+    "metadata": "native/screen/search-waypoint/3670008.json",
+    "bytes": 1036704,
+    "source": "native/screen",
+    "actor": "search-waypoint",
+    "steps": 347
+  },
+  {
+    "seed": 3670009,
+    "layout": 9,
+    "trajectory": "native/screen/search-waypoint/3670009.npz",
+    "metadata": "native/screen/search-waypoint/3670009.json",
+    "bytes": 719835,
+    "source": "native/screen",
+    "actor": "search-waypoint",
+    "steps": 240
+  },
+  {
+    "seed": 3670010,
+    "layout": 10,
+    "trajectory": "native/screen/body-frame/3670010.npz",
+    "metadata": "native/screen/body-frame/3670010.json",
+    "bytes": 779314,
+    "source": "native/screen",
+    "actor": "body-frame",
+    "steps": 261
+  },
+  {
+    "seed": 3670051,
+    "layout": 11,
+    "trajectory": "native/screen/action-filter/3670051.npz",
+    "metadata": "native/screen/action-filter/3670051.json",
+    "bytes": 5739895,
+    "source": "native/screen",
+    "actor": "action-filter",
+    "steps": 1920
+  },
+  {
+    "seed": 3670052,
+    "layout": 12,
+    "trajectory": "native/screen/tilt-brake/3670052.npz",
+    "metadata": "native/screen/tilt-brake/3670052.json",
+    "bytes": 1198427,
+    "source": "native/screen",
+    "actor": "tilt-brake",
+    "steps": 403
+  },
+  {
+    "seed": 3670013,
+    "layout": 13,
+    "trajectory": "native/screen/ball-memory/3670013.npz",
+    "metadata": "native/screen/ball-memory/3670013.json",
+    "bytes": 736607,
+    "source": "native/screen",
+    "actor": "ball-memory",
+    "steps": 247
+  },
+  {
+    "seed": 3670014,
+    "layout": 14,
+    "trajectory": "native/screen/search-waypoint/3670014.npz",
+    "metadata": "native/screen/search-waypoint/3670014.json",
+    "bytes": 802754,
+    "source": "native/screen",
+    "actor": "search-waypoint",
+    "steps": 269
+  },
+  {
+    "seed": 3670055,
+    "layout": 15,
+    "trajectory": "native/screen/search-waypoint/3670055.npz",
+    "metadata": "native/screen/search-waypoint/3670055.json",
+    "bytes": 755186,
+    "source": "native/screen",
+    "actor": "search-waypoint",
+    "steps": 253
+  },
+  {
+    "seed": 3670016,
+    "layout": 16,
+    "trajectory": "native/screen/search-waypoint/3670016.npz",
+    "metadata": "native/screen/search-waypoint/3670016.json",
+    "bytes": 979873,
+    "source": "native/screen",
+    "actor": "search-waypoint",
+    "steps": 328
+  },
+  {
+    "seed": 3670057,
+    "layout": 17,
+    "trajectory": "native/screen/tilt-brake/3670057.npz",
+    "metadata": "native/screen/tilt-brake/3670057.json",
+    "bytes": 1160485,
+    "source": "native/screen",
+    "actor": "tilt-brake",
+    "steps": 389
+  },
+  {
+    "seed": 3670058,
+    "layout": 18,
+    "trajectory": "native/screen/goal-opening/3670058.npz",
+    "metadata": "native/screen/goal-opening/3670058.json",
+    "bytes": 946900,
+    "source": "native/screen",
+    "actor": "goal-opening",
+    "steps": 320
+  },
+  {
+    "seed": 6886019,
+    "layout": 19,
+    "trajectory": "portable/recovery-data/6886019.npz",
+    "metadata": "portable/recovery-data/6886019.json",
+    "bytes": 95449,
+    "source": "portable/recovery-data",
+    "actor": "mixed-settle-rollin",
+    "steps": 332
+  },
+  {
+    "seed": 3670060,
+    "layout": 20,
+    "trajectory": "native/screen/settle/3670060.npz",
+    "metadata": "native/screen/settle/3670060.json",
+    "bytes": 1049471,
+    "source": "native/screen",
+    "actor": "settle",
+    "steps": 355
+  },
+  {
+    "seed": 6884021,
+    "layout": 21,
+    "trajectory": "portable/recovery-data/6884021.npz",
+    "metadata": "portable/recovery-data/6884021.json",
+    "bytes": 88627,
+    "source": "portable/recovery-data",
+    "actor": "mixed-settle-rollin",
+    "steps": 308
+  },
+  {
+    "seed": 3670062,
+    "layout": 22,
+    "trajectory": "native/screen/body-frame/3670062.npz",
+    "metadata": "native/screen/body-frame/3670062.json",
+    "bytes": 919717,
+    "source": "native/screen",
+    "actor": "body-frame",
+    "steps": 311
+  },
+  {
+    "seed": 3670023,
+    "layout": 23,
+    "trajectory": "native/screen/body-frame/3670023.npz",
+    "metadata": "native/screen/body-frame/3670023.json",
+    "bytes": 1058398,
+    "source": "native/screen",
+    "actor": "body-frame",
+    "steps": 357
+  }
+]

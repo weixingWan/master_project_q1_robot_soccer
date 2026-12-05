@@ -1,0 +1,2005 @@
+{
+  "native_complete_panels": {
+    "screen": {
+      "action-filter": {
+        "episodes": 24,
+        "upright_goals": 8,
+        "contacts": 11,
+        "effective": 9,
+        "falls": 5,
+        "outs": 2,
+        "timeouts": 9,
+        "paired_against_teacher": {
+          "gained": 5,
+          "lost": 0,
+          "exact_p": 0.0625
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 4,
+            "effective": 4,
+            "falls": 1,
+            "outs": 1,
+            "timeouts": 1
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 3,
+            "effective": 1,
+            "falls": 1,
+            "outs": 1,
+            "timeouts": 3
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 1,
+            "outs": 0,
+            "timeouts": 5
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 4,
+            "contacts": 4,
+            "effective": 4,
+            "falls": 2,
+            "outs": 0,
+            "timeouts": 0
+          }
+        }
+      },
+      "ball-memory": {
+        "episodes": 24,
+        "upright_goals": 5,
+        "contacts": 12,
+        "effective": 9,
+        "falls": 11,
+        "outs": 3,
+        "timeouts": 5,
+        "paired_against_teacher": {
+          "gained": 3,
+          "lost": 1,
+          "exact_p": 0.625
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 4,
+            "effective": 4,
+            "falls": 1,
+            "outs": 1,
+            "timeouts": 1
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 4,
+            "effective": 2,
+            "falls": 2,
+            "outs": 1,
+            "timeouts": 2
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 1,
+            "effective": 1,
+            "falls": 4,
+            "outs": 0,
+            "timeouts": 1
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 3,
+            "effective": 2,
+            "falls": 4,
+            "outs": 1,
+            "timeouts": 1
+          }
+        }
+      },
+      "behind-ball": {
+        "episodes": 24,
+        "upright_goals": 2,
+        "contacts": 7,
+        "effective": 4,
+        "falls": 9,
+        "outs": 1,
+        "timeouts": 12,
+        "paired_against_teacher": {
+          "gained": 0,
+          "lost": 1,
+          "exact_p": 1.0
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 4,
+            "effective": 4,
+            "falls": 1,
+            "outs": 1,
+            "timeouts": 2
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 3,
+            "effective": 0,
+            "falls": 2,
+            "outs": 0,
+            "timeouts": 4
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 1,
+            "outs": 0,
+            "timeouts": 5
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 5,
+            "outs": 0,
+            "timeouts": 1
+          }
+        }
+      },
+      "body-frame": {
+        "episodes": 24,
+        "upright_goals": 7,
+        "contacts": 14,
+        "effective": 11,
+        "falls": 6,
+        "outs": 4,
+        "timeouts": 7,
+        "paired_against_teacher": {
+          "gained": 4,
+          "lost": 0,
+          "exact_p": 0.125
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 4,
+            "effective": 4,
+            "falls": 0,
+            "outs": 1,
+            "timeouts": 3
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 4,
+            "effective": 2,
+            "falls": 2,
+            "outs": 1,
+            "timeouts": 2
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 2,
+            "effective": 1,
+            "falls": 2,
+            "outs": 1,
+            "timeouts": 2
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 4,
+            "effective": 4,
+            "falls": 2,
+            "outs": 1,
+            "timeouts": 0
+          }
+        }
+      },
+      "crouch": {
+        "episodes": 24,
+        "upright_goals": 3,
+        "contacts": 13,
+        "effective": 6,
+        "falls": 17,
+        "outs": 4,
+        "timeouts": 0,
+        "paired_against_teacher": {
+          "gained": 0,
+          "lost": 0,
+          "exact_p": 1.0
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 4,
+            "effective": 3,
+            "falls": 3,
+            "outs": 1,
+            "timeouts": 0
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 4,
+            "effective": 0,
+            "falls": 5,
+            "outs": 1,
+            "timeouts": 0
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 4,
+            "effective": 2,
+            "falls": 4,
+            "outs": 2,
+            "timeouts": 0
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 1,
+            "effective": 1,
+            "falls": 5,
+            "outs": 0,
+            "timeouts": 0
+          }
+        }
+      },
+      "foot-line": {
+        "episodes": 24,
+        "upright_goals": 3,
+        "contacts": 9,
+        "effective": 4,
+        "falls": 11,
+        "outs": 2,
+        "timeouts": 8,
+        "paired_against_teacher": {
+          "gained": 1,
+          "lost": 1,
+          "exact_p": 1.0
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 4,
+            "effective": 4,
+            "falls": 0,
+            "outs": 1,
+            "timeouts": 2
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 4,
+            "effective": 0,
+            "falls": 2,
+            "outs": 1,
+            "timeouts": 3
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 1,
+            "effective": 0,
+            "falls": 3,
+            "outs": 0,
+            "timeouts": 3
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 6,
+            "outs": 0,
+            "timeouts": 0
+          }
+        }
+      },
+      "goal-opening": {
+        "episodes": 24,
+        "upright_goals": 7,
+        "contacts": 12,
+        "effective": 9,
+        "falls": 6,
+        "outs": 2,
+        "timeouts": 9,
+        "paired_against_teacher": {
+          "gained": 4,
+          "lost": 0,
+          "exact_p": 0.125
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 4,
+            "contacts": 5,
+            "effective": 5,
+            "falls": 1,
+            "outs": 1,
+            "timeouts": 0
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 3,
+            "effective": 1,
+            "falls": 2,
+            "outs": 1,
+            "timeouts": 3
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 2,
+            "outs": 0,
+            "timeouts": 4
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 4,
+            "effective": 3,
+            "falls": 1,
+            "outs": 0,
+            "timeouts": 2
+          }
+        }
+      },
+      "goal-scale": {
+        "episodes": 24,
+        "upright_goals": 2,
+        "contacts": 4,
+        "effective": 2,
+        "falls": 8,
+        "outs": 0,
+        "timeouts": 14,
+        "paired_against_teacher": {
+          "gained": 0,
+          "lost": 1,
+          "exact_p": 1.0
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 0,
+            "outs": 0,
+            "timeouts": 4
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 2,
+            "effective": 0,
+            "falls": 3,
+            "outs": 0,
+            "timeouts": 3
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 1,
+            "outs": 0,
+            "timeouts": 5
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 4,
+            "outs": 0,
+            "timeouts": 2
+          }
+        }
+      },
+      "search-waypoint": {
+        "episodes": 24,
+        "upright_goals": 10,
+        "contacts": 24,
+        "effective": 16,
+        "falls": 8,
+        "outs": 6,
+        "timeouts": 0,
+        "paired_against_teacher": {
+          "gained": 9,
+          "lost": 2,
+          "exact_p": 0.0654296875
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 6,
+            "effective": 5,
+            "falls": 1,
+            "outs": 2,
+            "timeouts": 0
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 6,
+            "effective": 4,
+            "falls": 2,
+            "outs": 1,
+            "timeouts": 0
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 4,
+            "contacts": 6,
+            "effective": 6,
+            "falls": 0,
+            "outs": 2,
+            "timeouts": 0
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 6,
+            "effective": 1,
+            "falls": 5,
+            "outs": 1,
+            "timeouts": 0
+          }
+        }
+      },
+      "settle": {
+        "episodes": 24,
+        "upright_goals": 10,
+        "contacts": 14,
+        "effective": 13,
+        "falls": 1,
+        "outs": 4,
+        "timeouts": 8,
+        "paired_against_teacher": {
+          "gained": 7,
+          "lost": 0,
+          "exact_p": 0.015625
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 3,
+            "effective": 3,
+            "falls": 0,
+            "outs": 1,
+            "timeouts": 3
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 3,
+            "effective": 2,
+            "falls": 1,
+            "outs": 2,
+            "timeouts": 1
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 0,
+            "outs": 1,
+            "timeouts": 4
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 6,
+            "contacts": 6,
+            "effective": 6,
+            "falls": 0,
+            "outs": 0,
+            "timeouts": 0
+          }
+        }
+      },
+      "short-range": {
+        "episodes": 24,
+        "upright_goals": 1,
+        "contacts": 7,
+        "effective": 5,
+        "falls": 8,
+        "outs": 5,
+        "timeouts": 10,
+        "paired_against_teacher": {
+          "gained": 0,
+          "lost": 2,
+          "exact_p": 0.5
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 3,
+            "effective": 3,
+            "falls": 1,
+            "outs": 2,
+            "timeouts": 2
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 3,
+            "effective": 1,
+            "falls": 1,
+            "outs": 2,
+            "timeouts": 3
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 1,
+            "effective": 1,
+            "falls": 1,
+            "outs": 1,
+            "timeouts": 4
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 5,
+            "outs": 0,
+            "timeouts": 1
+          }
+        }
+      },
+      "side-skill": {
+        "episodes": 24,
+        "upright_goals": 3,
+        "contacts": 10,
+        "effective": 5,
+        "falls": 13,
+        "outs": 2,
+        "timeouts": 6,
+        "paired_against_teacher": {
+          "gained": 0,
+          "lost": 0,
+          "exact_p": 1.0
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 3,
+            "effective": 3,
+            "falls": 1,
+            "outs": 1,
+            "timeouts": 2
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 4,
+            "effective": 0,
+            "falls": 5,
+            "outs": 0,
+            "timeouts": 1
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 2,
+            "effective": 1,
+            "falls": 2,
+            "outs": 1,
+            "timeouts": 3
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 1,
+            "effective": 1,
+            "falls": 5,
+            "outs": 0,
+            "timeouts": 0
+          }
+        }
+      },
+      "teacher": {
+        "episodes": 24,
+        "upright_goals": 3,
+        "contacts": 7,
+        "effective": 4,
+        "falls": 13,
+        "outs": 1,
+        "timeouts": 7,
+        "paired_against_teacher": {
+          "gained": 0,
+          "lost": 0,
+          "exact_p": 1.0
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 3,
+            "effective": 3,
+            "falls": 1,
+            "outs": 1,
+            "timeouts": 2
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 2,
+            "effective": 0,
+            "falls": 4,
+            "outs": 0,
+            "timeouts": 2
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 1,
+            "effective": 0,
+            "falls": 3,
+            "outs": 0,
+            "timeouts": 3
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 1,
+            "effective": 1,
+            "falls": 5,
+            "outs": 0,
+            "timeouts": 0
+          }
+        }
+      },
+      "tilt-brake": {
+        "episodes": 24,
+        "upright_goals": 8,
+        "contacts": 21,
+        "effective": 19,
+        "falls": 2,
+        "outs": 11,
+        "timeouts": 3,
+        "paired_against_teacher": {
+          "gained": 5,
+          "lost": 0,
+          "exact_p": 0.0625
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 5,
+            "effective": 5,
+            "falls": 0,
+            "outs": 3,
+            "timeouts": 1
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 4,
+            "effective": 3,
+            "falls": 1,
+            "outs": 2,
+            "timeouts": 2
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 6,
+            "effective": 6,
+            "falls": 0,
+            "outs": 3,
+            "timeouts": 0
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 6,
+            "effective": 5,
+            "falls": 1,
+            "outs": 3,
+            "timeouts": 0
+          }
+        }
+      },
+      "early-runup": {
+        "episodes": 24,
+        "upright_goals": 12,
+        "contacts": 20,
+        "effective": 19,
+        "falls": 2,
+        "outs": 8,
+        "timeouts": 2,
+        "paired_against_teacher": {
+          "gained": 9,
+          "lost": 0,
+          "exact_p": 0.00390625
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 4,
+            "contacts": 5,
+            "effective": 5,
+            "falls": 0,
+            "outs": 1,
+            "timeouts": 1
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 4,
+            "effective": 4,
+            "falls": 2,
+            "outs": 3,
+            "timeouts": 0
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 5,
+            "effective": 4,
+            "falls": 0,
+            "outs": 4,
+            "timeouts": 1
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 6,
+            "contacts": 6,
+            "effective": 6,
+            "falls": 0,
+            "outs": 0,
+            "timeouts": 0
+          }
+        }
+      },
+      "trajectory-replay": {
+        "episodes": 24,
+        "upright_goals": 1,
+        "contacts": 5,
+        "effective": 2,
+        "falls": 22,
+        "outs": 1,
+        "timeouts": 0,
+        "paired_against_teacher": {
+          "gained": 0,
+          "lost": 2,
+          "exact_p": 0.5
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 3,
+            "effective": 2,
+            "falls": 4,
+            "outs": 1,
+            "timeouts": 0
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 2,
+            "effective": 0,
+            "falls": 6,
+            "outs": 0,
+            "timeouts": 0
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 6,
+            "outs": 0,
+            "timeouts": 0
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 6,
+            "outs": 0,
+            "timeouts": 0
+          }
+        }
+      },
+      "trajectory-sensors": {
+        "episodes": 24,
+        "upright_goals": 3,
+        "contacts": 10,
+        "effective": 6,
+        "falls": 10,
+        "outs": 3,
+        "timeouts": 8,
+        "paired_against_teacher": {
+          "gained": 0,
+          "lost": 0,
+          "exact_p": 1.0
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 5,
+            "effective": 3,
+            "falls": 1,
+            "outs": 1,
+            "timeouts": 2
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 4,
+            "effective": 2,
+            "falls": 2,
+            "outs": 2,
+            "timeouts": 2
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 3,
+            "outs": 0,
+            "timeouts": 3
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 1,
+            "effective": 1,
+            "falls": 4,
+            "outs": 0,
+            "timeouts": 1
+          }
+        }
+      },
+      "routed": {
+        "episodes": 24,
+        "upright_goals": 10,
+        "contacts": 12,
+        "effective": 11,
+        "falls": 2,
+        "outs": 0,
+        "timeouts": 12,
+        "paired_against_teacher": {
+          "gained": 7,
+          "lost": 0,
+          "exact_p": 0.015625
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 3,
+            "effective": 3,
+            "falls": 0,
+            "outs": 0,
+            "timeouts": 3
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 0,
+            "outs": 0,
+            "timeouts": 5
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 0,
+            "outs": 0,
+            "timeouts": 4
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 4,
+            "contacts": 5,
+            "effective": 4,
+            "falls": 2,
+            "outs": 0,
+            "timeouts": 0
+          }
+        }
+      },
+      "single": {
+        "episodes": 24,
+        "upright_goals": 2,
+        "contacts": 3,
+        "effective": 2,
+        "falls": 22,
+        "outs": 0,
+        "timeouts": 0,
+        "paired_against_teacher": {
+          "gained": 1,
+          "lost": 2,
+          "exact_p": 1.0
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 1,
+            "effective": 0,
+            "falls": 6,
+            "outs": 0,
+            "timeouts": 0
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 1,
+            "effective": 1,
+            "falls": 5,
+            "outs": 0,
+            "timeouts": 0
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 6,
+            "outs": 0,
+            "timeouts": 0
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 1,
+            "effective": 1,
+            "falls": 5,
+            "outs": 0,
+            "timeouts": 0
+          }
+        }
+      },
+      "triple": {
+        "episodes": 24,
+        "upright_goals": 0,
+        "contacts": 0,
+        "effective": 0,
+        "falls": 24,
+        "outs": 0,
+        "timeouts": 0,
+        "paired_against_teacher": {
+          "gained": 0,
+          "lost": 3,
+          "exact_p": 0.25
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 6,
+            "outs": 0,
+            "timeouts": 0
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 6,
+            "outs": 0,
+            "timeouts": 0
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 6,
+            "outs": 0,
+            "timeouts": 0
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 6,
+            "outs": 0,
+            "timeouts": 0
+          }
+        }
+      }
+    },
+    "second-starts": {
+      "settle": {
+        "episodes": 24,
+        "upright_goals": 8,
+        "contacts": 13,
+        "effective": 12,
+        "falls": 4,
+        "outs": 4,
+        "timeouts": 8,
+        "paired_against_teacher": {
+          "gained": 6,
+          "lost": 3,
+          "exact_p": 0.5078125
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 4,
+            "effective": 4,
+            "falls": 0,
+            "outs": 1,
+            "timeouts": 2
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 3,
+            "effective": 3,
+            "falls": 1,
+            "outs": 2,
+            "timeouts": 2
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 2,
+            "effective": 1,
+            "falls": 2,
+            "outs": 0,
+            "timeouts": 3
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 4,
+            "effective": 4,
+            "falls": 1,
+            "outs": 1,
+            "timeouts": 1
+          }
+        }
+      },
+      "teacher": {
+        "episodes": 24,
+        "upright_goals": 5,
+        "contacts": 9,
+        "effective": 6,
+        "falls": 10,
+        "outs": 2,
+        "timeouts": 7,
+        "paired_against_teacher": {
+          "gained": 0,
+          "lost": 0,
+          "exact_p": 1.0
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 3,
+            "effective": 3,
+            "falls": 0,
+            "outs": 0,
+            "timeouts": 3
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 4,
+            "effective": 1,
+            "falls": 2,
+            "outs": 2,
+            "timeouts": 2
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 4,
+            "outs": 0,
+            "timeouts": 2
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 4,
+            "outs": 0,
+            "timeouts": 0
+          }
+        }
+      },
+      "routed": {
+        "episodes": 24,
+        "upright_goals": 8,
+        "contacts": 13,
+        "effective": 13,
+        "falls": 2,
+        "outs": 2,
+        "timeouts": 12,
+        "paired_against_teacher": {
+          "gained": 5,
+          "lost": 2,
+          "exact_p": 0.453125
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 3,
+            "effective": 3,
+            "falls": 1,
+            "outs": 0,
+            "timeouts": 3
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 3,
+            "effective": 3,
+            "falls": 0,
+            "outs": 1,
+            "timeouts": 5
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 1,
+            "effective": 1,
+            "falls": 1,
+            "outs": 0,
+            "timeouts": 4
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 5,
+            "contacts": 6,
+            "effective": 6,
+            "falls": 0,
+            "outs": 1,
+            "timeouts": 0
+          }
+        }
+      },
+      "routed-affine": {
+        "episodes": 24,
+        "upright_goals": 10,
+        "contacts": 18,
+        "effective": 15,
+        "falls": 3,
+        "outs": 5,
+        "timeouts": 6,
+        "paired_against_teacher": {
+          "gained": 8,
+          "lost": 3,
+          "exact_p": 0.2265625
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 0,
+            "outs": 1,
+            "timeouts": 4
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 4,
+            "effective": 3,
+            "falls": 1,
+            "outs": 3,
+            "timeouts": 2
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 5,
+            "contacts": 6,
+            "effective": 5,
+            "falls": 1,
+            "outs": 0,
+            "timeouts": 0
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 4,
+            "contacts": 6,
+            "effective": 5,
+            "falls": 1,
+            "outs": 1,
+            "timeouts": 0
+          }
+        }
+      },
+      "routed-mixed": {
+        "episodes": 24,
+        "upright_goals": 8,
+        "contacts": 21,
+        "effective": 14,
+        "falls": 7,
+        "outs": 5,
+        "timeouts": 4,
+        "paired_against_teacher": {
+          "gained": 6,
+          "lost": 3,
+          "exact_p": 0.5078125
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 4,
+            "contacts": 5,
+            "effective": 5,
+            "falls": 0,
+            "outs": 1,
+            "timeouts": 1
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 4,
+            "effective": 2,
+            "falls": 2,
+            "outs": 1,
+            "timeouts": 2
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 6,
+            "effective": 5,
+            "falls": 1,
+            "outs": 2,
+            "timeouts": 0
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 6,
+            "effective": 2,
+            "falls": 4,
+            "outs": 1,
+            "timeouts": 1
+          }
+        }
+      }
+    },
+    "distillation": {
+      "blend-25": {
+        "episodes": 24,
+        "upright_goals": 5,
+        "contacts": 12,
+        "effective": 8,
+        "falls": 8,
+        "outs": 4,
+        "timeouts": 7,
+        "paired_against_teacher": {
+          "gained": 1,
+          "lost": 1,
+          "exact_p": 1.0
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 5,
+            "effective": 4,
+            "falls": 1,
+            "outs": 2,
+            "timeouts": 1
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 5,
+            "effective": 2,
+            "falls": 2,
+            "outs": 2,
+            "timeouts": 1
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 1,
+            "outs": 0,
+            "timeouts": 5
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 4,
+            "outs": 0,
+            "timeouts": 0
+          }
+        }
+      },
+      "blend-50": {
+        "episodes": 24,
+        "upright_goals": 5,
+        "contacts": 10,
+        "effective": 9,
+        "falls": 4,
+        "outs": 4,
+        "timeouts": 11,
+        "paired_against_teacher": {
+          "gained": 1,
+          "lost": 1,
+          "exact_p": 1.0
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 5,
+            "effective": 5,
+            "falls": 0,
+            "outs": 2,
+            "timeouts": 1
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 2,
+            "effective": 1,
+            "falls": 1,
+            "outs": 1,
+            "timeouts": 4
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 1,
+            "effective": 1,
+            "falls": 0,
+            "outs": 1,
+            "timeouts": 5
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 3,
+            "outs": 0,
+            "timeouts": 1
+          }
+        }
+      },
+      "blend-75": {
+        "episodes": 24,
+        "upright_goals": 7,
+        "contacts": 12,
+        "effective": 9,
+        "falls": 5,
+        "outs": 3,
+        "timeouts": 9,
+        "paired_against_teacher": {
+          "gained": 4,
+          "lost": 2,
+          "exact_p": 0.6875
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 5,
+            "effective": 4,
+            "falls": 0,
+            "outs": 1,
+            "timeouts": 2
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 3,
+            "effective": 3,
+            "falls": 0,
+            "outs": 1,
+            "timeouts": 3
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 2,
+            "effective": 0,
+            "falls": 2,
+            "outs": 1,
+            "timeouts": 3
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 3,
+            "outs": 0,
+            "timeouts": 1
+          }
+        }
+      },
+      "distill": {
+        "episodes": 24,
+        "upright_goals": 3,
+        "contacts": 5,
+        "effective": 5,
+        "falls": 15,
+        "outs": 2,
+        "timeouts": 4,
+        "paired_against_teacher": {
+          "gained": 3,
+          "lost": 5,
+          "exact_p": 0.7265625
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 5,
+            "outs": 0,
+            "timeouts": 1
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 5,
+            "outs": 0,
+            "timeouts": 1
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 3,
+            "outs": 0,
+            "timeouts": 1
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 3,
+            "effective": 3,
+            "falls": 2,
+            "outs": 2,
+            "timeouts": 1
+          }
+        }
+      },
+      "distill_feedback": {
+        "episodes": 24,
+        "upright_goals": 2,
+        "contacts": 6,
+        "effective": 5,
+        "falls": 17,
+        "outs": 3,
+        "timeouts": 2,
+        "paired_against_teacher": {
+          "gained": 1,
+          "lost": 4,
+          "exact_p": 0.375
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 4,
+            "outs": 1,
+            "timeouts": 0
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 2,
+            "effective": 1,
+            "falls": 5,
+            "outs": 1,
+            "timeouts": 0
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 4,
+            "outs": 0,
+            "timeouts": 2
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 4,
+            "outs": 1,
+            "timeouts": 0
+          }
+        }
+      },
+      "distill_refined": {
+        "episodes": 24,
+        "upright_goals": 2,
+        "contacts": 6,
+        "effective": 5,
+        "falls": 17,
+        "outs": 3,
+        "timeouts": 2,
+        "paired_against_teacher": {
+          "gained": 1,
+          "lost": 4,
+          "exact_p": 0.375
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 4,
+            "outs": 1,
+            "timeouts": 0
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 2,
+            "effective": 1,
+            "falls": 5,
+            "outs": 1,
+            "timeouts": 0
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 4,
+            "outs": 0,
+            "timeouts": 2
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 4,
+            "outs": 1,
+            "timeouts": 0
+          }
+        }
+      },
+      "gated": {
+        "episodes": 24,
+        "upright_goals": 7,
+        "contacts": 13,
+        "effective": 11,
+        "falls": 7,
+        "outs": 3,
+        "timeouts": 7,
+        "paired_against_teacher": {
+          "gained": 4,
+          "lost": 2,
+          "exact_p": 0.6875
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 3,
+            "effective": 3,
+            "falls": 1,
+            "outs": 1,
+            "timeouts": 2
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 3,
+            "effective": 3,
+            "falls": 1,
+            "outs": 1,
+            "timeouts": 3
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 4,
+            "effective": 3,
+            "falls": 2,
+            "outs": 1,
+            "timeouts": 1
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 3,
+            "effective": 2,
+            "falls": 3,
+            "outs": 0,
+            "timeouts": 1
+          }
+        }
+      },
+      "reference_first": {
+        "episodes": 24,
+        "upright_goals": 8,
+        "contacts": 14,
+        "effective": 13,
+        "falls": 2,
+        "outs": 5,
+        "timeouts": 9,
+        "paired_against_teacher": {
+          "gained": 4,
+          "lost": 1,
+          "exact_p": 0.375
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 5,
+            "effective": 5,
+            "falls": 0,
+            "outs": 2,
+            "timeouts": 1
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 3,
+            "effective": 3,
+            "falls": 0,
+            "outs": 2,
+            "timeouts": 3
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 1,
+            "effective": 0,
+            "falls": 2,
+            "outs": 0,
+            "timeouts": 4
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 4,
+            "contacts": 5,
+            "effective": 5,
+            "falls": 0,
+            "outs": 1,
+            "timeouts": 1
+          }
+        }
+      },
+      "settle": {
+        "episodes": 24,
+        "upright_goals": 8,
+        "contacts": 15,
+        "effective": 12,
+        "falls": 4,
+        "outs": 4,
+        "timeouts": 8,
+        "paired_against_teacher": {
+          "gained": 5,
+          "lost": 2,
+          "exact_p": 0.453125
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 4,
+            "effective": 4,
+            "falls": 0,
+            "outs": 2,
+            "timeouts": 2
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 4,
+            "effective": 3,
+            "falls": 1,
+            "outs": 2,
+            "timeouts": 2
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 3,
+            "effective": 1,
+            "falls": 2,
+            "outs": 0,
+            "timeouts": 3
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 4,
+            "contacts": 4,
+            "effective": 4,
+            "falls": 1,
+            "outs": 0,
+            "timeouts": 1
+          }
+        }
+      },
+      "student_first": {
+        "episodes": 24,
+        "upright_goals": 9,
+        "contacts": 11,
+        "effective": 11,
+        "falls": 10,
+        "outs": 1,
+        "timeouts": 4,
+        "paired_against_teacher": {
+          "gained": 6,
+          "lost": 2,
+          "exact_p": 0.2890625
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 3,
+            "contacts": 4,
+            "effective": 4,
+            "falls": 2,
+            "outs": 0,
+            "timeouts": 1
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 3,
+            "outs": 1,
+            "timeouts": 1
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 1,
+            "effective": 1,
+            "falls": 3,
+            "outs": 0,
+            "timeouts": 2
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 4,
+            "contacts": 4,
+            "effective": 4,
+            "falls": 2,
+            "outs": 0,
+            "timeouts": 0
+          }
+        }
+      },
+      "teacher": {
+        "episodes": 24,
+        "upright_goals": 5,
+        "contacts": 10,
+        "effective": 8,
+        "falls": 9,
+        "outs": 2,
+        "timeouts": 8,
+        "paired_against_teacher": {
+          "gained": 0,
+          "lost": 0,
+          "exact_p": 1.0
+        },
+        "distance": {
+          "0.4": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 4,
+            "effective": 4,
+            "falls": 0,
+            "outs": 2,
+            "timeouts": 2
+          },
+          "0.8": {
+            "episodes": 6,
+            "upright_goals": 1,
+            "contacts": 4,
+            "effective": 2,
+            "falls": 2,
+            "outs": 0,
+            "timeouts": 3
+          },
+          "1.5": {
+            "episodes": 6,
+            "upright_goals": 0,
+            "contacts": 0,
+            "effective": 0,
+            "falls": 3,
+            "outs": 0,
+            "timeouts": 3
+          },
+          "3.0": {
+            "episodes": 6,
+            "upright_goals": 2,
+            "contacts": 2,
+            "effective": 2,
+            "falls": 4,
+            "outs": 0,
+            "timeouts": 0
+          }
+        }
+      }
+    }
+  },
+  "retrospective_training_coverage": {
+    "screen": {
+      "n": 24,
+      "any_tested_policy_scored": 24,
+      "missing_layouts": []
+    },
+    "second-starts": {
+      "n": 24,
+      "any_tested_policy_scored": 20,
+      "missing_layouts": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "distillation": {
+      "n": 24,
+      "any_tested_policy_scored": 20,
+      "missing_layouts": [
+        7,
+        13,
+        17,
+        23
+      ]
+    }
+  },
+  "instructor_episode_code_on_independent_starts": {
+    "9274800-24": {
+      "teacher": {
+        "n": 24,
+        "goals": 3,
+        "contacts": 8,
+        "falls": 11,
+        "effective": 4,
+        "score": 2.4479166666666665
+      }
+    },
+    "9333600-24": {
+      "native_rl-routed": {
+        "n": 24,
+        "goals": 8,
+        "contacts": 14,
+        "falls": 3,
+        "effective": 14,
+        "score": 5.9375
+      },
+      "steering-affine": {
+        "n": 24,
+        "goals": 5,
+        "contacts": 21,
+        "falls": 10,
+        "effective": 20,
+        "score": 5.572916666666667
+      },
+      "steering-forward": {
+        "n": 24,
+        "goals": 3,
+        "contacts": 8,
+        "falls": 13,
+        "effective": 8,
+        "score": 2.65625
+      },
+      "steering-routed-affine": {
+        "n": 24,
+        "goals": 3,
+        "contacts": 19,
+        "falls": 6,
+        "effective": 16,
+        "score": 4.21875
+      },
+      "steering-routed-memory": {
+        "n": 24,
+        "goals": 9,
+        "contacts": 17,
+        "falls": 3,
+        "effective": 17,
+        "score": 6.875
+      },
+      "steering-routed-mixed": {
+        "n": 24,
+        "goals": 14,
+        "contacts": 22,
+        "falls": 1,
+        "effective": 22,
+        "score": 10.0
+      },
+      "steering-visibility": {
+        "n": 24,
+        "goals": 0,
+        "contacts": 7,
+        "falls": 12,
+        "effective": 5,
+        "score": 0.9895833333333334
+      },
+      "teacher": {
+        "n": 24,
+        "goals": 4,
+        "contacts": 7,
+        "falls": 9,
+        "effective": 6,
+        "score": 2.9166666666666665
+      }
+    },
+    "9383200-40": {
+      "course-submission-actor": {
+        "n": 40,
+        "goals": 18,
+        "contacts": 35,
+        "falls": 7,
+        "effective": 34,
+        "score": 8.3125
+      },
+      "teacher": {
+        "n": 40,
+        "goals": 8,
+        "contacts": 15,
+        "falls": 12,
+        "effective": 10,
+        "score": 3.5
+      }
+    }
+  }
+}

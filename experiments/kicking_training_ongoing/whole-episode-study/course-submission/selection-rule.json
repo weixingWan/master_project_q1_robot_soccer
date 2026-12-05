@@ -1,0 +1,21 @@
+{
+  "candidates": [
+    "native_rl-routed",
+    "steering-affine",
+    "steering-forward",
+    "steering-visibility",
+    "steering-routed-affine",
+    "steering-routed-memory",
+    "steering-routed-mixed"
+  ],
+  "cohort": "independent exact episode, 9333600 to 9333623",
+  "rank": [
+    "verified goals",
+    "fewer falls",
+    "more effective kicks",
+    "more foot contacts",
+    "lexicographic name"
+  ],
+  "eligible": "strictly more verified goals than the teacher on matching starts",
+  "course": "one frozen finalist, reporting only"
+}

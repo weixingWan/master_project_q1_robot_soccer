@@ -1,0 +1,29 @@
+{
+  "name": "routed",
+  "settled": 6,
+  "lanes": [
+    [
+      248,
+      144,
+      793,
+      340,
+      433,
+      619,
+      937
+    ],
+    41,
+    56,
+    14,
+    62,
+    [
+      104,
+      32
+    ]
+  ],
+  "clock_mae": 0.009580010548233986,
+  "early_teacher_rmse": 0.4566585421562195,
+  "early_candidate_rmse": 0.03757720813155174,
+  "late_action_rmse": 0.0062710256315767765,
+  "early_first5_error": 0.019924774765968323,
+  "source_episodes": 56
+}

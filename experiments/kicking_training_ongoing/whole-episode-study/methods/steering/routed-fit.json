@@ -1,0 +1,105 @@
+{
+  "sources": [
+    "native/screen/action-filter/3670000.npz",
+    "native/screen/action-filter/3670002.npz",
+    "native/screen/action-filter/3670003.npz",
+    "native/screen/action-filter/3670019.npz",
+    "native/screen/action-filter/3670023.npz",
+    "native/screen/action-filter/3670051.npz",
+    "native/screen/action-filter/3670058.npz",
+    "native/screen/action-filter/3670062.npz",
+    "native/screen/ball-memory/3670001.npz",
+    "native/screen/ball-memory/3670002.npz",
+    "native/screen/ball-memory/3670003.npz",
+    "native/screen/ball-memory/3670013.npz",
+    "native/screen/ball-memory/3670086.npz",
+    "native/screen/behind-ball/3670002.npz",
+    "native/screen/behind-ball/3670003.npz",
+    "native/screen/body-frame/3670002.npz",
+    "native/screen/body-frame/3670003.npz",
+    "native/screen/body-frame/3670010.npz",
+    "native/screen/body-frame/3670016.npz",
+    "native/screen/body-frame/3670019.npz",
+    "native/screen/body-frame/3670023.npz",
+    "native/screen/body-frame/3670062.npz",
+    "native/screen/crouch/3670002.npz",
+    "native/screen/crouch/3670003.npz",
+    "native/screen/crouch/3670019.npz",
+    "native/screen/foot-line/3670001.npz",
+    "native/screen/foot-line/3670002.npz",
+    "native/screen/foot-line/3670003.npz",
+    "native/screen/goal-scale/3670002.npz",
+    "native/screen/goal-scale/3670003.npz",
+    "native/screen/search-waypoint/3670000.npz",
+    "native/screen/search-waypoint/3670002.npz",
+    "native/screen/search-waypoint/3670005.npz",
+    "native/screen/search-waypoint/3670007.npz",
+    "native/screen/search-waypoint/3670008.npz",
+    "native/screen/search-waypoint/3670009.npz",
+    "native/screen/search-waypoint/3670013.npz",
+    "native/screen/search-waypoint/3670014.npz",
+    "native/screen/search-waypoint/3670016.npz",
+    "native/screen/search-waypoint/3670055.npz",
+    "native/screen/settle/3670002.npz",
+    "native/screen/settle/3670003.npz",
+    "native/screen/settle/3670009.npz",
+    "native/screen/settle/3670019.npz",
+    "native/screen/settle/3670021.npz",
+    "native/screen/settle/3670023.npz",
+    "native/screen/settle/3670052.npz",
+    "native/screen/settle/3670058.npz",
+    "native/screen/settle/3670060.npz",
+    "native/screen/settle/3670062.npz",
+    "native/screen/short-range/3670003.npz",
+    "native/screen/side-skill/3670002.npz",
+    "native/screen/side-skill/3670003.npz",
+    "native/screen/teacher/3670002.npz",
+    "native/screen/teacher/3670003.npz",
+    "native/screen/teacher/3670019.npz"
+  ],
+  "coefficients": [
+    [
+      -0.01253464911133051,
+      0.019415535032749176,
+      -0.9603573083877563,
+      -0.0009807064197957516,
+      -0.014373717829585075,
+      0.7658429145812988,
+      -0.23459376394748688
+    ],
+    [
+      -0.0038725954946130514,
+      -0.10139941424131393,
+      -0.06929478049278259,
+      -0.004740098025649786,
+      0.09444110840559006,
+      0.1090974435210228,
+      -0.017605667933821678
+    ]
+  ],
+  "intercept": [
+    0.26386985182762146,
+    -0.02486686408519745
+  ],
+  "train_frames": 6000,
+  "other_layout_frames": 720,
+  "features": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "withheld_vector_rmse": 0.11604885011911392,
+  "visibility": {
+    "max_action_error_from_compilation": 1.7881393432617188e-07
+  },
+  "forward": {
+    "max_action_error_from_compilation": 2.384185791015625e-07
+  },
+  "affine": {
+    "max_action_error_from_compilation": 2.384185791015625e-07
+  }
+}
