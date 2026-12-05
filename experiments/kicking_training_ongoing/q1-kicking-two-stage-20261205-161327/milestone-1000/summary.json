@@ -1,0 +1,118 @@
+{
+  "run": "q1-kicking-two-stage-20261205-161327",
+  "round": 1000,
+  "stage": "kick_upright",
+  "selected_round": 0,
+  "deployment": "Instructor baseline",
+  "formal_goal_promotions": 0,
+  "stage1_handoff_round": null,
+  "panel": {
+    "episodes": 22,
+    "contacts": 10,
+    "stable_kicks": 8,
+    "effective_kicks": 7,
+    "verified_goals": 6,
+    "falls": 8,
+    "upright_goals": 6,
+    "mean_post_touch_displacement_m": 2.5937542013881516,
+    "mean_post_touch_progress_m": 1.9395162379689195
+  },
+  "working_panel": {
+    "episodes": 22,
+    "contacts": 10,
+    "stable_kicks": 8,
+    "effective_kicks": 7,
+    "verified_goals": 6,
+    "falls": 8,
+    "upright_goals": 6,
+    "mean_post_touch_displacement_m": 2.5937542013881516,
+    "mean_post_touch_progress_m": 1.9395162379689195
+  },
+  "teacher_sha256": "66faa8a2e8c9f4064477d5cb422bb14265996343e462ee4424a648de6ce9d65e",
+  "training_commit": "2e725286649fc9a26acc0f1e73391e69c1cba4c4",
+  "handoff_rule": {
+    "first_round": 1,
+    "minimum_upright_goal_gain": 7,
+    "panels": [
+      22,
+      24
+    ],
+    "training_commit": "2e725286649fc9a26acc0f1e73391e69c1cba4c4",
+    "metric": "upright_goals",
+    "replay_admission": "verified_upright_goals"
+  },
+  "course_grader_revision": "a16664cc2ff785dac42943b9ce3b55958f51cd3d",
+  "initialization": "teacher_actor_fresh_world_critic_and_optimizers",
+  "dataset_expansion": {
+    "splits": {
+      "train": 1247,
+      "test": 313,
+      "validation": 153
+    },
+    "original_splits": {
+      "train": 152,
+      "test": 39,
+      "validation": 22
+    },
+    "added_successes": 1500,
+    "data_index_sha256": "926a4c9f167fb848cd23c897ba019e3fa7124b7c9d48d7d22b2a19e7957d22cf",
+    "source_index_sha256": "206a0a839c8e9a6b61c449c1407d8a8f9c7598e503e9add9dd92cc276ef9ceac",
+    "per_round_validation_episodes": 22
+  },
+  "bootstrap_manifest_sha256": "81a1b788803708843ca1a5311a37ce3bae5de79c499714b8bf8443a2764937d9",
+  "historical_behaviors": {
+    "teacher": 215,
+    "accepted_actor": 3
+  },
+  "historical_source_runs": {
+    "q1-robot-supermimic-20261205-111627": 109,
+    "q1-robot-supermimic-20261205-103145": 3,
+    "q1-kicking-two-stage-20261205-132641": 66,
+    "q1-kicking-two-stage-20261205-144222": 29,
+    "q1-kicking-two-stage-20261205-154238": 11
+  },
+  "predictor_window_mix": {
+    "first_round": 1,
+    "last_round": 1000,
+    "rounds_measured": 1000,
+    "target_perturbed_fraction": 0.8,
+    "world": {
+      "reference": 256000,
+      "perturbed": 1024000,
+      "perturbed_fraction": 0.8
+    },
+    "critic": {
+      "reference": 25600,
+      "perturbed": 102400,
+      "perturbed_fraction": 0.8
+    }
+  },
+  "goal_rule": {
+    "first_round": 1,
+    "minimum_goal_gain": 1,
+    "reference": "instructor",
+    "panels": [
+      22,
+      24
+    ],
+    "training_commit": "2e725286649fc9a26acc0f1e73391e69c1cba4c4"
+  },
+  "reference_training_goals": 1247,
+  "fixed_perturbed_goals": 2692,
+  "live_perturbed_goals": 252,
+  "active_perturbed_goals": 2944,
+  "active_perturbed_fraction": 0.7024576473395371,
+  "perturbed_goal_target_fraction": 0.7,
+  "perturbed_goal_target_reached": true,
+  "initial_training_commit": "2e725286649fc9a26acc0f1e73391e69c1cba4c4",
+  "fixed_perturbed_replay": {
+    "first_round": 1,
+    "seed_start": 3750000,
+    "seed_stop": 3950000,
+    "training_commit": "2e725286649fc9a26acc0f1e73391e69c1cba4c4"
+  },
+  "checkpoint_sha256": "cd104ceb80b97acfb6a06d08a28c8bf6d1b8bd176ea64a78900a4ac9cdbff10e",
+  "course_score": 3.46875,
+  "course_goals": 8,
+  "course_falls": 13
+}

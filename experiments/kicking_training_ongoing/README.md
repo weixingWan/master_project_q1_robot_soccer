@@ -34,3 +34,5 @@ assessment.
 [Two-stage kicking training `q1-kicking-two-stage-20261205-132641`](q1-kicking-two-stage-20261205-132641/README.md)
 
 [Two-stage kicking training `q1-kicking-two-stage-20261205-144222`](q1-kicking-two-stage-20261205-144222/README.md)
+
+[Two-stage kicking training `q1-kicking-two-stage-20261205-161327`](q1-kicking-two-stage-20261205-161327/README.md)
