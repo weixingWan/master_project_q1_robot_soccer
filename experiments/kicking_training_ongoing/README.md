@@ -1,5 +1,7 @@
 # Kicking training progress
 
+[Second training run](second-run/README.md)
+
 Training started from the instructor's `model_17800.pth` with seed 0 and the
 team's 152 training and 22 validation episodes. The round limit is 20,000.
 From round 2,743, an eligible Actor candidate needs at least 0.3 cm mean
