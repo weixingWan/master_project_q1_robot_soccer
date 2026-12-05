@@ -30,3 +30,5 @@ assessment.
 [100-round continuation, official assessment and paired development comparison](wide-100/README.md)
 
 [Fresh 20,000-round run `q1-robot-supermimic-20261205-111627`](q1-robot-supermimic-20261205-111627/README.md)
+
+[Two-stage kicking training `q1-kicking-two-stage-20261205-132641`](q1-kicking-two-stage-20261205-132641/README.md)
