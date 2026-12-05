@@ -1,0 +1,547 @@
+{
+  "round": 1000,
+  "selected_actor_round": 0,
+  "checkpoint_sha256": "cd104ceb80b97acfb6a06d08a28c8bf6d1b8bd176ea64a78900a4ac9cdbff10e",
+  "source_reports_sha256": "2bf0db5c70a8966748f2cd4fa269d5a885e0dde2a4fcdb897d14a2dc036e81e7",
+  "video_sha256": "d89d988ada07bc6a627876f2eb466a92d46ac7e9ade6c3748b454311e02075ea",
+  "width": 1280,
+  "height": 720,
+  "codec": "H.264",
+  "pixel_format": "yuv420p",
+  "playback_speed": 2,
+  "fps": 20,
+  "duration_s": 401.4,
+  "verification_upright_goals": 6,
+  "assessment_goals": 8,
+  "assessment_score": 3.46875,
+  "sections": [
+    {
+      "panel": "verification",
+      "start_s": 2.0,
+      "end_s": 120.05,
+      "groups": [
+        {
+          "start_s": 2.0,
+          "runs": [
+            {
+              "episode": 1,
+              "seed": 6000001,
+              "terminal": "GOAL",
+              "duration_s": 29.519999999994518,
+              "first_touch_s": 27.31599999999574
+            },
+            {
+              "episode": 2,
+              "seed": 6000002,
+              "terminal": "GOAL",
+              "duration_s": 3.399999999999847,
+              "first_touch_s": 0.6540000000000005
+            },
+            {
+              "episode": 3,
+              "seed": 6000003,
+              "terminal": "GOAL",
+              "duration_s": 2.4599999999999507,
+              "first_touch_s": 0.6500000000000005
+            },
+            {
+              "episode": 4,
+              "seed": 6000004,
+              "terminal": "OUT",
+              "duration_s": 33.939999999995514,
+              "first_touch_s": 1.482000000000001
+            }
+          ]
+        },
+        {
+          "start_s": 20.05,
+          "runs": [
+            {
+              "episode": 5,
+              "seed": 6000005,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.02000000002739,
+              "first_touch_s": null
+            },
+            {
+              "episode": 6,
+              "seed": 6000006,
+              "terminal": "GOAL",
+              "duration_s": 21.459999999998985,
+              "first_touch_s": 18.736000000000494
+            },
+            {
+              "episode": 7,
+              "seed": 6000007,
+              "terminal": "OUT",
+              "duration_s": 18.500000000000625,
+              "first_touch_s": 8.65599999999956
+            },
+            {
+              "episode": 8,
+              "seed": 6000008,
+              "terminal": "FALL",
+              "duration_s": 1.5200000000000011,
+              "first_touch_s": 0.9780000000000008
+            }
+          ]
+        },
+        {
+          "start_s": 51.15,
+          "runs": [
+            {
+              "episode": 9,
+              "seed": 6000009,
+              "terminal": "FALL",
+              "duration_s": 1.6400000000000012,
+              "first_touch_s": 0.9680000000000007
+            },
+            {
+              "episode": 10,
+              "seed": 6000010,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.02000000002739,
+              "first_touch_s": null
+            },
+            {
+              "episode": 11,
+              "seed": 6000011,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.02000000002739,
+              "first_touch_s": null
+            },
+            {
+              "episode": 12,
+              "seed": 6000012,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.02000000002739,
+              "first_touch_s": null
+            }
+          ]
+        },
+        {
+          "start_s": 82.25,
+          "runs": [
+            {
+              "episode": 13,
+              "seed": 6000014,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.02000000002739,
+              "first_touch_s": null
+            },
+            {
+              "episode": 14,
+              "seed": 6000015,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.02000000002739,
+              "first_touch_s": null
+            },
+            {
+              "episode": 15,
+              "seed": 6000016,
+              "terminal": "FALL",
+              "duration_s": 1.1600000000000008,
+              "first_touch_s": null
+            },
+            {
+              "episode": 16,
+              "seed": 6000017,
+              "terminal": "FALL",
+              "duration_s": 1.460000000000001,
+              "first_touch_s": null
+            }
+          ]
+        },
+        {
+          "start_s": 113.35,
+          "runs": [
+            {
+              "episode": 17,
+              "seed": 6000018,
+              "terminal": "GOAL",
+              "duration_s": 7.699999999999374,
+              "first_touch_s": 5.0619999999996645
+            },
+            {
+              "episode": 18,
+              "seed": 6000019,
+              "terminal": "GOAL",
+              "duration_s": 6.999999999999451,
+              "first_touch_s": 4.64599999999971
+            },
+            {
+              "episode": 19,
+              "seed": 6000020,
+              "terminal": "FALL",
+              "duration_s": 1.260000000000001,
+              "first_touch_s": null
+            },
+            {
+              "episode": 20,
+              "seed": 6000021,
+              "terminal": "FALL",
+              "duration_s": 1.1800000000000008,
+              "first_touch_s": null
+            }
+          ]
+        },
+        {
+          "start_s": 118.25,
+          "runs": [
+            {
+              "episode": 21,
+              "seed": 6000022,
+              "terminal": "FALL",
+              "duration_s": 1.400000000000001,
+              "first_touch_s": null
+            },
+            {
+              "episode": 22,
+              "seed": 6000023,
+              "terminal": "FALL",
+              "duration_s": 1.1000000000000008,
+              "first_touch_s": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "panel": "assessment",
+      "start_s": 120.05,
+      "end_s": 401.4,
+      "groups": [
+        {
+          "start_s": 120.05,
+          "runs": [
+            {
+              "episode": 1,
+              "seed": 20261103,
+              "terminal": "GOAL",
+              "duration_s": 43.62,
+              "first_touch_s": 40.428000000000004
+            },
+            {
+              "episode": 2,
+              "seed": 20261104,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            },
+            {
+              "episode": 3,
+              "seed": 20261105,
+              "terminal": "GOAL",
+              "duration_s": 3.14,
+              "first_touch_s": 0.654
+            },
+            {
+              "episode": 4,
+              "seed": 20261106,
+              "terminal": "GOAL",
+              "duration_s": 2.54,
+              "first_touch_s": 0.648
+            }
+          ]
+        },
+        {
+          "start_s": 151.1,
+          "runs": [
+            {
+              "episode": 5,
+              "seed": 20261107,
+              "terminal": "GOAL",
+              "duration_s": 47.22,
+              "first_touch_s": 1.362
+            },
+            {
+              "episode": 6,
+              "seed": 20261108,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            },
+            {
+              "episode": 7,
+              "seed": 20261109,
+              "terminal": "OUT",
+              "duration_s": 21.04,
+              "first_touch_s": 8.128
+            },
+            {
+              "episode": 8,
+              "seed": 20261110,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            }
+          ]
+        },
+        {
+          "start_s": 182.15,
+          "runs": [
+            {
+              "episode": 9,
+              "seed": 20261111,
+              "terminal": "FALL",
+              "duration_s": 1.84,
+              "first_touch_s": 0.964
+            },
+            {
+              "episode": 10,
+              "seed": 20261112,
+              "terminal": "FALL",
+              "duration_s": 1.72,
+              "first_touch_s": 0.972
+            },
+            {
+              "episode": 11,
+              "seed": 20261113,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            },
+            {
+              "episode": 12,
+              "seed": 20261114,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            }
+          ]
+        },
+        {
+          "start_s": 213.2,
+          "runs": [
+            {
+              "episode": 13,
+              "seed": 20261115,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": 49.602000000000004
+            },
+            {
+              "episode": 14,
+              "seed": 20261116,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            },
+            {
+              "episode": 15,
+              "seed": 20261117,
+              "terminal": "FALL",
+              "duration_s": 1.42,
+              "first_touch_s": null
+            },
+            {
+              "episode": 16,
+              "seed": 20261118,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            }
+          ]
+        },
+        {
+          "start_s": 244.25,
+          "runs": [
+            {
+              "episode": 17,
+              "seed": 20261119,
+              "terminal": "FALL",
+              "duration_s": 1.6400000000000001,
+              "first_touch_s": null
+            },
+            {
+              "episode": 18,
+              "seed": 20261120,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            },
+            {
+              "episode": 19,
+              "seed": 20261121,
+              "terminal": "GOAL",
+              "duration_s": 8.700000000000001,
+              "first_touch_s": 5.3580000000000005
+            },
+            {
+              "episode": 20,
+              "seed": 20261122,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            }
+          ]
+        },
+        {
+          "start_s": 275.3,
+          "runs": [
+            {
+              "episode": 21,
+              "seed": 20261123,
+              "terminal": "FALL",
+              "duration_s": 1.2,
+              "first_touch_s": null
+            },
+            {
+              "episode": 22,
+              "seed": 20261124,
+              "terminal": "FALL",
+              "duration_s": 1.3,
+              "first_touch_s": null
+            },
+            {
+              "episode": 23,
+              "seed": 20261125,
+              "terminal": "FALL",
+              "duration_s": 1.62,
+              "first_touch_s": null
+            },
+            {
+              "episode": 24,
+              "seed": 20261126,
+              "terminal": "FALL",
+              "duration_s": 1.1400000000000001,
+              "first_touch_s": null
+            }
+          ]
+        },
+        {
+          "start_s": 277.2,
+          "runs": [
+            {
+              "episode": 25,
+              "seed": 20261127,
+              "terminal": "FALL",
+              "duration_s": 15.120000000000001,
+              "first_touch_s": null
+            },
+            {
+              "episode": 26,
+              "seed": 20261128,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            },
+            {
+              "episode": 27,
+              "seed": 20261129,
+              "terminal": "GOAL",
+              "duration_s": 4.76,
+              "first_touch_s": 0.654
+            },
+            {
+              "episode": 28,
+              "seed": 20261130,
+              "terminal": "GOAL",
+              "duration_s": 3.02,
+              "first_touch_s": 0.65
+            }
+          ]
+        },
+        {
+          "start_s": 308.25,
+          "runs": [
+            {
+              "episode": 29,
+              "seed": 20261131,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": 10.298
+            },
+            {
+              "episode": 30,
+              "seed": 20261132,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            },
+            {
+              "episode": 31,
+              "seed": 20261133,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            },
+            {
+              "episode": 32,
+              "seed": 20261134,
+              "terminal": "GOAL",
+              "duration_s": 37.44,
+              "first_touch_s": 34.946
+            }
+          ]
+        },
+        {
+          "start_s": 339.3,
+          "runs": [
+            {
+              "episode": 33,
+              "seed": 20261135,
+              "terminal": "FALL",
+              "duration_s": 1.76,
+              "first_touch_s": 0.976
+            },
+            {
+              "episode": 34,
+              "seed": 20261136,
+              "terminal": "FALL",
+              "duration_s": 1.52,
+              "first_touch_s": 0.984
+            },
+            {
+              "episode": 35,
+              "seed": 20261137,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            },
+            {
+              "episode": 36,
+              "seed": 20261138,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            }
+          ]
+        },
+        {
+          "start_s": 370.35,
+          "runs": [
+            {
+              "episode": 37,
+              "seed": 20261139,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            },
+            {
+              "episode": 38,
+              "seed": 20261140,
+              "terminal": "TIMEOUT",
+              "duration_s": 60.0,
+              "first_touch_s": null
+            },
+            {
+              "episode": 39,
+              "seed": 20261141,
+              "terminal": "FALL",
+              "duration_s": 1.46,
+              "first_touch_s": null
+            },
+            {
+              "episode": 40,
+              "seed": 20261142,
+              "terminal": "FALL",
+              "duration_s": 1.6,
+              "first_touch_s": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
