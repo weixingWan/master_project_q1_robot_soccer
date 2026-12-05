@@ -32,3 +32,5 @@ assessment.
 [Fresh 20,000-round run `q1-robot-supermimic-20261205-111627`](q1-robot-supermimic-20261205-111627/README.md)
 
 [Two-stage kicking training `q1-kicking-two-stage-20261205-132641`](q1-kicking-two-stage-20261205-132641/README.md)
+
+[Two-stage kicking training `q1-kicking-two-stage-20261205-144222`](q1-kicking-two-stage-20261205-144222/README.md)

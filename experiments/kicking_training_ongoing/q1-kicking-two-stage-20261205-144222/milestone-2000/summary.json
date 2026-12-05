@@ -1,0 +1,71 @@
+{
+  "run": "q1-kicking-two-stage-20261205-144222",
+  "round": 2000,
+  "stage": "kick_upright",
+  "selected_round": 0,
+  "deployment": "Instructor baseline",
+  "formal_goal_promotions": 0,
+  "stage1_handoff_round": null,
+  "panel": {
+    "episodes": 22,
+    "contacts": 10,
+    "stable_kicks": 8,
+    "effective_kicks": 7,
+    "verified_goals": 6,
+    "falls": 8,
+    "upright_goals": 6,
+    "mean_post_touch_displacement_m": 2.5937542013881516,
+    "mean_post_touch_progress_m": 1.9395162379689195
+  },
+  "working_panel": {
+    "episodes": 22,
+    "contacts": 10,
+    "stable_kicks": 8,
+    "effective_kicks": 7,
+    "verified_goals": 6,
+    "falls": 8,
+    "upright_goals": 6,
+    "mean_post_touch_displacement_m": 2.5937542013881516,
+    "mean_post_touch_progress_m": 1.9395162379689195
+  },
+  "teacher_sha256": "66faa8a2e8c9f4064477d5cb422bb14265996343e462ee4424a648de6ce9d65e",
+  "training_commit": "0bbaab6dd4d1d94853ba16754c6bb65014e0ac4b",
+  "handoff_rule": {
+    "first_round": 1581,
+    "minimum_upright_goal_gain": 7,
+    "panels": [
+      22,
+      24
+    ],
+    "training_commit": "0bbaab6dd4d1d94853ba16754c6bb65014e0ac4b",
+    "metric": "upright_goals",
+    "replay_admission": "verified_upright_goals"
+  },
+  "course_grader_revision": "a16664cc2ff785dac42943b9ce3b55958f51cd3d",
+  "goal_rule": {
+    "first_round": 1581,
+    "minimum_goal_gain": 1,
+    "reference": "instructor",
+    "panels": [
+      22,
+      24
+    ],
+    "training_commit": "0bbaab6dd4d1d94853ba16754c6bb65014e0ac4b"
+  },
+  "checkpoint_sha256": "cd104ceb80b97acfb6a06d08a28c8bf6d1b8bd176ea64a78900a4ac9cdbff10e",
+  "resume_lineage": {
+    "source_run": "q1-kicking-two-stage-20261205-132641",
+    "source_round": 1580,
+    "effective_round": 1581,
+    "source_checkpoint_sha256": "ba6f0d116a5ba3d3a01c51dce62481504d3b8dececccea7e54b954ccc6d394a4",
+    "active_online_retained": 175,
+    "active_online_excluded": 54,
+    "historical_online_total": 229,
+    "source_training_commit": "ff6a173c45322acb8297ffe652be4e40c83351e9",
+    "training_commit": "0bbaab6dd4d1d94853ba16754c6bb65014e0ac4b",
+    "inherited_mixed_replay_fit": true
+  },
+  "course_score": 3.46875,
+  "course_goals": 8,
+  "course_falls": 13
+}
