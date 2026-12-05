@@ -12,3 +12,12 @@ on 40 fixed course scenarios. These scores are for reporting.
 | Round | Successes | Score / 15 | Mean progress | Falls | Policy selected at round | Reports |
 | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | 1,000 | 8/40 | 3.46875 | 0.29375 | 13 | 0 | [JSON](milestone-1000/kicking.json) · [CSV](milestone-1000/kicking.csv) |
+
+## Final selected policy
+
+
+Training ended at round **1,560** (recovery limit reached). The selected policy is from round **1,535**.
+It scored **3.3125/15** with **7/40 successes**, mean progress 0.3125, and 13 falls.
+Checkpoint SHA-256 `2a2b144b68323f92d685b5b14d3ee142dcdece111215d9202e67b3646afe43a6`.
+
+[JSON](final/kicking.json) · [CSV](final/kicking.csv)
