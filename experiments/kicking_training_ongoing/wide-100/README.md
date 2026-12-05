@@ -44,4 +44,10 @@ The teacher and round-1,535 Actor both scored 21/22 with zero falls on the origi
 
 Three paired starts produced a goal only with the trained Actor and one produced a goal only with the teacher. The other 44 agreed. The observed advantage on these starts is small and uncertain. Both policies missed the ball entirely in 30 starts. This supports practicing the approach on successful training trajectories and checking candidate policies on fresh perturbed development cases.
 
-The subsequent selection mode keeps the 20/22 reference floor and two-fall ceiling. It compares eligible policies on two new paired development blocks before promotion. This mode was tested on the stored policies after the 100-round run. The official score above belongs to the round-1,535 Actor.
+### Actor promotion on perturbed starts
+
+The next training configuration uses 22 fixed, independently seeded, course-style perturbed starts for the Actor admission check. Each candidate must score at least **20/22 verified goals** with at most two falls before promotion can proceed. Candidates that reach the floor face two additional 24-case paired development blocks. The team's original 22 expert trajectories continue to measure prediction error for the world model and Critic.
+
+The retained round-1,535 Actor scored **4/22 goals**, made contact in **9/22**, produced **7 effective kicks**, and fell **9 times** on the new admission panel. Mean post-contact progress was **1.618 m** across all starts. Its earlier reference result was 21/22. The comparison on the two separate 24-case blocks above would favor this Actor over the teacher, but its 4/22 result fails the new admission threshold. The panel uses seeds 6,000,000 plus the base case index, omitting indices 0 and 13. [22 perturbed starts and outcomes](perturbed-reference-22.json)
+
+The new training mode reserves 32 of 128 imagined starts for successful expert approaches where the ball is at least 1.5 m away or at least 45 degrees off heading. Across the 152 expert training episodes, 91 supply 36,040 qualifying states. This sampler and the perturbed promotion check were verified after the 100-round run. Their effect on a newly trained policy's official score is still unmeasured.

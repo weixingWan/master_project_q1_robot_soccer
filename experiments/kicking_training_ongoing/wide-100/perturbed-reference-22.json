@@ -1,0 +1,1213 @@
+{
+  "protocol": "perturbed-reference-22",
+  "purpose": "Frozen Actor baseline on reserved independent reference seeds",
+  "checkpoint_sha256": "2a2b144b68323f92d685b5b14d3ee142dcdece111215d9202e67b3646afe43a6",
+  "actor_round": 1535,
+  "rollout_commit": "f035d78",
+  "reset_protocol": "course_v3_ball_offset",
+  "base_case_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "omitted_base_case_indices": [
+    0,
+    13
+  ],
+  "seed_range_start": 6000000,
+  "summary": {
+    "episodes": 22,
+    "verified_goals": 4,
+    "falls": 9,
+    "contacts": 9,
+    "effective_kicks": 7,
+    "mean_post_touch_progress_m": 1.6175380182169832
+  },
+  "episodes": [
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 3001,
+      "duration_s": 60.02000000002739,
+      "first_touch_s": null,
+      "post_touch_max_progress_m": 0.0,
+      "ball_goal_net_progress_m": 0.0,
+      "ball_delay_steps": 8,
+      "spawn_group": 1,
+      "termination": "timeout",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": false,
+      "effective_kick": false,
+      "recovered_after_touch": false,
+      "timeout": true,
+      "failure": false,
+      "terminated": false,
+      "truncated": true,
+      "seed": 6000001,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 0.4,
+        "heading_degrees": -60.0,
+        "ball_xy": [
+          1.0,
+          1.0
+        ],
+        "seed": 6000001
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 1,
+      "initial_ball_xy_m": [
+        0.965554643760761,
+        0.9957006608306379
+      ],
+      "initial_robot_xy_m": [
+        0.5708911078650072,
+        1.0608212676633528
+      ],
+      "position_offset_xy_m": [
+        -0.03444535623923898,
+        -0.004299339169362104
+      ],
+      "yaw_offset_deg": -0.8174399201918083
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 170,
+      "duration_s": 3.399999999999847,
+      "first_touch_s": 0.6540000000000005,
+      "post_touch_max_progress_m": 7.034039531824214,
+      "ball_goal_net_progress_m": 6.972970123246595,
+      "ball_delay_steps": 4,
+      "spawn_group": 1,
+      "termination": "goal",
+      "task_success": true,
+      "verified_success": true,
+      "policy_imitation_eligible": true,
+      "contact": true,
+      "effective_kick": true,
+      "recovered_after_touch": true,
+      "timeout": false,
+      "failure": false,
+      "terminated": true,
+      "truncated": false,
+      "seed": 6000002,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 0.4,
+        "heading_degrees": 0.0,
+        "ball_xy": [
+          -1.0,
+          0.0
+        ],
+        "seed": 6000002
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 2,
+      "initial_ball_xy_m": [
+        -1.0177330208611082,
+        -0.029410907458066106
+      ],
+      "initial_robot_xy_m": [
+        -1.4177303297025858,
+        -0.03087819051715563
+      ],
+      "position_offset_xy_m": [
+        -0.01773302086110813,
+        -0.029410907458066106
+      ],
+      "yaw_offset_deg": 2.6917759091280686
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 122,
+      "duration_s": 2.439999999999953,
+      "first_touch_s": 0.6520000000000005,
+      "post_touch_max_progress_m": 5.971800741149518,
+      "ball_goal_net_progress_m": 5.589798472237187,
+      "ball_delay_steps": 6,
+      "spawn_group": 1,
+      "termination": "goal",
+      "task_success": true,
+      "verified_success": true,
+      "policy_imitation_eligible": true,
+      "contact": true,
+      "effective_kick": true,
+      "recovered_after_touch": true,
+      "timeout": false,
+      "failure": false,
+      "terminated": true,
+      "truncated": false,
+      "seed": 6000003,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 0.4,
+        "heading_degrees": 0.0,
+        "ball_xy": [
+          1.0,
+          1.0
+        ],
+        "seed": 6000003
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 3,
+      "initial_ball_xy_m": [
+        0.9833966642077279,
+        1.0213535933476943
+      ],
+      "initial_robot_xy_m": [
+        0.5890384281399978,
+        1.0882982096028384
+      ],
+      "position_offset_xy_m": [
+        -0.016603335792272085,
+        0.02135359334769433
+      ],
+      "yaw_offset_deg": -3.9576361518582925
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 3001,
+      "duration_s": 60.02000000002739,
+      "first_touch_s": 43.636000000007364,
+      "post_touch_max_progress_m": 2.9656272374696258,
+      "ball_goal_net_progress_m": 2.9672042114941632,
+      "ball_delay_steps": 6,
+      "spawn_group": 1,
+      "termination": "timeout",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": true,
+      "effective_kick": true,
+      "recovered_after_touch": true,
+      "timeout": true,
+      "failure": false,
+      "terminated": false,
+      "truncated": true,
+      "seed": 6000004,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 0.4,
+        "heading_degrees": 60.0,
+        "ball_xy": [
+          -1.0,
+          0.0
+        ],
+        "seed": 6000004
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 4,
+      "initial_ball_xy_m": [
+        -1.0458475862266052,
+        -0.0013409981053141668
+      ],
+      "initial_robot_xy_m": [
+        -1.445847580670855,
+        -0.0014076659397376846
+      ],
+      "position_offset_xy_m": [
+        -0.045847586226605244,
+        -0.0013409981053141668
+      ],
+      "yaw_offset_deg": -3.106210353434866
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 3001,
+      "duration_s": 60.02000000002739,
+      "first_touch_s": null,
+      "post_touch_max_progress_m": 0.0,
+      "ball_goal_net_progress_m": 0.0,
+      "ball_delay_steps": 5,
+      "spawn_group": 1,
+      "termination": "timeout",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": false,
+      "effective_kick": false,
+      "recovered_after_touch": false,
+      "timeout": true,
+      "failure": false,
+      "terminated": false,
+      "truncated": true,
+      "seed": 6000005,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 0.4,
+        "heading_degrees": 60.0,
+        "ball_xy": [
+          1.0,
+          1.0
+        ],
+        "seed": 6000005
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 5,
+      "initial_ball_xy_m": [
+        1.0191284947827404,
+        1.0067533604116239
+      ],
+      "initial_robot_xy_m": [
+        0.6246777639778921,
+        1.073150807407131
+      ],
+      "position_offset_xy_m": [
+        0.01912849478274033,
+        0.00675336041162378
+      ],
+      "yaw_offset_deg": 2.0346246071522653
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 3001,
+      "duration_s": 60.02000000002739,
+      "first_touch_s": 58.73800000002582,
+      "post_touch_max_progress_m": 2.8690098350275646,
+      "ball_goal_net_progress_m": 2.9160801478842764,
+      "ball_delay_steps": 7,
+      "spawn_group": 1,
+      "termination": "timeout",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": true,
+      "effective_kick": true,
+      "recovered_after_touch": true,
+      "timeout": true,
+      "failure": false,
+      "terminated": false,
+      "truncated": true,
+      "seed": 6000006,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 0.8,
+        "heading_degrees": -60.0,
+        "ball_xy": [
+          -1.0,
+          0.0
+        ],
+        "seed": 6000006
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 6,
+      "initial_ball_xy_m": [
+        -1.028384162862137,
+        -0.009432065631423731
+      ],
+      "initial_robot_xy_m": [
+        -1.828383610763241,
+        -0.010371936861379414
+      ],
+      "position_offset_xy_m": [
+        -0.028384162862137026,
+        -0.009432065631423731
+      ],
+      "yaw_offset_deg": 0.7245489259675866
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 3001,
+      "duration_s": 60.02000000002739,
+      "first_touch_s": null,
+      "post_touch_max_progress_m": 0.0,
+      "ball_goal_net_progress_m": 0.0,
+      "ball_delay_steps": 6,
+      "spawn_group": 1,
+      "termination": "timeout",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": false,
+      "effective_kick": false,
+      "recovered_after_touch": false,
+      "timeout": true,
+      "failure": false,
+      "terminated": false,
+      "truncated": true,
+      "seed": 6000007,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 0.8,
+        "heading_degrees": -60.0,
+        "ball_xy": [
+          1.0,
+          1.0
+        ],
+        "seed": 6000007
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 7,
+      "initial_ball_xy_m": [
+        1.0174147489061207,
+        0.9549682142869501
+      ],
+      "initial_robot_xy_m": [
+        0.22741603919982822,
+        1.081071499979247
+      ],
+      "position_offset_xy_m": [
+        0.017414748906120738,
+        -0.045031785713049846
+      ],
+      "yaw_offset_deg": 1.2004773075969863
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 76,
+      "duration_s": 1.5200000000000011,
+      "first_touch_s": 0.9780000000000008,
+      "post_touch_max_progress_m": 0.010793274393765984,
+      "ball_goal_net_progress_m": -0.009649406508746239,
+      "ball_delay_steps": 7,
+      "spawn_group": 1,
+      "termination": "fall",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": true,
+      "effective_kick": false,
+      "recovered_after_touch": false,
+      "timeout": false,
+      "failure": true,
+      "terminated": true,
+      "truncated": false,
+      "seed": 6000008,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 0.8,
+        "heading_degrees": 0.0,
+        "ball_xy": [
+          -1.0,
+          0.0
+        ],
+        "seed": 6000008
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 8,
+      "initial_ball_xy_m": [
+        -1.0332474322902254,
+        -0.011177022107788632
+      ],
+      "initial_robot_xy_m": [
+        -1.8332466579545068,
+        -0.012290097374899415
+      ],
+      "position_offset_xy_m": [
+        -0.03324743229022532,
+        -0.011177022107788632
+      ],
+      "yaw_offset_deg": -0.007637530347892607
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 79,
+      "duration_s": 1.5800000000000012,
+      "first_touch_s": 0.9700000000000008,
+      "post_touch_max_progress_m": 0.046159220348287455,
+      "ball_goal_net_progress_m": 0.046150425163622444,
+      "ball_delay_steps": 6,
+      "spawn_group": 1,
+      "termination": "fall",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": true,
+      "effective_kick": false,
+      "recovered_after_touch": false,
+      "timeout": false,
+      "failure": true,
+      "terminated": true,
+      "truncated": false,
+      "seed": 6000009,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 0.8,
+        "heading_degrees": 0.0,
+        "ball_xy": [
+          1.0,
+          1.0
+        ],
+        "seed": 6000009
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 9,
+      "initial_ball_xy_m": [
+        0.97009105833497,
+        1.0254953267895286
+      ],
+      "initial_robot_xy_m": [
+        0.18141526043975342,
+        1.1596239434764364
+      ],
+      "position_offset_xy_m": [
+        -0.029908941665029973,
+        0.025495326789528556
+      ],
+      "yaw_offset_deg": 0.8146489589600865
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 3001,
+      "duration_s": 60.02000000002739,
+      "first_touch_s": null,
+      "post_touch_max_progress_m": 0.0,
+      "ball_goal_net_progress_m": 0.0,
+      "ball_delay_steps": 7,
+      "spawn_group": 1,
+      "termination": "timeout",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": false,
+      "effective_kick": false,
+      "recovered_after_touch": false,
+      "timeout": true,
+      "failure": false,
+      "terminated": false,
+      "truncated": true,
+      "seed": 6000010,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 0.8,
+        "heading_degrees": 60.0,
+        "ball_xy": [
+          -1.0,
+          0.0
+        ],
+        "seed": 6000010
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 10,
+      "initial_ball_xy_m": [
+        -0.9724574294388159,
+        -0.022255931217550526
+      ],
+      "initial_robot_xy_m": [
+        -1.7724543122394727,
+        -0.024489204427906135
+      ],
+      "position_offset_xy_m": [
+        0.027542570561184133,
+        -0.022255931217550526
+      ],
+      "yaw_offset_deg": 2.546235980921905
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 1625,
+      "duration_s": 32.499999999993754,
+      "first_touch_s": 10.8740000000003,
+      "post_touch_max_progress_m": 3.6089823042302784,
+      "ball_goal_net_progress_m": 3.5151462308605486,
+      "ball_delay_steps": 6,
+      "spawn_group": 1,
+      "termination": "out",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": true,
+      "effective_kick": true,
+      "recovered_after_touch": true,
+      "timeout": false,
+      "failure": true,
+      "terminated": true,
+      "truncated": false,
+      "seed": 6000011,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 0.8,
+        "heading_degrees": 60.0,
+        "ball_xy": [
+          1.0,
+          1.0
+        ],
+        "seed": 6000011
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 11,
+      "initial_ball_xy_m": [
+        0.9598235888526249,
+        0.98605589731297
+      ],
+      "initial_robot_xy_m": [
+        0.17027530218328546,
+        1.114949275798875
+      ],
+      "position_offset_xy_m": [
+        -0.04017641114737509,
+        -0.013944102687029917
+      ],
+      "yaw_offset_deg": -2.4217065280671344
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 358,
+      "duration_s": 7.1599999999994335,
+      "first_touch_s": null,
+      "post_touch_max_progress_m": 0.0,
+      "ball_goal_net_progress_m": 0.0,
+      "ball_delay_steps": 8,
+      "spawn_group": 1,
+      "termination": "fall",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": false,
+      "effective_kick": false,
+      "recovered_after_touch": false,
+      "timeout": false,
+      "failure": true,
+      "terminated": true,
+      "truncated": false,
+      "seed": 6000012,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 1.5,
+        "heading_degrees": -60.0,
+        "ball_xy": [
+          -1.0,
+          0.0
+        ],
+        "seed": 6000012
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 12,
+      "initial_ball_xy_m": [
+        -0.9845392905890037,
+        -0.034244847556529116
+      ],
+      "initial_robot_xy_m": [
+        -2.4845254948165736,
+        -0.04067813030851125
+      ],
+      "position_offset_xy_m": [
+        0.015460709410996264,
+        -0.034244847556529116
+      ],
+      "yaw_offset_deg": -0.5312176038337082
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 3001,
+      "duration_s": 60.02000000002739,
+      "first_touch_s": null,
+      "post_touch_max_progress_m": 0.0,
+      "ball_goal_net_progress_m": 0.0,
+      "ball_delay_steps": 6,
+      "spawn_group": 1,
+      "termination": "timeout",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": false,
+      "effective_kick": false,
+      "recovered_after_touch": false,
+      "timeout": true,
+      "failure": false,
+      "terminated": false,
+      "truncated": true,
+      "seed": 6000014,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 1.5,
+        "heading_degrees": 0.0,
+        "ball_xy": [
+          -1.0,
+          0.0
+        ],
+        "seed": 6000014
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 14,
+      "initial_ball_xy_m": [
+        -1.036916277612098,
+        -0.02765332599871579
+      ],
+      "initial_robot_xy_m": [
+        -2.536907398423806,
+        -0.032814477617842716
+      ],
+      "position_offset_xy_m": [
+        -0.03691627761209796,
+        -0.02765332599871579
+      ],
+      "yaw_offset_deg": -3.1208440588095754
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 3001,
+      "duration_s": 60.02000000002739,
+      "first_touch_s": null,
+      "post_touch_max_progress_m": 0.0,
+      "ball_goal_net_progress_m": 0.0,
+      "ball_delay_steps": 6,
+      "spawn_group": 1,
+      "termination": "timeout",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": false,
+      "effective_kick": false,
+      "recovered_after_touch": false,
+      "timeout": true,
+      "failure": false,
+      "terminated": false,
+      "truncated": true,
+      "seed": 6000015,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 1.5,
+        "heading_degrees": 0.0,
+        "ball_xy": [
+          1.0,
+          1.0
+        ],
+        "seed": 6000015
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 15,
+      "initial_ball_xy_m": [
+        1.0321235215890516,
+        1.0263783184053499
+      ],
+      "initial_robot_xy_m": [
+        -0.44617294527137985,
+        1.280621422673618
+      ],
+      "position_offset_xy_m": [
+        0.032123521589051705,
+        0.026378318405349925
+      ],
+      "yaw_offset_deg": -1.019807977274858
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 58,
+      "duration_s": 1.1600000000000008,
+      "first_touch_s": null,
+      "post_touch_max_progress_m": 0.0,
+      "ball_goal_net_progress_m": 0.0,
+      "ball_delay_steps": 6,
+      "spawn_group": 1,
+      "termination": "fall",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": false,
+      "effective_kick": false,
+      "recovered_after_touch": false,
+      "timeout": false,
+      "failure": true,
+      "terminated": true,
+      "truncated": false,
+      "seed": 6000016,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 1.5,
+        "heading_degrees": 60.0,
+        "ball_xy": [
+          -1.0,
+          0.0
+        ],
+        "seed": 6000016
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 16,
+      "initial_ball_xy_m": [
+        -0.9974905356531389,
+        -0.03558449586642962
+      ],
+      "initial_robot_xy_m": [
+        -2.49747568761822,
+        -0.042258616354832065
+      ],
+      "position_offset_xy_m": [
+        0.0025094643468610216,
+        -0.03558449586642962
+      ],
+      "yaw_offset_deg": -1.9387657965596228
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 74,
+      "duration_s": 1.480000000000001,
+      "first_touch_s": null,
+      "post_touch_max_progress_m": 0.0,
+      "ball_goal_net_progress_m": 0.0,
+      "ball_delay_steps": 4,
+      "spawn_group": 1,
+      "termination": "fall",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": false,
+      "effective_kick": false,
+      "recovered_after_touch": false,
+      "timeout": false,
+      "failure": true,
+      "terminated": true,
+      "truncated": false,
+      "seed": 6000017,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 1.5,
+        "heading_degrees": 60.0,
+        "ball_xy": [
+          1.0,
+          1.0
+        ],
+        "seed": 6000017
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 17,
+      "initial_ball_xy_m": [
+        1.027309852870482,
+        0.9750924441827726
+      ],
+      "initial_robot_xy_m": [
+        -0.4530910701906301,
+        1.2167804807088016
+      ],
+      "position_offset_xy_m": [
+        0.027309852870481967,
+        -0.024907555817227395
+      ],
+      "yaw_offset_deg": 4.298526681225985
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 383,
+      "duration_s": 7.659999999999378,
+      "first_touch_s": 5.033999999999668,
+      "post_touch_max_progress_m": 7.489122715629957,
+      "ball_goal_net_progress_m": 7.399348272117092,
+      "ball_delay_steps": 7,
+      "spawn_group": 1,
+      "termination": "goal",
+      "task_success": true,
+      "verified_success": true,
+      "policy_imitation_eligible": true,
+      "contact": true,
+      "effective_kick": true,
+      "recovered_after_touch": true,
+      "timeout": false,
+      "failure": false,
+      "terminated": true,
+      "truncated": false,
+      "seed": 6000018,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 3.0,
+        "heading_degrees": -60.0,
+        "ball_xy": [
+          -1.0,
+          0.0
+        ],
+        "seed": 6000018
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 18,
+      "initial_ball_xy_m": [
+        -1.0324395201326693,
+        -0.02513622436875119
+      ],
+      "initial_robot_xy_m": [
+        -4.0324248310988935,
+        -0.0345241946971178
+      ],
+      "position_offset_xy_m": [
+        -0.032439520132669264,
+        -0.02513622436875119
+      ],
+      "yaw_offset_deg": 2.8425087801778606
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 372,
+      "duration_s": 7.439999999999403,
+      "first_touch_s": 4.633999999999712,
+      "post_touch_max_progress_m": 5.590301540700419,
+      "ball_goal_net_progress_m": 5.386811265569201,
+      "ball_delay_steps": 7,
+      "spawn_group": 1,
+      "termination": "goal",
+      "task_success": true,
+      "verified_success": true,
+      "policy_imitation_eligible": true,
+      "contact": true,
+      "effective_kick": true,
+      "recovered_after_touch": true,
+      "timeout": false,
+      "failure": false,
+      "terminated": true,
+      "truncated": false,
+      "seed": 6000019,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 3.0,
+        "heading_degrees": -60.0,
+        "ball_xy": [
+          1.0,
+          1.0
+        ],
+        "seed": 6000019
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 19,
+      "initial_ball_xy_m": [
+        1.042399891600045,
+        0.9755393500893238
+      ],
+      "initial_robot_xy_m": [
+        -1.9181716228452927,
+        1.460324155807116
+      ],
+      "position_offset_xy_m": [
+        0.042399891600045085,
+        -0.024460649910676167
+      ],
+      "yaw_offset_deg": 3.824439002130477
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 63,
+      "duration_s": 1.260000000000001,
+      "first_touch_s": null,
+      "post_touch_max_progress_m": 0.0,
+      "ball_goal_net_progress_m": 0.0,
+      "ball_delay_steps": 7,
+      "spawn_group": 1,
+      "termination": "fall",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": false,
+      "effective_kick": false,
+      "recovered_after_touch": false,
+      "timeout": false,
+      "failure": true,
+      "terminated": true,
+      "truncated": false,
+      "seed": 6000020,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 3.0,
+        "heading_degrees": 0.0,
+        "ball_xy": [
+          -1.0,
+          0.0
+        ],
+        "seed": 6000020
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 20,
+      "initial_ball_xy_m": [
+        -1.0346935570077451,
+        -0.023279032124390243
+      ],
+      "initial_robot_xy_m": [
+        -4.034680965442238,
+        -0.031970938387921866
+      ],
+      "position_offset_xy_m": [
+        -0.03469355700774517,
+        -0.023279032124390243
+      ],
+      "yaw_offset_deg": -4.930431245274401
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 62,
+      "duration_s": 1.2400000000000009,
+      "first_touch_s": null,
+      "post_touch_max_progress_m": 0.0,
+      "ball_goal_net_progress_m": 0.0,
+      "ball_delay_steps": 6,
+      "spawn_group": 1,
+      "termination": "fall",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": false,
+      "effective_kick": false,
+      "recovered_after_touch": false,
+      "timeout": false,
+      "failure": true,
+      "terminated": true,
+      "truncated": false,
+      "seed": 6000021,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 3.0,
+        "heading_degrees": 0.0,
+        "ball_xy": [
+          1.0,
+          1.0
+        ],
+        "seed": 6000021
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 21,
+      "initial_ball_xy_m": [
+        1.0394250365992366,
+        0.9748850136377247
+      ],
+      "initial_robot_xy_m": [
+        -1.9212368419722288,
+        1.4591176444812892
+      ],
+      "position_offset_xy_m": [
+        0.03942503659923654,
+        -0.02511498636227526
+      ],
+      "yaw_offset_deg": 1.6189509201367978
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 71,
+      "duration_s": 1.420000000000001,
+      "first_touch_s": null,
+      "post_touch_max_progress_m": 0.0,
+      "ball_goal_net_progress_m": 0.0,
+      "ball_delay_steps": 4,
+      "spawn_group": 1,
+      "termination": "fall",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": false,
+      "effective_kick": false,
+      "recovered_after_touch": false,
+      "timeout": false,
+      "failure": true,
+      "terminated": true,
+      "truncated": false,
+      "seed": 6000022,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 3.0,
+        "heading_degrees": 60.0,
+        "ball_xy": [
+          -1.0,
+          0.0
+        ],
+        "seed": 6000022
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 22,
+      "initial_ball_xy_m": [
+        -0.9550218800476017,
+        -0.0010922434018497806
+      ],
+      "initial_robot_xy_m": [
+        -3.955021851769689,
+        -0.0015041505246801417
+      ],
+      "position_offset_xy_m": [
+        0.044978119952398275,
+        -0.0010922434018497806
+      ],
+      "yaw_offset_deg": -1.1672158373001587
+    },
+    {
+      "schema_version": 1,
+      "nq": 36,
+      "nv": 34,
+      "substeps": 10,
+      "physics_dt": 0.002,
+      "control_dt": 0.02,
+      "steps": 55,
+      "duration_s": 1.1000000000000008,
+      "first_touch_s": null,
+      "post_touch_max_progress_m": 0.0,
+      "ball_goal_net_progress_m": 0.0,
+      "ball_delay_steps": 5,
+      "spawn_group": 1,
+      "termination": "fall",
+      "task_success": false,
+      "verified_success": false,
+      "policy_imitation_eligible": false,
+      "contact": false,
+      "effective_kick": false,
+      "recovered_after_touch": false,
+      "timeout": false,
+      "failure": true,
+      "terminated": true,
+      "truncated": false,
+      "seed": 6000023,
+      "split": "development",
+      "control_contract": "joint_target_and_torque_limits_v1",
+      "initial_conditions": {
+        "distance": 3.0,
+        "heading_degrees": 60.0,
+        "ball_xy": [
+          1.0,
+          1.0
+        ],
+        "seed": 6000023
+      },
+      "reset_protocol": "course_v3_ball_offset",
+      "base_case_index": 23,
+      "initial_ball_xy_m": [
+        0.9989922468570636,
+        1.0261480951744721
+      ],
+      "initial_robot_xy_m": [
+        -1.9580872973103918,
+        1.531796757257538
+      ],
+      "position_offset_xy_m": [
+        -0.0010077531429364,
+        0.026148095174472242
+      ],
+      "yaw_offset_deg": -1.2055051149885818
+    }
+  ]
+}
