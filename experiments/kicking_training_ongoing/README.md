@@ -28,3 +28,5 @@ round-3,975 checkpoint with the same settings and completed the round-4,000
 assessment.
 
 [100-round continuation, official assessment and paired development comparison](wide-100/README.md)
+
+[Fresh 20,000-round run `q1-robot-supermimic-20261205-111627`](q1-robot-supermimic-20261205-111627/README.md)
