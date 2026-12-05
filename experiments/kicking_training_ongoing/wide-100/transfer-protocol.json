@@ -1,0 +1,62 @@
+{
+  "purpose": "Frozen transfer-selection diagnostic; independent development only, no fitting, no official score",
+  "run_id": "q1-robot-supermimic-20261205-094215",
+  "worker_count": 3,
+  "both_blocks_required": true,
+  "candidate_sha256": "2a2b144b68323f92d685b5b14d3ee142dcdece111215d9202e67b3646afe43a6",
+  "actor_state_sha256": {
+    "prior": "d91df145bfbb84ec86e6d552cd0bd765fc48aab56661deb6e64d3ff082f36a65",
+    "candidate": "0bb6b398038584ff933aa7e0719e626ba4fb41d49f684b7fc25ab1ba9806ff17"
+  },
+  "reset": "course_v3_ball_offset",
+  "development_block_starts": [
+    4400000,
+    4400040
+  ],
+  "base_case_indices_per_block": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "first_criterion": "verified goals",
+  "secondary_order": [
+    "fewer falls",
+    "higher mean maximum post-touch progress, with noncontacts scored zero"
+  ],
+  "other_metrics": [
+    "ball contacts",
+    "effective kicks"
+  ],
+  "reference22": {
+    "paired_seeds": 22,
+    "prior_goals": 21,
+    "candidate_goals": 21,
+    "prior_falls": 0,
+    "candidate_falls": 0,
+    "prior_mean_progress_m": 6.417946731762087,
+    "candidate_mean_progress_m": 6.427347570364166,
+    "mean_delta_m": 0.009400838602078703,
+    "accepted": true
+  }
+}

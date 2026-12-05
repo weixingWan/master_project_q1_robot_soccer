@@ -26,3 +26,5 @@ per-episode results, and scores.
 A PyTorch rollout worker exited at round 3,992. Training resumed from the
 round-3,975 checkpoint with the same settings and completed the round-4,000
 assessment.
+
+[100-round continuation, official assessment and paired development comparison](wide-100/README.md)
