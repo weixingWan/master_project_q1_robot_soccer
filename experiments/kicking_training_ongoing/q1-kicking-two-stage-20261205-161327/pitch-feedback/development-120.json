@@ -1,0 +1,108 @@
+{
+  "aggregate": {
+    "teacher": {
+      "episodes": 120,
+      "contacts": 49,
+      "stable_kicks": 34,
+      "upright_goals": 17,
+      "effective_kicks": 29,
+      "verified_goals": 17,
+      "falls": 46,
+      "mean_post_touch_displacement_m": 1.9665115136596802,
+      "mean_post_touch_progress_m": 1.2800565688254009
+    },
+    "feedback-pitch-less": {
+      "episodes": 120,
+      "contacts": 46,
+      "stable_kicks": 33,
+      "upright_goals": 21,
+      "effective_kicks": 29,
+      "verified_goals": 21,
+      "falls": 45,
+      "mean_post_touch_displacement_m": 1.9965443319040894,
+      "mean_post_touch_progress_m": 1.4456693979911672
+    }
+  },
+  "blocks": [
+    {
+      "teacher": {
+        "episodes": 40,
+        "contacts": 15,
+        "stable_kicks": 10,
+        "upright_goals": 5,
+        "effective_kicks": 9,
+        "verified_goals": 5,
+        "falls": 15,
+        "mean_post_touch_displacement_m": 1.7787778777785654,
+        "mean_post_touch_progress_m": 1.02596842651838
+      },
+      "feedback-pitch-less": {
+        "episodes": 40,
+        "contacts": 16,
+        "stable_kicks": 12,
+        "upright_goals": 6,
+        "effective_kicks": 9,
+        "verified_goals": 6,
+        "falls": 14,
+        "mean_post_touch_displacement_m": 1.8944355350608877,
+        "mean_post_touch_progress_m": 1.2272950663557562
+      }
+    },
+    {
+      "teacher": {
+        "episodes": 40,
+        "contacts": 18,
+        "stable_kicks": 13,
+        "upright_goals": 6,
+        "effective_kicks": 10,
+        "verified_goals": 6,
+        "falls": 17,
+        "mean_post_touch_displacement_m": 2.1980319149494867,
+        "mean_post_touch_progress_m": 1.397679953107957
+      },
+      "feedback-pitch-less": {
+        "episodes": 40,
+        "contacts": 16,
+        "stable_kicks": 11,
+        "upright_goals": 8,
+        "effective_kicks": 10,
+        "verified_goals": 8,
+        "falls": 17,
+        "mean_post_touch_displacement_m": 2.1784056350602308,
+        "mean_post_touch_progress_m": 1.7074166755842035
+      }
+    },
+    {
+      "teacher": {
+        "episodes": 40,
+        "contacts": 16,
+        "stable_kicks": 11,
+        "upright_goals": 6,
+        "effective_kicks": 10,
+        "verified_goals": 6,
+        "falls": 14,
+        "mean_post_touch_displacement_m": 1.9227247482509884,
+        "mean_post_touch_progress_m": 1.416521326849866
+      },
+      "feedback-pitch-less": {
+        "episodes": 40,
+        "contacts": 14,
+        "stable_kicks": 10,
+        "upright_goals": 7,
+        "effective_kicks": 10,
+        "verified_goals": 7,
+        "falls": 14,
+        "mean_post_touch_displacement_m": 1.9167918255911498,
+        "mean_post_touch_progress_m": 1.4022964520335421
+      }
+    }
+  ],
+  "gained": 8,
+  "lost": 4,
+  "net_goal_rate_difference": 0.03333333333333333,
+  "stratified_paired_95_interval": [
+    -0.016666666666666666,
+    0.08333333333333333
+  ],
+  "exact_paired_p": 0.3876953125
+}

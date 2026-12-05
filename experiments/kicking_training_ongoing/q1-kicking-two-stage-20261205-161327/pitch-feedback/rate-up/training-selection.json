@@ -1,0 +1,154 @@
+{
+  "teacher": {
+    "cohort1": {
+      "episodes": 24,
+      "contacts": 7,
+      "stable_kicks": 6,
+      "upright_goals": 2,
+      "effective_kicks": 5,
+      "verified_goals": 2,
+      "falls": 8,
+      "mean_post_touch_displacement_m": 1.5640368460480294,
+      "mean_post_touch_progress_m": 0.8855085277354111
+    },
+    "cohort2": {
+      "episodes": 24,
+      "contacts": 9,
+      "stable_kicks": 7,
+      "upright_goals": 3,
+      "effective_kicks": 7,
+      "verified_goals": 3,
+      "falls": 10,
+      "mean_post_touch_displacement_m": 2.4058016958273414,
+      "mean_post_touch_progress_m": 1.5293718130151186
+    }
+  },
+  "results": {
+    "pitch-component-tilt": {
+      "cohort1": {
+        "episodes": 24,
+        "contacts": 6,
+        "stable_kicks": 2,
+        "upright_goals": 2,
+        "effective_kicks": 2,
+        "verified_goals": 2,
+        "falls": 11,
+        "mean_post_touch_displacement_m": 0.7831581218736074,
+        "mean_post_touch_progress_m": 0.5606869082216417
+      },
+      "cohort2": {
+        "episodes": 24,
+        "contacts": 11,
+        "stable_kicks": 10,
+        "upright_goals": 5,
+        "effective_kicks": 9,
+        "verified_goals": 5,
+        "falls": 6,
+        "mean_post_touch_displacement_m": 2.758601394361049,
+        "mean_post_touch_progress_m": 1.8241374539245572
+      }
+    },
+    "pitch-component-rate": {
+      "cohort1": {
+        "episodes": 24,
+        "contacts": 7,
+        "stable_kicks": 5,
+        "upright_goals": 3,
+        "effective_kicks": 4,
+        "verified_goals": 3,
+        "falls": 9,
+        "mean_post_touch_displacement_m": 1.4599415968708913,
+        "mean_post_touch_progress_m": 0.9628325858396641
+      },
+      "cohort2": {
+        "episodes": 24,
+        "contacts": 8,
+        "stable_kicks": 5,
+        "upright_goals": 3,
+        "effective_kicks": 5,
+        "verified_goals": 3,
+        "falls": 9,
+        "mean_post_touch_displacement_m": 1.692281518409846,
+        "mean_post_touch_progress_m": 1.116931423327648
+      }
+    },
+    "pitch-component-rate-up": {
+      "cohort1": {
+        "episodes": 24,
+        "contacts": 7,
+        "stable_kicks": 5,
+        "upright_goals": 3,
+        "effective_kicks": 3,
+        "verified_goals": 3,
+        "falls": 9,
+        "mean_post_touch_displacement_m": 1.3507062514904449,
+        "mean_post_touch_progress_m": 0.8547096664266763
+      },
+      "cohort2": {
+        "episodes": 24,
+        "contacts": 11,
+        "stable_kicks": 8,
+        "upright_goals": 5,
+        "effective_kicks": 6,
+        "verified_goals": 5,
+        "falls": 9,
+        "mean_post_touch_displacement_m": 2.1065022043497525,
+        "mean_post_touch_progress_m": 1.4264314725665148
+      }
+    },
+    "pitch-component-half": {
+      "cohort1": {
+        "episodes": 24,
+        "contacts": 7,
+        "stable_kicks": 3,
+        "upright_goals": 2,
+        "effective_kicks": 3,
+        "verified_goals": 2,
+        "falls": 11,
+        "mean_post_touch_displacement_m": 1.0078827739511644,
+        "mean_post_touch_progress_m": 0.6170767923764902
+      },
+      "cohort2": {
+        "episodes": 24,
+        "contacts": 6,
+        "stable_kicks": 5,
+        "upright_goals": 3,
+        "effective_kicks": 5,
+        "verified_goals": 3,
+        "falls": 10,
+        "mean_post_touch_displacement_m": 1.2484314131217336,
+        "mean_post_touch_progress_m": 0.9313220558682849
+      }
+    },
+    "feedback-pitch-less": {
+      "cohort1": {
+        "episodes": 24,
+        "contacts": 5,
+        "stable_kicks": 3,
+        "upright_goals": 2,
+        "effective_kicks": 3,
+        "verified_goals": 2,
+        "falls": 10,
+        "mean_post_touch_displacement_m": 0.8883480742698414,
+        "mean_post_touch_progress_m": 0.6347356832425616
+      },
+      "cohort2": {
+        "episodes": 24,
+        "contacts": 7,
+        "stable_kicks": 5,
+        "upright_goals": 3,
+        "effective_kicks": 4,
+        "verified_goals": 3,
+        "falls": 10,
+        "mean_post_touch_displacement_m": 1.4600851874696257,
+        "mean_post_touch_progress_m": 0.9861035865541193
+      }
+    }
+  },
+  "eligible": [
+    "pitch-component-tilt",
+    "pitch-component-rate-up"
+  ],
+  "winner": "pitch-component-rate-up",
+  "sha256": "8df781924aa8ae48aa9ffe69e5e6adccfeb6a542c1afd53608afcf415a049892"
+}

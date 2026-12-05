@@ -1,0 +1,61 @@
+{
+  "baseline": {
+    "episodes": 24,
+    "contacts": 9,
+    "stable_kicks": 6,
+    "upright_goals": 5,
+    "effective_kicks": 6,
+    "verified_goals": 5,
+    "falls": 9,
+    "mean_post_touch_displacement_m": 1.8615881882245267,
+    "mean_post_touch_progress_m": 1.4020383707238497
+  },
+  "candidates": {
+    "feedback-pitch-more": {
+      "episodes": 24,
+      "contacts": 10,
+      "stable_kicks": 8,
+      "upright_goals": 5,
+      "effective_kicks": 7,
+      "verified_goals": 5,
+      "falls": 7,
+      "mean_post_touch_displacement_m": 2.138946681791152,
+      "mean_post_touch_progress_m": 1.4998993842311286
+    },
+    "feedback-pitch-less": {
+      "episodes": 24,
+      "contacts": 11,
+      "stable_kicks": 9,
+      "upright_goals": 6,
+      "effective_kicks": 8,
+      "verified_goals": 6,
+      "falls": 7,
+      "mean_post_touch_displacement_m": 2.6271771012201106,
+      "mean_post_touch_progress_m": 2.0076103167548998
+    },
+    "feedback-roll-more": {
+      "episodes": 24,
+      "contacts": 9,
+      "stable_kicks": 7,
+      "upright_goals": 5,
+      "effective_kicks": 6,
+      "verified_goals": 5,
+      "falls": 9,
+      "mean_post_touch_displacement_m": 1.904571978470052,
+      "mean_post_touch_progress_m": 1.328000693297214
+    },
+    "feedback-roll-less": {
+      "episodes": 24,
+      "contacts": 9,
+      "stable_kicks": 7,
+      "upright_goals": 3,
+      "effective_kicks": 6,
+      "verified_goals": 3,
+      "falls": 7,
+      "mean_post_touch_displacement_m": 2.0199210778372785,
+      "mean_post_touch_progress_m": 1.4003016462620053
+    }
+  },
+  "chosen": "feedback-pitch-less",
+  "actor_sha256": "f703f056d0fa7598d3199ce40ff10834bfc5de81b1781ff94fe8b029d6fb7c7b"
+}
