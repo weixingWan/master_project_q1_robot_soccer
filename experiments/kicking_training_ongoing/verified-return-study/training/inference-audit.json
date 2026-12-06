@@ -1,0 +1,25 @@
+{
+  "training_frames": 2514,
+  "actions_with_any_difference": 0,
+  "max_abs_difference": 0.0,
+  "selectors": [
+    2,
+    59,
+    100,
+    286,
+    177,
+    65,
+    353,
+    11,
+    177,
+    286,
+    65,
+    14,
+    324
+  ],
+  "matched_episodes": 24,
+  "identical": 24,
+  "one_goals": 22,
+  "two_goals": 22,
+  "first_contact_matches": 24
+}

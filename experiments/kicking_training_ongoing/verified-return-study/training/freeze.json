@@ -1,0 +1,146 @@
+{
+  "sha256": "9079d0f752c3f42177e227049a2fc8a560f8f8164bac196d1bb81ea4f4b8bf72",
+  "module_sha256": "dd604d4f0a66ff794ead21669a1fd2c98ec655b5fa5077ab9f54de7e7ee9f2f4",
+  "parent": "fa597b756863607769f3f5f5fe5a0fa23d2b2c5380d2ce2ac1831f619edacc6e",
+  "native_trials": 658,
+  "starts": 394,
+  "short_trials": 14301,
+  "groups": {
+    "0": {
+      "paired": 17,
+      "goals": 17,
+      "first": 17,
+      "kept": 13,
+      "gate": [
+        0.32,
+        0.3,
+        0.075,
+        0.76
+      ]
+    },
+    "1": {
+      "paired": 14,
+      "goals": 13,
+      "first": 13,
+      "kept": 10,
+      "gate": [
+        0.06,
+        0.3,
+        0.075,
+        0.76
+      ]
+    },
+    "2": {
+      "paired": 14,
+      "goals": 14,
+      "first": 14,
+      "kept": 8,
+      "gate": [
+        0.18,
+        0.3,
+        0.075,
+        0.76
+      ]
+    },
+    "3": {
+      "paired": 12,
+      "goals": 12,
+      "first": 12,
+      "kept": 6,
+      "gate": null
+    },
+    "4": {
+      "paired": 15,
+      "goals": 12,
+      "first": 12,
+      "kept": 8,
+      "gate": [
+        0.32,
+        0.3,
+        0.075,
+        0.76
+      ]
+    },
+    "5": {
+      "paired": 10,
+      "goals": 10,
+      "first": 10,
+      "kept": 9,
+      "gate": [
+        0.06,
+        0.3,
+        0.075,
+        0.76
+      ]
+    },
+    "6": {
+      "paired": 13,
+      "goals": 11,
+      "first": 10,
+      "kept": 6,
+      "gate": [
+        0.18,
+        0.3,
+        0.075,
+        0.76
+      ]
+    },
+    "7": {
+      "paired": 18,
+      "goals": 18,
+      "first": 18,
+      "kept": 10,
+      "gate": null
+    },
+    "8": {
+      "paired": 12,
+      "goals": 11,
+      "first": 10,
+      "kept": 7,
+      "gate": [
+        0.18,
+        0.0,
+        0.075,
+        0.76
+      ]
+    },
+    "9": {
+      "paired": 12,
+      "goals": 7,
+      "first": 6,
+      "kept": 5,
+      "gate": [
+        0.32,
+        0.3,
+        0.075,
+        0.6
+      ]
+    },
+    "10": {
+      "paired": 11,
+      "goals": 6,
+      "first": 4,
+      "kept": 7,
+      "gate": [
+        0.32,
+        0.3,
+        0.075,
+        0.76
+      ]
+    },
+    "11": {
+      "paired": 12,
+      "goals": 8,
+      "first": 6,
+      "kept": 7,
+      "gate": [
+        0.32,
+        0.3,
+        0.075,
+        0.76
+      ]
+    }
+  },
+  "goal_brier": 0.13252512845707595,
+  "first_brier": 0.14127373141506103
+}

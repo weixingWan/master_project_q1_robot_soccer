@@ -1,0 +1,5 @@
+# Evaluation protocol
+
+The comparison uses one frozen stroke policy, trial-v1, and the protected 37-goal mid-range actor. Admission uses the two completed, matched course-frequency validation panels. The rule admits trial-v1 for more pooled verified goals, or equal goals with more upright first-kick goals. The registration records the original freeze file’s modification time and hash, plus the timestamp of this new test registration.
+
+The two additional mixed panels use 44,010,000 and 44,060,000 as the start of their independent hash-test seed bands. They preserve the teacher’s 40-case frequencies, 5 cm position jitter, 5° yaw jitter and 60-second horizon. The baseline may run in advance. The candidate can run only after successful validation. The formal teacher assessment follows the fresh mixed comparison for an admitted candidate. Its instructor seed set is disjoint from development, validation and both tests. A video is produced on a new formal record. [Registration](candidate/selection.json)

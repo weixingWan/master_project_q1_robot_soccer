@@ -1,0 +1,123 @@
+{
+  "admitted": true,
+  "utc": "2026-12-06T08:58:31.704164+00:00",
+  "identity": {
+    "winner": "trial-v1",
+    "sha256": "9079d0f752c3f42177e227049a2fc8a560f8f8164bac196d1bb81ea4f4b8bf72",
+    "module_sha256": "dd604d4f0a66ff794ead21669a1fd2c98ec655b5fa5077ab9f54de7e7ee9f2f4",
+    "parent": "fa597b756863607769f3f5f5fe5a0fa23d2b2c5380d2ce2ac1831f619edacc6e",
+    "parent_module_sha256": "547aa8abd6227497c3f6d3abe52035bbe877a4c8835f00da4f0ac609e4db2f4a",
+    "original_freeze_sha256": "adf47627e0b81ed6c5ba5ba4c17bf5302a22a3c562ba3fcfa3668006b650d15a",
+    "original_freeze_mtime_utc": "2026-12-06T08:43:25.415400+00:00",
+    "registered_utc": "2026-12-06T08:55:08.511083+00:00",
+    "test_bands": {
+      "test-a": 44010000,
+      "test-b": 44060000
+    },
+    "validation_rule": "More goals on the 80 pooled validation starts, or equal goals with more upright first-kick goals."
+  },
+  "panels": {
+    "next-validation-a": {
+      "mid": {
+        "n": 40,
+        "goals": 38,
+        "first": 38,
+        "upright_first": 38,
+        "upright_goals": 38,
+        "falls": 0,
+        "score": 14.34375
+      },
+      "trial-v1": {
+        "n": 40,
+        "goals": 40,
+        "first": 39,
+        "upright_first": 39,
+        "upright_goals": 40,
+        "falls": 0,
+        "score": 15.0
+      },
+      "changes": {
+        "goals": {
+          "gained": 2,
+          "lost": 0
+        },
+        "upright_first": {
+          "gained": 2,
+          "lost": 1
+        },
+        "falls": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "next-validation-b": {
+      "mid": {
+        "n": 40,
+        "goals": 35,
+        "first": 33,
+        "upright_first": 33,
+        "upright_goals": 35,
+        "falls": 1,
+        "score": 13.59375
+      },
+      "trial-v1": {
+        "n": 40,
+        "goals": 37,
+        "first": 36,
+        "upright_first": 36,
+        "upright_goals": 37,
+        "falls": 0,
+        "score": 14.15625
+      },
+      "changes": {
+        "goals": {
+          "gained": 2,
+          "lost": 0
+        },
+        "upright_first": {
+          "gained": 3,
+          "lost": 0
+        },
+        "falls": {
+          "gained": 0,
+          "lost": 1
+        }
+      }
+    },
+    "pooled": {
+      "mid": {
+        "n": 80,
+        "goals": 73,
+        "first": 71,
+        "upright_first": 71,
+        "upright_goals": 73,
+        "falls": 1,
+        "score": 13.96875
+      },
+      "trial-v1": {
+        "n": 80,
+        "goals": 77,
+        "first": 75,
+        "upright_first": 75,
+        "upright_goals": 77,
+        "falls": 0,
+        "score": 14.578125
+      },
+      "changes": {
+        "goals": {
+          "gained": 4,
+          "lost": 0
+        },
+        "upright_first": {
+          "gained": 5,
+          "lost": 1
+        },
+        "falls": {
+          "gained": 0,
+          "lost": 1
+        }
+      }
+    }
+  }
+}

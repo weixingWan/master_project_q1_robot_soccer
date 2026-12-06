@@ -1,0 +1,107 @@
+{
+  "panels": {
+    "test-a": {
+      "mid": {
+        "n": 40,
+        "goals": 34,
+        "first": 34,
+        "upright_first": 34,
+        "upright_goals": 34,
+        "falls": 2,
+        "score": 13.125
+      },
+      "trial-v1": {
+        "n": 40,
+        "goals": 37,
+        "first": 37,
+        "upright_first": 37,
+        "upright_goals": 37,
+        "falls": 0,
+        "score": 14.15625
+      },
+      "changes": {
+        "goals": {
+          "gained": 4,
+          "lost": 1
+        },
+        "upright_first": {
+          "gained": 4,
+          "lost": 1
+        },
+        "falls": {
+          "gained": 0,
+          "lost": 2
+        }
+      }
+    },
+    "test-b": {
+      "mid": {
+        "n": 40,
+        "goals": 37,
+        "first": 36,
+        "upright_first": 36,
+        "upright_goals": 37,
+        "falls": 2,
+        "score": 14.125
+      },
+      "trial-v1": {
+        "n": 40,
+        "goals": 39,
+        "first": 37,
+        "upright_first": 37,
+        "upright_goals": 38,
+        "falls": 0,
+        "score": 14.71875
+      },
+      "changes": {
+        "goals": {
+          "gained": 3,
+          "lost": 1
+        },
+        "upright_first": {
+          "gained": 3,
+          "lost": 2
+        },
+        "falls": {
+          "gained": 0,
+          "lost": 2
+        }
+      }
+    },
+    "pooled": {
+      "mid": {
+        "n": 80,
+        "goals": 71,
+        "first": 70,
+        "upright_first": 70,
+        "upright_goals": 71,
+        "falls": 4,
+        "score": 13.625
+      },
+      "trial-v1": {
+        "n": 80,
+        "goals": 76,
+        "first": 74,
+        "upright_first": 74,
+        "upright_goals": 75,
+        "falls": 0,
+        "score": 14.4375
+      },
+      "changes": {
+        "goals": {
+          "gained": 7,
+          "lost": 2
+        },
+        "upright_first": {
+          "gained": 7,
+          "lost": 3
+        },
+        "falls": {
+          "gained": 0,
+          "lost": 4
+        }
+      }
+    }
+  },
+  "completed_utc": "2026-12-06T09:07:03.206673+00:00"
+}

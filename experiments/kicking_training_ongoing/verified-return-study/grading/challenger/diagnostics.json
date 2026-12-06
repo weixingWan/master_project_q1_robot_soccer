@@ -1,0 +1,58 @@
+{
+  "checkpoint": {
+    "checkpoint_path": "/home/wan/Downloads/robotkicking/linux-kicking-training/logs/kicking-verified-strokes/trial-v1-evaluation/candidate/actor.pt",
+    "checkpoint_sha256": "9079d0f752c3f42177e227049a2fc8a560f8f8164bac196d1bb81ea4f4b8bf72",
+    "policy_entry": "student_policy:load",
+    "policy_source_path": "/home/wan/Downloads/robotkicking/linux-kicking-training/logs/kicking-verified-strokes/trial-v1-evaluation/candidate/student_policy.py",
+    "policy_source_sha256": "dd604d4f0a66ff794ead21669a1fd2c98ec655b5fa5077ab9f54de7e7ee9f2f4"
+  },
+  "groups": {
+    "all": {
+      "n": 40,
+      "goals": 35,
+      "first": 35,
+      "first030": 35,
+      "contact": 40,
+      "falls": 2,
+      "post_falls": 2,
+      "sighted": 37,
+      "on_target": 39,
+      "angle_median": 2.149720653228756,
+      "score": 13.5625,
+      "upright_goals": 35,
+      "upright_first": 35
+    },
+    "target": {
+      "n": 4,
+      "goals": 4,
+      "first": 4,
+      "first030": 4,
+      "contact": 4,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 2,
+      "on_target": 4,
+      "angle_median": 1.783567350435201,
+      "score": 15.0,
+      "upright_goals": 4,
+      "upright_first": 4
+    },
+    "next": {
+      "n": 4,
+      "goals": 4,
+      "first": 4,
+      "first030": 4,
+      "contact": 4,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 4,
+      "on_target": 3,
+      "angle_median": 5.662441769586794,
+      "score": 15.0,
+      "upright_goals": 4,
+      "upright_first": 4
+    }
+  },
+  "replayed_episodes": 40,
+  "matched_all_official_fields": true
+}

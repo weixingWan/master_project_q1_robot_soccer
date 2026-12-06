@@ -1,0 +1,1013 @@
+{
+  "summary": {
+    "long": {
+      "rng": {
+        "n": 12,
+        "flips": 0,
+        "median_dv": 0.0
+      },
+      "along": {
+        "n": 12,
+        "flips": 0,
+        "median_dv": 1.6536724910560374e-06
+      },
+      "across": {
+        "n": 12,
+        "flips": 6,
+        "median_dv": 1.6997889021029207
+      },
+      "both": {
+        "n": 12,
+        "flips": 6,
+        "median_dv": 1.7493842187133488
+      }
+    },
+    "other": {
+      "rng": {
+        "n": 9,
+        "flips": 0,
+        "median_dv": 0.0
+      },
+      "along": {
+        "n": 9,
+        "flips": 0,
+        "median_dv": 8.727444765811571e-13
+      },
+      "across": {
+        "n": 9,
+        "flips": 3,
+        "median_dv": 0.3428782061751209
+      },
+      "both": {
+        "n": 9,
+        "flips": 4,
+        "median_dv": 0.34290831842928327
+      }
+    }
+  },
+  "rows": {
+    "0": {
+      "center": {
+        "layout": 4,
+        "first": 1.086,
+        "velocity": [
+          0.49319715763183647,
+          -0.05054732474671982
+        ],
+        "rolling": true
+      },
+      "rng": {
+        "layout": 4,
+        "first": 1.086,
+        "velocity": [
+          0.49319715763183647,
+          -0.05054732474671982
+        ],
+        "rolling": true
+      },
+      "along": {
+        "layout": 4,
+        "first": 1.086,
+        "velocity": [
+          0.49319715763183763,
+          -0.05054732474671934
+        ],
+        "rolling": true
+      },
+      "across": {
+        "layout": 4,
+        "first": 1.1520000000000001,
+        "velocity": [
+          0.5868235369614183,
+          -0.285189961617781
+        ],
+        "rolling": false
+      },
+      "both": {
+        "layout": 4,
+        "first": 1.1520000000000001,
+        "velocity": [
+          0.5895288826028463,
+          -0.28860822091283544
+        ],
+        "rolling": false
+      }
+    },
+    "14": {
+      "center": {
+        "layout": 0,
+        "first": 1.48,
+        "velocity": [
+          1.1454168241726381,
+          0.09580217621747206
+        ],
+        "rolling": true
+      },
+      "rng": {
+        "layout": 0,
+        "first": 1.48,
+        "velocity": [
+          1.145416824172637,
+          0.09580217621747264
+        ],
+        "rolling": true
+      },
+      "along": {
+        "layout": 0,
+        "first": 1.48,
+        "velocity": [
+          1.1454168241726232,
+          0.09580217621746734
+        ],
+        "rolling": true
+      },
+      "across": {
+        "layout": 0,
+        "first": 1.488,
+        "velocity": [
+          0.8516617199228157,
+          0.04376764628244634
+        ],
+        "rolling": true
+      },
+      "both": {
+        "layout": 0,
+        "first": 1.488,
+        "velocity": [
+          0.8516625132601944,
+          0.04375081951629134
+        ],
+        "rolling": true
+      }
+    },
+    "43": {
+      "center": {
+        "layout": 2,
+        "first": 0.652,
+        "velocity": [
+          3.254033273856354,
+          -0.7082790752307363
+        ],
+        "rolling": false
+      },
+      "rng": {
+        "layout": 2,
+        "first": 0.652,
+        "velocity": [
+          3.2540332738565207,
+          -0.7082790752309003
+        ],
+        "rolling": false
+      },
+      "along": {
+        "layout": 2,
+        "first": 0.652,
+        "velocity": [
+          3.254033273857146,
+          -0.7082790752311033
+        ],
+        "rolling": false
+      },
+      "across": {
+        "layout": 2,
+        "first": 0.652,
+        "velocity": [
+          3.18999875672864,
+          -0.699750876483345
+        ],
+        "rolling": false
+      },
+      "both": {
+        "layout": 2,
+        "first": 0.652,
+        "velocity": [
+          3.189891855422564,
+          -0.6998214221847809
+        ],
+        "rolling": false
+      }
+    },
+    "78": {
+      "center": {
+        "layout": 6,
+        "first": 1.994,
+        "velocity": [
+          2.671428922724887,
+          -0.09477341507897603
+        ],
+        "rolling": false
+      },
+      "rng": {
+        "layout": 6,
+        "first": 1.994,
+        "velocity": [
+          2.671428922724887,
+          -0.09477341507897603
+        ],
+        "rolling": false
+      },
+      "along": {
+        "layout": 6,
+        "first": 1.994,
+        "velocity": [
+          2.67142892272446,
+          -0.09477341507881736
+        ],
+        "rolling": false
+      },
+      "across": {
+        "layout": 6,
+        "first": 1.99,
+        "velocity": [
+          2.208730223026979,
+          0.13983937373033006
+        ],
+        "rolling": false
+      },
+      "both": {
+        "layout": 6,
+        "first": 1.99,
+        "velocity": [
+          2.2087002397043847,
+          0.1398001118361613
+        ],
+        "rolling": false
+      }
+    },
+    "92": {
+      "center": {
+        "layout": 8,
+        "first": 1.8820000000000001,
+        "velocity": [
+          3.1851135788099976,
+          -0.4464897245351889
+        ],
+        "rolling": false
+      },
+      "rng": {
+        "layout": 8,
+        "first": 1.8820000000000001,
+        "velocity": [
+          3.1851135788059763,
+          -0.44648972453484226
+        ],
+        "rolling": false
+      },
+      "along": {
+        "layout": 8,
+        "first": 1.8820000000000001,
+        "velocity": [
+          3.185113578809987,
+          -0.44648972453522173
+        ],
+        "rolling": false
+      },
+      "across": {
+        "layout": 8,
+        "first": 1.8900000000000001,
+        "velocity": [
+          3.0086344246052286,
+          -0.3185471832179767
+        ],
+        "rolling": true
+      },
+      "both": {
+        "layout": 8,
+        "first": 1.8900000000000001,
+        "velocity": [
+          3.008628174966707,
+          -0.31859979708751335
+        ],
+        "rolling": true
+      }
+    },
+    "105": {
+      "center": {
+        "layout": 10,
+        "first": 2.348,
+        "velocity": [
+          4.400648955019395,
+          -0.6740434056346967
+        ],
+        "rolling": false
+      },
+      "rng": {
+        "layout": 10,
+        "first": 2.348,
+        "velocity": [
+          4.400648955019395,
+          -0.6740434056346967
+        ],
+        "rolling": false
+      },
+      "along": {
+        "layout": 10,
+        "first": 2.348,
+        "velocity": [
+          4.400648955019961,
+          -0.6740434056353929
+        ],
+        "rolling": false
+      },
+      "across": {
+        "layout": 10,
+        "first": 2.358,
+        "velocity": [
+          2.507887262636809,
+          -0.5863240318423997
+        ],
+        "rolling": false
+      },
+      "both": {
+        "layout": 10,
+        "first": 2.36,
+        "velocity": [
+          2.7553557442749512,
+          -0.5897579326532365
+        ],
+        "rolling": false
+      }
+    },
+    "130": {
+      "center": {
+        "layout": 12,
+        "first": 3.176,
+        "velocity": [
+          2.7641057179340613,
+          -0.3507511625306377
+        ],
+        "rolling": true
+      },
+      "rng": {
+        "layout": 12,
+        "first": 3.176,
+        "velocity": [
+          2.7641057179340613,
+          -0.3507511625306377
+        ],
+        "rolling": true
+      },
+      "along": {
+        "layout": 12,
+        "first": 3.176,
+        "velocity": [
+          2.7641057284633304,
+          -0.3507511204730344
+        ],
+        "rolling": true
+      },
+      "across": {
+        "layout": 12,
+        "first": 3.158,
+        "velocity": [
+          3.6409464136792713,
+          0.3348060763254775
+        ],
+        "rolling": true
+      },
+      "both": {
+        "layout": 12,
+        "first": 3.158,
+        "velocity": [
+          3.6409554217595006,
+          0.33474998445907933
+        ],
+        "rolling": true
+      }
+    },
+    "142": {
+      "center": {
+        "layout": 14,
+        "first": 2.854,
+        "velocity": [
+          2.4970305168096867,
+          -0.8245097330688312
+        ],
+        "rolling": false
+      },
+      "rng": {
+        "layout": 14,
+        "first": 2.854,
+        "velocity": [
+          2.4970305168096867,
+          -0.8245097330688312
+        ],
+        "rolling": false
+      },
+      "along": {
+        "layout": 14,
+        "first": 2.854,
+        "velocity": [
+          2.4970305168177584,
+          -0.8245097330719733
+        ],
+        "rolling": false
+      },
+      "across": {
+        "layout": 14,
+        "first": 2.834,
+        "velocity": [
+          2.8635597352531166,
+          -0.875217617095173
+        ],
+        "rolling": false
+      },
+      "both": {
+        "layout": 14,
+        "first": 2.826,
+        "velocity": [
+          2.9501821537950925,
+          -0.41119927604094386
+        ],
+        "rolling": true
+      }
+    },
+    "155": {
+      "center": {
+        "layout": 16,
+        "first": 2.974,
+        "velocity": [
+          1.0292194643624406,
+          0.25805926042139976
+        ],
+        "rolling": false
+      },
+      "rng": {
+        "layout": 16,
+        "first": 2.974,
+        "velocity": [
+          1.0292194643624406,
+          0.25805926042139976
+        ],
+        "rolling": false
+      },
+      "along": {
+        "layout": 16,
+        "first": 2.974,
+        "velocity": [
+          1.0292194643578032,
+          0.25805926042134253
+        ],
+        "rolling": false
+      },
+      "across": {
+        "layout": 16,
+        "first": 2.982,
+        "velocity": [
+          0.7968855277575013,
+          0.005895809121412995
+        ],
+        "rolling": true
+      },
+      "both": {
+        "layout": 16,
+        "first": 2.982,
+        "velocity": [
+          0.7968519891365324,
+          0.0058857659674114585
+        ],
+        "rolling": true
+      }
+    },
+    "167": {
+      "center": {
+        "layout": 18,
+        "first": 3.81,
+        "velocity": [
+          3.9345695984241167,
+          -0.16546084601773092
+        ],
+        "rolling": true
+      },
+      "rng": {
+        "layout": 18,
+        "first": 3.81,
+        "velocity": [
+          3.9345695984241167,
+          -0.16546084601773092
+        ],
+        "rolling": true
+      },
+      "along": {
+        "layout": 18,
+        "first": 3.81,
+        "velocity": [
+          3.9345694960497863,
+          -0.16546117150940298
+        ],
+        "rolling": true
+      },
+      "across": {
+        "layout": 18,
+        "first": 3.702,
+        "velocity": [
+          2.051712459811205,
+          -0.2205306983341624
+        ],
+        "rolling": false
+      },
+      "both": {
+        "layout": 18,
+        "first": 3.694,
+        "velocity": [
+          2.9029873162658046,
+          -0.20460981434145825
+        ],
+        "rolling": false
+      }
+    },
+    "183": {
+      "center": {
+        "layout": 19,
+        "first": 4.622,
+        "velocity": [
+          0.440324531457796,
+          0.10595231866820898
+        ],
+        "rolling": false
+      },
+      "rng": {
+        "layout": 19,
+        "first": 4.622,
+        "velocity": [
+          0.44032453145783107,
+          0.105952318668224
+        ],
+        "rolling": false
+      },
+      "along": {
+        "layout": 19,
+        "first": 4.622,
+        "velocity": [
+          0.44032497979476,
+          0.10595218734311404
+        ],
+        "rolling": false
+      },
+      "across": {
+        "layout": 19,
+        "first": 4.664,
+        "velocity": [
+          1.6890505762305583,
+          -0.7535144082895318
+        ],
+        "rolling": false
+      },
+      "both": {
+        "layout": 19,
+        "first": null,
+        "velocity": null,
+        "rolling": false
+      }
+    },
+    "255": {
+      "center": {
+        "layout": 19,
+        "first": 4.218,
+        "velocity": [
+          0.937114130318926,
+          -0.5544084297291768
+        ],
+        "rolling": false
+      },
+      "rng": {
+        "layout": 19,
+        "first": 4.218,
+        "velocity": [
+          0.937114130318926,
+          -0.5544084297291768
+        ],
+        "rolling": false
+      },
+      "along": {
+        "layout": 19,
+        "first": 4.218,
+        "velocity": [
+          0.9371163042000116,
+          -0.5544102221473212
+        ],
+        "rolling": false
+      },
+      "across": {
+        "layout": 19,
+        "first": 4.0280000000000005,
+        "velocity": [
+          -0.11416855483004193,
+          -0.24435214562195903
+        ],
+        "rolling": false
+      },
+      "both": {
+        "layout": 19,
+        "first": 4.034,
+        "velocity": [
+          0.2559520810067763,
+          -0.2435790309479745
+        ],
+        "rolling": false
+      }
+    },
+    "452": {
+      "center": {
+        "layout": 18,
+        "first": 4.476,
+        "velocity": [
+          3.5445366371339655,
+          0.20211595551502243
+        ],
+        "rolling": false
+      },
+      "rng": {
+        "layout": 18,
+        "first": 4.476,
+        "velocity": [
+          3.5445366371339655,
+          0.20211595551502243
+        ],
+        "rolling": false
+      },
+      "along": {
+        "layout": 18,
+        "first": 4.476,
+        "velocity": [
+          3.5445361409981793,
+          0.20211548742741398
+        ],
+        "rolling": false
+      },
+      "across": {
+        "layout": 18,
+        "first": 4.448,
+        "velocity": [
+          0.6091096354620298,
+          -0.027872189098880874
+        ],
+        "rolling": true
+      },
+      "both": {
+        "layout": 18,
+        "first": 4.448,
+        "velocity": [
+          0.6098551711343854,
+          -0.051610464309109295
+        ],
+        "rolling": true
+      }
+    },
+    "199": {
+      "center": {
+        "layout": 20,
+        "first": 4.2860000000000005,
+        "velocity": [
+          2.3410722444145353,
+          1.1166934679741132
+        ],
+        "rolling": false
+      },
+      "rng": {
+        "layout": 20,
+        "first": 4.2860000000000005,
+        "velocity": [
+          2.3410722444145353,
+          1.1166934679741132
+        ],
+        "rolling": false
+      },
+      "along": {
+        "layout": 20,
+        "first": 4.2860000000000005,
+        "velocity": [
+          2.3410744231227203,
+          1.1166931245693716
+        ],
+        "rolling": false
+      },
+      "across": {
+        "layout": 20,
+        "first": 4.406,
+        "velocity": [
+          2.7346215284472315,
+          1.256889913283959
+        ],
+        "rolling": false
+      },
+      "both": {
+        "layout": 20,
+        "first": 4.418,
+        "velocity": [
+          4.312698008939927,
+          -0.3652092594643015
+        ],
+        "rolling": true
+      }
+    },
+    "211": {
+      "center": {
+        "layout": 21,
+        "first": 4.502,
+        "velocity": [
+          0.3222630044970327,
+          -0.37471980636509633
+        ],
+        "rolling": false
+      },
+      "rng": {
+        "layout": 21,
+        "first": 4.502,
+        "velocity": [
+          0.3222630044970327,
+          -0.37471980636509633
+        ],
+        "rolling": false
+      },
+      "along": {
+        "layout": 21,
+        "first": 4.502,
+        "velocity": [
+          0.30543320556726833,
+          -0.37659305258342773
+        ],
+        "rolling": false
+      },
+      "across": {
+        "layout": 21,
+        "first": 4.796,
+        "velocity": [
+          2.642799359995928,
+          -0.9142970725038099
+        ],
+        "rolling": true
+      },
+      "both": {
+        "layout": 21,
+        "first": 4.772,
+        "velocity": [
+          2.8070507172940173,
+          -1.0548860386606003
+        ],
+        "rolling": false
+      }
+    },
+    "309": {
+      "center": {
+        "layout": 20,
+        "first": 3.946,
+        "velocity": [
+          0.2499364625562847,
+          -0.20333568547715167
+        ],
+        "rolling": false
+      },
+      "rng": {
+        "layout": 20,
+        "first": 3.946,
+        "velocity": [
+          0.2499364625562847,
+          -0.20333568547715167
+        ],
+        "rolling": false
+      },
+      "along": {
+        "layout": 20,
+        "first": 3.946,
+        "velocity": [
+          0.24574692064531278,
+          -0.20733784143447756
+        ],
+        "rolling": false
+      },
+      "across": {
+        "layout": 20,
+        "first": 4.414,
+        "velocity": [
+          3.207018642413717,
+          -0.23391412715676208
+        ],
+        "rolling": true
+      },
+      "both": {
+        "layout": 20,
+        "first": 4.412,
+        "velocity": [
+          3.3633944385394607,
+          -0.2775446652628317
+        ],
+        "rolling": true
+      }
+    },
+    "442": {
+      "center": {
+        "layout": 20,
+        "first": 4.314,
+        "velocity": [
+          3.424482150124847,
+          0.420112006188375
+        ],
+        "rolling": true
+      },
+      "rng": {
+        "layout": 20,
+        "first": 4.314,
+        "velocity": [
+          3.424482150124849,
+          0.4201120061883755
+        ],
+        "rolling": true
+      },
+      "along": {
+        "layout": 20,
+        "first": 4.314,
+        "velocity": [
+          3.4244822027798807,
+          0.4201120850710111
+        ],
+        "rolling": true
+      },
+      "across": {
+        "layout": 20,
+        "first": 4.356,
+        "velocity": [
+          3.2488413856397895,
+          0.5508295589650529
+        ],
+        "rolling": false
+      },
+      "both": {
+        "layout": 20,
+        "first": 4.358,
+        "velocity": [
+          3.1677755988395067,
+          0.5325526762788342
+        ],
+        "rolling": false
+      }
+    },
+    "218": {
+      "center": {
+        "layout": 22,
+        "first": 4.424,
+        "velocity": [
+          2.1507923930614985,
+          -0.4487944658587226
+        ],
+        "rolling": false
+      },
+      "rng": {
+        "layout": 22,
+        "first": 4.424,
+        "velocity": [
+          2.1507923930614985,
+          -0.4487944658587226
+        ],
+        "rolling": false
+      },
+      "along": {
+        "layout": 22,
+        "first": 4.424,
+        "velocity": [
+          2.150793343710078,
+          -0.44879390899528326
+        ],
+        "rolling": false
+      },
+      "across": {
+        "layout": 22,
+        "first": 4.05,
+        "velocity": [
+          0.1362668888908558,
+          -0.1678862434822219
+        ],
+        "rolling": false
+      },
+      "both": {
+        "layout": 22,
+        "first": null,
+        "velocity": null,
+        "rolling": false
+      }
+    },
+    "230": {
+      "center": {
+        "layout": 23,
+        "first": 4.68,
+        "velocity": [
+          2.8588096663713456,
+          -0.6352357694053172
+        ],
+        "rolling": true
+      },
+      "rng": {
+        "layout": 23,
+        "first": 4.68,
+        "velocity": [
+          2.8588096663713456,
+          -0.6352357694053172
+        ],
+        "rolling": true
+      },
+      "along": {
+        "layout": 23,
+        "first": 4.68,
+        "velocity": [
+          2.8588050514524266,
+          -0.6352368911283777
+        ],
+        "rolling": true
+      },
+      "across": {
+        "layout": 23,
+        "first": 4.658,
+        "velocity": [
+          2.0058827807926205,
+          -0.7431589398422528
+        ],
+        "rolling": true
+      },
+      "both": {
+        "layout": 23,
+        "first": 4.664,
+        "velocity": [
+          1.8837030566878448,
+          -0.6078446125045113
+        ],
+        "rolling": true
+      }
+    },
+    "329": {
+      "center": {
+        "layout": 23,
+        "first": null,
+        "velocity": null,
+        "rolling": false
+      },
+      "rng": {
+        "layout": 23,
+        "first": null,
+        "velocity": null,
+        "rolling": false
+      },
+      "along": {
+        "layout": 23,
+        "first": null,
+        "velocity": null,
+        "rolling": false
+      },
+      "across": {
+        "layout": 23,
+        "first": 4.614,
+        "velocity": [
+          -0.5187724932783717,
+          -0.022772932110429567
+        ],
+        "rolling": true
+      },
+      "both": {
+        "layout": 23,
+        "first": 4.61,
+        "velocity": [
+          3.1588189688045136,
+          -0.8737391898478806
+        ],
+        "rolling": true
+      }
+    },
+    "462": {
+      "center": {
+        "layout": 23,
+        "first": null,
+        "velocity": null,
+        "rolling": false
+      },
+      "rng": {
+        "layout": 23,
+        "first": null,
+        "velocity": null,
+        "rolling": false
+      },
+      "along": {
+        "layout": 23,
+        "first": null,
+        "velocity": null,
+        "rolling": false
+      },
+      "across": {
+        "layout": 23,
+        "first": 4.188,
+        "velocity": [
+          2.6393073466053436,
+          -0.40278116799917524
+        ],
+        "rolling": false
+      },
+      "both": {
+        "layout": 23,
+        "first": 4.136,
+        "velocity": [
+          1.9944561946054988,
+          0.8980110395618437
+        ],
+        "rolling": false
+      }
+    }
+  }
+}
