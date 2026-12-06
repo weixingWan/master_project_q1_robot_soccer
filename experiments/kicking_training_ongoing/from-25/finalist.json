@@ -1,0 +1,90 @@
+{
+  "parent_sha256": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "name": "goal-projected",
+  "checkpoint": "skill/goal-projected.pt",
+  "sha256": "979239e59b85c5a6a4739f02f26ffbe315b739c2ed067347b0557b25a985f25d",
+  "eligible": [
+    "adaptive-release",
+    "foot-learned-1",
+    "goal-projected",
+    "joint-clock"
+  ],
+  "exploratory": false,
+  "qualification": {
+    "adaptive-release": {
+      "goals": 14,
+      "focus_goals": 6,
+      "falls": 2
+    },
+    "clock-only-strong": {
+      "goals": 13,
+      "focus_goals": 1,
+      "falls": 5
+    },
+    "foot-learned-1": {
+      "goals": 14,
+      "focus_goals": 4,
+      "falls": 1
+    },
+    "frozen": {
+      "goals": 13,
+      "focus_goals": 2,
+      "falls": 3
+    },
+    "gaze-right": {
+      "goals": 14,
+      "focus_goals": 5,
+      "falls": 9
+    },
+    "goal-projected": {
+      "goals": 16,
+      "focus_goals": 5,
+      "falls": 1
+    },
+    "joint-clock": {
+      "goals": 15,
+      "focus_goals": 3,
+      "falls": 3
+    },
+    "onpolicy-waist": {
+      "goals": 10,
+      "focus_goals": 4,
+      "falls": 14
+    },
+    "range-gaze": {
+      "goals": 14,
+      "focus_goals": 6,
+      "falls": 8
+    },
+    "range-release": {
+      "goals": 14,
+      "focus_goals": 7,
+      "falls": 6
+    },
+    "slow-release": {
+      "goals": 12,
+      "focus_goals": 4,
+      "falls": 7
+    },
+    "sparse-gaze-full": {
+      "goals": 11,
+      "focus_goals": 4,
+      "falls": 7
+    },
+    "turn-in": {
+      "goals": 12,
+      "focus_goals": 6,
+      "falls": 8
+    },
+    "turn-modest": {
+      "goals": 7,
+      "focus_goals": 2,
+      "falls": 10
+    },
+    "wait-and-see": {
+      "goals": 9,
+      "focus_goals": 5,
+      "falls": 8
+    }
+  }
+}

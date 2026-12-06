@@ -1,0 +1,134 @@
+{
+  "train": {
+    "parent": {
+      "n": 6,
+      "goals": 1,
+      "falls": 2,
+      "contact": 4,
+      "effective": 3,
+      "score": 4.166666666666667
+    },
+    "yaw-pos": {
+      "n": 6,
+      "goals": 2,
+      "falls": 0,
+      "contact": 5,
+      "effective": 5,
+      "score": 6.875
+    },
+    "yaw-neg": {
+      "n": 6,
+      "goals": 2,
+      "falls": 0,
+      "contact": 5,
+      "effective": 3,
+      "score": 6.458333333333333
+    },
+    "extend": {
+      "n": 6,
+      "goals": 2,
+      "falls": 1,
+      "contact": 6,
+      "effective": 5,
+      "score": 7.291666666666667
+    },
+    "retract": {
+      "n": 6,
+      "goals": 0,
+      "falls": 1,
+      "contact": 4,
+      "effective": 4,
+      "score": 2.5
+    },
+    "lateral-pos": {
+      "n": 6,
+      "goals": 0,
+      "falls": 4,
+      "contact": 4,
+      "effective": 4,
+      "score": 2.5
+    },
+    "lateral-neg": {
+      "n": 6,
+      "goals": 3,
+      "falls": 0,
+      "contact": 4,
+      "effective": 4,
+      "score": 8.125
+    },
+    "clearance": {
+      "n": 6,
+      "goals": 1,
+      "falls": 0,
+      "contact": 4,
+      "effective": 4,
+      "score": 4.375
+    },
+    "low-foot": {
+      "n": 6,
+      "goals": 2,
+      "falls": 2,
+      "contact": 5,
+      "effective": 4,
+      "score": 6.666666666666667
+    }
+  },
+  "finite_difference": [
+    0.030000000000000027,
+    0.3583333333333334,
+    -0.58,
+    -0.13166666666666657
+  ],
+  "update": [
+    0.03884836234489983,
+    0.4640221057863032,
+    -0.7510683386680628,
+    -0.17050114584706008
+  ],
+  "train2": {
+    "parent": {
+      "n": 12,
+      "goals": 3,
+      "falls": 0,
+      "contact": 9,
+      "effective": 9,
+      "score": 5.625
+    },
+    "lateral-neg": {
+      "n": 12,
+      "goals": 1,
+      "falls": 1,
+      "contact": 10,
+      "effective": 10,
+      "score": 4.0625
+    },
+    "reward-update": {
+      "n": 12,
+      "goals": 3,
+      "falls": 0,
+      "contact": 9,
+      "effective": 8,
+      "score": 5.520833333333333
+    }
+  },
+  "frozen": "reward-update",
+  "focus": {
+    "parent": {
+      "n": 12,
+      "goals": 1,
+      "falls": 1,
+      "contact": 10,
+      "effective": 10,
+      "score": 4.0625
+    },
+    "reward-update": {
+      "n": 12,
+      "goals": 1,
+      "falls": 2,
+      "contact": 10,
+      "effective": 9,
+      "score": 3.9583333333333335
+    }
+  },
+  "status": "Holdout focused goals or falls insufficient"
+}

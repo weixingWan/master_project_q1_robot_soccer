@@ -1,0 +1,20 @@
+{
+  "training": 12,
+  "focus": 18,
+  "all": 24,
+  "candidates": [
+    "fast-release",
+    "slow-release",
+    "camera-denoise",
+    "camera-history",
+    "sight-release",
+    "sight-brake"
+  ],
+  "rank": [
+    "goals",
+    "fewer falls",
+    "effective kicks",
+    "name"
+  ],
+  "all_layouts_requirement": "Strictly more verified goals on the 18 fresh focused starts and at most two additional falls."
+}

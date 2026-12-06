@@ -1,0 +1,623 @@
+{
+  "parameters": {
+    "frozen": [
+      0.0,
+      0.0
+    ],
+    "foot-deep": [
+      0.12,
+      0.0
+    ],
+    "foot-shallow": [
+      -0.12,
+      0.0
+    ],
+    "foot-left": [
+      0.0,
+      0.09
+    ],
+    "foot-right": [
+      0.0,
+      -0.09
+    ],
+    "foot-deep-left": [
+      0.085,
+      0.065
+    ],
+    "foot-deep-right": [
+      0.085,
+      -0.065
+    ],
+    "foot-shallow-left": [
+      -0.085,
+      0.065
+    ],
+    "foot-shallow-right": [
+      -0.085,
+      -0.065
+    ],
+    "foot-learned-1": [
+      -0.05,
+      0.06999999999999999
+    ],
+    "foot-learned-2": [
+      -0.11,
+      0.030000000000000013
+    ]
+  },
+  "training": {
+    "frozen": {
+      "n": 18,
+      "goals": 6,
+      "contacts": 14,
+      "effective": 14,
+      "falls": 1,
+      "outs": 6,
+      "timeouts": 5,
+      "score": 6.666666666666667,
+      "by_distance": {
+        "0.4": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 1,
+          "score": 9.375
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 2,
+          "contacts": 9,
+          "effective": 9,
+          "falls": 1,
+          "outs": 6,
+          "timeouts": 3,
+          "score": 4.6875
+        },
+        "1.5": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 1,
+          "effective": 1,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 1,
+          "score": 7.5
+        },
+        "3.0": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        }
+      }
+    },
+    "foot-deep": {
+      "n": 18,
+      "goals": 4,
+      "contacts": 14,
+      "effective": 13,
+      "falls": 2,
+      "outs": 8,
+      "timeouts": 4,
+      "score": 5.347222222222222,
+      "by_distance": {
+        "0.4": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 9.375
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 1,
+          "contacts": 9,
+          "effective": 8,
+          "falls": 2,
+          "outs": 5,
+          "timeouts": 4,
+          "score": 3.6458333333333335
+        },
+        "1.5": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 1,
+          "effective": 1,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 7.5
+        },
+        "3.0": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 9.375
+        }
+      }
+    },
+    "foot-shallow": {
+      "n": 18,
+      "goals": 8,
+      "contacts": 15,
+      "effective": 13,
+      "falls": 4,
+      "outs": 4,
+      "timeouts": 2,
+      "score": 7.986111111111111,
+      "by_distance": {
+        "0.4": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 3,
+          "contacts": 9,
+          "effective": 7,
+          "falls": 4,
+          "outs": 3,
+          "timeouts": 2,
+          "score": 5.416666666666667
+        },
+        "1.5": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 9.375
+        },
+        "3.0": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        }
+      }
+    },
+    "foot-left": {
+      "n": 18,
+      "goals": 8,
+      "contacts": 14,
+      "effective": 12,
+      "falls": 2,
+      "outs": 3,
+      "timeouts": 5,
+      "score": 7.777777777777778,
+      "by_distance": {
+        "0.4": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 3,
+          "contacts": 9,
+          "effective": 7,
+          "falls": 2,
+          "outs": 3,
+          "timeouts": 4,
+          "score": 5.416666666666667
+        },
+        "1.5": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 1,
+          "effective": 1,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 1,
+          "score": 7.5
+        },
+        "3.0": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        }
+      }
+    },
+    "foot-right": {
+      "n": 18,
+      "goals": 6,
+      "contacts": 14,
+      "effective": 13,
+      "falls": 2,
+      "outs": 6,
+      "timeouts": 4,
+      "score": 6.597222222222222,
+      "by_distance": {
+        "0.4": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 1,
+          "contacts": 9,
+          "effective": 8,
+          "falls": 2,
+          "outs": 6,
+          "timeouts": 3,
+          "score": 3.6458333333333335
+        },
+        "1.5": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 1,
+          "effective": 1,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 1,
+          "score": 7.5
+        },
+        "3.0": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        }
+      }
+    },
+    "foot-deep-left": {
+      "n": 18,
+      "goals": 7,
+      "contacts": 15,
+      "effective": 15,
+      "falls": 3,
+      "outs": 5,
+      "timeouts": 3,
+      "score": 7.5,
+      "by_distance": {
+        "0.4": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 2,
+          "contacts": 9,
+          "effective": 9,
+          "falls": 3,
+          "outs": 4,
+          "timeouts": 3,
+          "score": 4.6875
+        },
+        "1.5": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 9.375
+        },
+        "3.0": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        }
+      }
+    },
+    "foot-deep-right": {
+      "n": 18,
+      "goals": 4,
+      "contacts": 15,
+      "effective": 15,
+      "falls": 2,
+      "outs": 8,
+      "timeouts": 4,
+      "score": 5.625,
+      "by_distance": {
+        "0.4": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 9.375
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 1,
+          "contacts": 9,
+          "effective": 9,
+          "falls": 1,
+          "outs": 6,
+          "timeouts": 4,
+          "score": 3.75
+        },
+        "1.5": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 9.375
+        },
+        "3.0": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 1,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 9.375
+        }
+      }
+    },
+    "foot-shallow-left": {
+      "n": 18,
+      "goals": 8,
+      "contacts": 13,
+      "effective": 12,
+      "falls": 2,
+      "outs": 2,
+      "timeouts": 6,
+      "score": 7.638888888888889,
+      "by_distance": {
+        "0.4": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 3,
+          "contacts": 8,
+          "effective": 7,
+          "falls": 1,
+          "outs": 2,
+          "timeouts": 6,
+          "score": 5.208333333333333
+        },
+        "1.5": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 1,
+          "effective": 1,
+          "falls": 1,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 7.5
+        },
+        "3.0": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        }
+      }
+    },
+    "foot-shallow-right": {
+      "n": 18,
+      "goals": 7,
+      "contacts": 14,
+      "effective": 14,
+      "falls": 0,
+      "outs": 7,
+      "timeouts": 4,
+      "score": 7.291666666666667,
+      "by_distance": {
+        "0.4": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 2,
+          "contacts": 9,
+          "effective": 9,
+          "falls": 0,
+          "outs": 7,
+          "timeouts": 3,
+          "score": 4.6875
+        },
+        "1.5": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 1,
+          "effective": 1,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 1,
+          "score": 7.5
+        },
+        "3.0": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        }
+      }
+    },
+    "foot-learned-1": {
+      "n": 18,
+      "goals": 8,
+      "contacts": 14,
+      "effective": 13,
+      "falls": 1,
+      "outs": 5,
+      "timeouts": 4,
+      "score": 7.847222222222222,
+      "by_distance": {
+        "0.4": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 3,
+          "contacts": 9,
+          "effective": 8,
+          "falls": 1,
+          "outs": 5,
+          "timeouts": 3,
+          "score": 5.520833333333333
+        },
+        "1.5": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 1,
+          "effective": 1,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 1,
+          "score": 7.5
+        },
+        "3.0": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        }
+      }
+    },
+    "foot-learned-2": {
+      "n": 18,
+      "goals": 7,
+      "contacts": 15,
+      "effective": 12,
+      "falls": 2,
+      "outs": 5,
+      "timeouts": 4,
+      "score": 7.291666666666667,
+      "by_distance": {
+        "0.4": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 9.375
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 3,
+          "contacts": 9,
+          "effective": 6,
+          "falls": 2,
+          "outs": 3,
+          "timeouts": 4,
+          "score": 5.3125
+        },
+        "1.5": {
+          "n": 2,
+          "goals": 1,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 9.375
+        },
+        "3.0": {
+          "n": 2,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        }
+      }
+    }
+  },
+  "selected": "foot-learned-1"
+}

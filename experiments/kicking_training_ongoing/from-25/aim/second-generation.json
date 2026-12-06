@@ -1,0 +1,40 @@
+{
+  "settings": {
+    "frozen": [
+      1.0,
+      false,
+      false
+    ],
+    "turn-in": [
+      1.55,
+      false,
+      false
+    ],
+    "turn-modest": [
+      1.28,
+      false,
+      false
+    ],
+    "turn-strong": [
+      1.9,
+      false,
+      false
+    ],
+    "turn-and-wait": [
+      1.55,
+      true,
+      false
+    ],
+    "turn-and-see": [
+      1.55,
+      false,
+      true
+    ],
+    "wait-and-see": [
+      1.0,
+      true,
+      true
+    ]
+  },
+  "criterion": "Select a new training child by focus goals, total goals, fewer falls. Require at least the parent's focus and overall goals. Use the 30-start qualification panel next."
+}

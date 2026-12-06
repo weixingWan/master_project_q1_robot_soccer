@@ -1,0 +1,391 @@
+{
+  "train": {
+    "frozen": {
+      "n": 12,
+      "goals": 1,
+      "contacts": 10,
+      "effective": 8,
+      "falls": 4,
+      "outs": 4,
+      "timeouts": 3,
+      "score": 3.8541666666666665,
+      "by_distance": {
+        "0.8": {
+          "n": 12,
+          "goals": 1,
+          "contacts": 10,
+          "effective": 8,
+          "falls": 4,
+          "outs": 4,
+          "timeouts": 3,
+          "score": 3.8541666666666665
+        }
+      }
+    },
+    "anticipate": {
+      "n": 12,
+      "goals": 1,
+      "contacts": 8,
+      "effective": 6,
+      "falls": 7,
+      "outs": 2,
+      "timeouts": 2,
+      "score": 3.2291666666666665,
+      "by_distance": {
+        "0.8": {
+          "n": 12,
+          "goals": 1,
+          "contacts": 8,
+          "effective": 6,
+          "falls": 7,
+          "outs": 2,
+          "timeouts": 2,
+          "score": 3.2291666666666665
+        }
+      }
+    },
+    "lag": {
+      "n": 12,
+      "goals": 2,
+      "contacts": 9,
+      "effective": 8,
+      "falls": 2,
+      "outs": 5,
+      "timeouts": 3,
+      "score": 4.583333333333333,
+      "by_distance": {
+        "0.8": {
+          "n": 12,
+          "goals": 2,
+          "contacts": 9,
+          "effective": 8,
+          "falls": 2,
+          "outs": 5,
+          "timeouts": 3,
+          "score": 4.583333333333333
+        }
+      }
+    },
+    "turn-in": {
+      "n": 12,
+      "goals": 2,
+      "contacts": 11,
+      "effective": 11,
+      "falls": 5,
+      "outs": 3,
+      "timeouts": 2,
+      "score": 5.3125,
+      "by_distance": {
+        "0.8": {
+          "n": 12,
+          "goals": 2,
+          "contacts": 11,
+          "effective": 11,
+          "falls": 5,
+          "outs": 3,
+          "timeouts": 2,
+          "score": 5.3125
+        }
+      }
+    },
+    "turn-out": {
+      "n": 12,
+      "goals": 1,
+      "contacts": 4,
+      "effective": 4,
+      "falls": 2,
+      "outs": 2,
+      "timeouts": 7,
+      "score": 2.1875,
+      "by_distance": {
+        "0.8": {
+          "n": 12,
+          "goals": 1,
+          "contacts": 4,
+          "effective": 4,
+          "falls": 2,
+          "outs": 2,
+          "timeouts": 7,
+          "score": 2.1875
+        }
+      }
+    },
+    "aim-left": {
+      "n": 12,
+      "goals": 1,
+      "contacts": 7,
+      "effective": 7,
+      "falls": 2,
+      "outs": 4,
+      "timeouts": 5,
+      "score": 3.125,
+      "by_distance": {
+        "0.8": {
+          "n": 12,
+          "goals": 1,
+          "contacts": 7,
+          "effective": 7,
+          "falls": 2,
+          "outs": 4,
+          "timeouts": 5,
+          "score": 3.125
+        }
+      }
+    },
+    "aim-right": {
+      "n": 12,
+      "goals": 3,
+      "contacts": 9,
+      "effective": 9,
+      "falls": 2,
+      "outs": 6,
+      "timeouts": 1,
+      "score": 5.625,
+      "by_distance": {
+        "0.8": {
+          "n": 12,
+          "goals": 3,
+          "contacts": 9,
+          "effective": 9,
+          "falls": 2,
+          "outs": 6,
+          "timeouts": 1,
+          "score": 5.625
+        }
+      }
+    },
+    "mirror": {
+      "n": 12,
+      "goals": 1,
+      "contacts": 9,
+      "effective": 6,
+      "falls": 2,
+      "outs": 6,
+      "timeouts": 3,
+      "score": 3.4375,
+      "by_distance": {
+        "0.8": {
+          "n": 12,
+          "goals": 1,
+          "contacts": 9,
+          "effective": 6,
+          "falls": 2,
+          "outs": 6,
+          "timeouts": 3,
+          "score": 3.4375
+        }
+      }
+    }
+  },
+  "validation": {
+    "frozen": {
+      "n": 30,
+      "goals": 11,
+      "contacts": 28,
+      "effective": 27,
+      "falls": 6,
+      "outs": 9,
+      "timeouts": 4,
+      "score": 7.583333333333333,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 4,
+          "contacts": 5,
+          "effective": 5,
+          "falls": 1,
+          "outs": 0,
+          "timeouts": 1,
+          "score": 10.625
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 1,
+          "contacts": 11,
+          "effective": 10,
+          "falls": 2,
+          "outs": 6,
+          "timeouts": 3,
+          "score": 4.270833333333333
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 2,
+          "contacts": 6,
+          "effective": 6,
+          "falls": 2,
+          "outs": 2,
+          "timeouts": 0,
+          "score": 7.5
+        },
+        "3.0": {
+          "n": 6,
+          "goals": 4,
+          "contacts": 6,
+          "effective": 6,
+          "falls": 1,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 11.25
+        }
+      }
+    },
+    "aim-right": {
+      "n": 30,
+      "goals": 9,
+      "contacts": 24,
+      "effective": 21,
+      "falls": 6,
+      "outs": 11,
+      "timeouts": 4,
+      "score": 6.25,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 4,
+          "contacts": 4,
+          "effective": 4,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 2,
+          "score": 10.0
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 2,
+          "contacts": 9,
+          "effective": 6,
+          "falls": 3,
+          "outs": 5,
+          "timeouts": 2,
+          "score": 4.375
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 2,
+          "contacts": 5,
+          "effective": 5,
+          "falls": 2,
+          "outs": 2,
+          "timeouts": 0,
+          "score": 6.875
+        },
+        "3.0": {
+          "n": 6,
+          "goals": 1,
+          "contacts": 6,
+          "effective": 6,
+          "falls": 1,
+          "outs": 4,
+          "timeouts": 0,
+          "score": 5.625
+        }
+      }
+    },
+    "lag": {
+      "n": 30,
+      "goals": 15,
+      "contacts": 27,
+      "effective": 25,
+      "falls": 3,
+      "outs": 9,
+      "timeouts": 3,
+      "score": 8.916666666666666,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 4,
+          "contacts": 6,
+          "effective": 6,
+          "falls": 0,
+          "outs": 2,
+          "timeouts": 0,
+          "score": 11.25
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 4,
+          "contacts": 9,
+          "effective": 8,
+          "falls": 2,
+          "outs": 3,
+          "timeouts": 3,
+          "score": 6.458333333333333
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 4,
+          "contacts": 6,
+          "effective": 5,
+          "falls": 0,
+          "outs": 2,
+          "timeouts": 0,
+          "score": 11.041666666666666
+        },
+        "3.0": {
+          "n": 6,
+          "goals": 3,
+          "contacts": 6,
+          "effective": 6,
+          "falls": 1,
+          "outs": 2,
+          "timeouts": 0,
+          "score": 9.375
+        }
+      }
+    },
+    "turn-in": {
+      "n": 30,
+      "goals": 17,
+      "contacts": 26,
+      "effective": 26,
+      "falls": 6,
+      "outs": 5,
+      "timeouts": 1,
+      "score": 9.625,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 2,
+          "contacts": 3,
+          "effective": 3,
+          "falls": 1,
+          "outs": 1,
+          "timeouts": 1,
+          "score": 5.625
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 7,
+          "contacts": 12,
+          "effective": 12,
+          "falls": 3,
+          "outs": 2,
+          "timeouts": 0,
+          "score": 10.3125
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 3,
+          "contacts": 5,
+          "effective": 5,
+          "falls": 1,
+          "outs": 2,
+          "timeouts": 0,
+          "score": 8.75
+        },
+        "3.0": {
+          "n": 6,
+          "goals": 5,
+          "contacts": 6,
+          "effective": 6,
+          "falls": 1,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 13.125
+        }
+      }
+    }
+  },
+  "selected": "turn-in"
+}

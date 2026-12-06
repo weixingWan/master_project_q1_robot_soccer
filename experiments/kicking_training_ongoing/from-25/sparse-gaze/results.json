@@ -1,0 +1,283 @@
+{
+  "training": {
+    "soft": {
+      "all": {
+        "incumbent": {
+          "n": 12,
+          "goals": 1,
+          "contacts": 10,
+          "effective": 8,
+          "falls": 4,
+          "outs": 4,
+          "timeouts": 3,
+          "score": 3.8541666666666665
+        },
+        "candidate": {
+          "n": 12,
+          "goals": 3,
+          "contacts": 12,
+          "effective": 11,
+          "falls": 4,
+          "outs": 4,
+          "timeouts": 1,
+          "score": 6.458333333333333
+        },
+        "gained": [
+          13100501,
+          13100800,
+          13101000
+        ],
+        "lost": [
+          13100300
+        ]
+      },
+      "near": {
+        "incumbent": {
+          "n": 12,
+          "goals": 1,
+          "contacts": 10,
+          "effective": 8,
+          "falls": 4,
+          "outs": 4,
+          "timeouts": 3,
+          "score": 3.8541666666666665
+        },
+        "candidate": {
+          "n": 12,
+          "goals": 3,
+          "contacts": 12,
+          "effective": 11,
+          "falls": 4,
+          "outs": 4,
+          "timeouts": 1,
+          "score": 6.458333333333333
+        },
+        "gained": [
+          13100501,
+          13100800,
+          13101000
+        ],
+        "lost": [
+          13100300
+        ]
+      },
+      "near_right": {
+        "incumbent": {
+          "n": 4,
+          "goals": 0,
+          "contacts": 2,
+          "effective": 1,
+          "falls": 1,
+          "outs": 0,
+          "timeouts": 3,
+          "score": 1.5625
+        },
+        "candidate": {
+          "n": 4,
+          "goals": 2,
+          "contacts": 4,
+          "effective": 4,
+          "falls": 1,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 9.375
+        },
+        "gained": [
+          13100501,
+          13101000
+        ],
+        "lost": []
+      }
+    },
+    "full": {
+      "all": {
+        "incumbent": {
+          "n": 12,
+          "goals": 1,
+          "contacts": 10,
+          "effective": 8,
+          "falls": 4,
+          "outs": 4,
+          "timeouts": 3,
+          "score": 3.8541666666666665
+        },
+        "candidate": {
+          "n": 12,
+          "goals": 5,
+          "contacts": 12,
+          "effective": 11,
+          "falls": 2,
+          "outs": 5,
+          "timeouts": 0,
+          "score": 8.333333333333334
+        },
+        "gained": [
+          13100402,
+          13100501,
+          13100600,
+          13100800,
+          13101000
+        ],
+        "lost": [
+          13100300
+        ]
+      },
+      "near": {
+        "incumbent": {
+          "n": 12,
+          "goals": 1,
+          "contacts": 10,
+          "effective": 8,
+          "falls": 4,
+          "outs": 4,
+          "timeouts": 3,
+          "score": 3.8541666666666665
+        },
+        "candidate": {
+          "n": 12,
+          "goals": 5,
+          "contacts": 12,
+          "effective": 11,
+          "falls": 2,
+          "outs": 5,
+          "timeouts": 0,
+          "score": 8.333333333333334
+        },
+        "gained": [
+          13100402,
+          13100501,
+          13100600,
+          13100800,
+          13101000
+        ],
+        "lost": [
+          13100300
+        ]
+      },
+      "near_right": {
+        "incumbent": {
+          "n": 4,
+          "goals": 0,
+          "contacts": 2,
+          "effective": 1,
+          "falls": 1,
+          "outs": 0,
+          "timeouts": 3,
+          "score": 1.5625
+        },
+        "candidate": {
+          "n": 4,
+          "goals": 3,
+          "contacts": 4,
+          "effective": 4,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 12.1875
+        },
+        "gained": [
+          13100402,
+          13100501,
+          13101000
+        ],
+        "lost": []
+      }
+    }
+  },
+  "selected": "full",
+  "qualification": {
+    "all": {
+      "incumbent": {
+        "n": 30,
+        "goals": 13,
+        "contacts": 23,
+        "effective": 21,
+        "falls": 3,
+        "outs": 7,
+        "timeouts": 7,
+        "score": 7.666666666666667
+      },
+      "candidate": {
+        "n": 30,
+        "goals": 11,
+        "contacts": 26,
+        "effective": 22,
+        "falls": 7,
+        "outs": 9,
+        "timeouts": 3,
+        "score": 7.208333333333333
+      },
+      "gained": [
+        13180608,
+        13181015,
+        13181105,
+        13181511
+      ],
+      "lost": [
+        13180008,
+        13180405,
+        13181245,
+        13181413,
+        13181706,
+        13182608
+      ]
+    },
+    "near": {
+      "incumbent": {
+        "n": 12,
+        "goals": 2,
+        "contacts": 8,
+        "effective": 8,
+        "falls": 0,
+        "outs": 5,
+        "timeouts": 5,
+        "score": 4.375
+      },
+      "candidate": {
+        "n": 12,
+        "goals": 4,
+        "contacts": 11,
+        "effective": 10,
+        "falls": 2,
+        "outs": 4,
+        "timeouts": 2,
+        "score": 7.083333333333333
+      },
+      "gained": [
+        13180608,
+        13181015,
+        13181105
+      ],
+      "lost": [
+        13182608
+      ]
+    },
+    "near_right": {
+      "incumbent": {
+        "n": 4,
+        "goals": 0,
+        "contacts": 0,
+        "effective": 0,
+        "falls": 0,
+        "outs": 0,
+        "timeouts": 4,
+        "score": 0.0
+      },
+      "candidate": {
+        "n": 4,
+        "goals": 2,
+        "contacts": 3,
+        "effective": 2,
+        "falls": 2,
+        "outs": 0,
+        "timeouts": 0,
+        "score": 8.125
+      },
+      "gained": [
+        13181015,
+        13181105
+      ],
+      "lost": []
+    }
+  }
+}

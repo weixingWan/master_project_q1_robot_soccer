@@ -1,0 +1,35 @@
+{
+  "training_seed_base": 13800000,
+  "starts": 48,
+  "options": {
+    "frozen": [
+      null,
+      0.0
+    ],
+    "heading-part": [
+      "adaptive",
+      0.43
+    ],
+    "heading-mid": [
+      "adaptive",
+      0.72
+    ],
+    "heading-full": [
+      "adaptive",
+      1.0
+    ],
+    "range-part": [
+      "range",
+      0.5
+    ],
+    "range-full": [
+      "range",
+      1.0
+    ],
+    "range-plus": [
+      "range",
+      1.4
+    ]
+  },
+  "rule": "Require at least as many overall goals as the parent, more at 0.8 m and at most two extra falls. Rank by total, focus goals, then falls."
+}

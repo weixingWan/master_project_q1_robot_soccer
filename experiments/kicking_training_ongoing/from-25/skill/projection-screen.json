@@ -1,0 +1,21 @@
+{
+  "incumbent": {
+    "episodes": 18,
+    "goals": 4,
+    "touches": 12,
+    "effective": 10,
+    "falls": 2,
+    "outs": 6,
+    "score": 4.861111111111111
+  },
+  "candidate": {
+    "episodes": 18,
+    "goals": 8,
+    "touches": 13,
+    "effective": 12,
+    "falls": 1,
+    "outs": 4,
+    "score": 7.638888888888889
+  },
+  "advances": true
+}

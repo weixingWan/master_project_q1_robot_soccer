@@ -1,0 +1,46 @@
+{
+  "name": "adaptive-release",
+  "fitted_from": "train/incumbent and train/slow-release",
+  "fresh_start_rule": "More verified goals, with at most two additional falls, to advance",
+  "focus": {
+    "incumbent": {
+      "episodes": 18,
+      "goals": 3,
+      "touches": 14,
+      "effective": 11,
+      "falls": 3,
+      "outs": 7,
+      "score": 4.583333333333333
+    },
+    "adaptive-release": {
+      "episodes": 18,
+      "goals": 9,
+      "touches": 14,
+      "effective": 12,
+      "falls": 1,
+      "outs": 4,
+      "score": 8.402777777777779
+    }
+  },
+  "all": {
+    "incumbent": {
+      "episodes": 24,
+      "goals": 15,
+      "touches": 22,
+      "effective": 21,
+      "falls": 2,
+      "outs": 4,
+      "score": 10.416666666666666
+    },
+    "adaptive-release": {
+      "episodes": 24,
+      "goals": 11,
+      "touches": 18,
+      "effective": 17,
+      "falls": 5,
+      "outs": 3,
+      "score": 7.916666666666667
+    }
+  },
+  "conclusion": "Did not pass all"
+}

@@ -1,0 +1,34 @@
+{
+  "native_goal_episodes": 106,
+  "distinct_training_starts": 50,
+  "distinct_offline_validation_starts": 13,
+  "selected_epoch": 1000,
+  "replacement_channels": [
+    113,
+    119,
+    79,
+    43
+  ],
+  "amplitudes": [
+    -0.7900000214576721,
+    -0.7562288641929626
+  ],
+  "samples": 14031,
+  "active_train": 155,
+  "active_validation": 49,
+  "offline": {
+    "off": 0.027473289519548416,
+    "startup": 0.027406252920627594,
+    "active": 0.09659676998853683,
+    "active_rms": 0.34070873260498047,
+    "leak": 0.028404338285326958,
+    "all": 0.030680324882268906
+  },
+  "export_off_waist_rmse": 0.027423527091741562,
+  "export_active_waist_rmse": 0.0965021550655365,
+  "export_start_waist_rmse": 0.027297107502818108,
+  "nonwaist_all_rmse": 0.0016196497017517686,
+  "nonwaist_early_rmse": 0.0010439263423904777,
+  "source_sha256": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "sha256": "aaf59ae1c323201af7b7db60d675c4025000b5e876842cbb816d4c2e1e94eae7"
+}

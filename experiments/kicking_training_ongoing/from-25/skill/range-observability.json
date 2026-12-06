@@ -1,0 +1,22 @@
+{
+  "credible_sightings_required": 3,
+  "native_course_scores": false,
+  "eligible_windows": 3480,
+  "eligible_holdout_windows": 1027,
+  "eligible_training_seeds": 260,
+  "eligible_holdout_seeds": 106,
+  "models": {
+    "forward_only": {
+      "train_threshold": 0.14,
+      "heldout_auc": 0.9373754025068799,
+      "heldout_recall": 0.9102453102453104,
+      "heldout_false_trigger": 0.10719721447197364
+    },
+    "goal_ray_range": {
+      "train_threshold": 0.02,
+      "heldout_auc": 0.9750440434791665,
+      "heldout_recall": 0.9988662131519275,
+      "heldout_false_trigger": 0.13287715623740848
+    }
+  }
+}

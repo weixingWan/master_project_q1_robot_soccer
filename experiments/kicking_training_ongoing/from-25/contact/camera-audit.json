@@ -1,0 +1,254 @@
+[
+  {
+    "seed": 11470000,
+    "layout": 6,
+    "success": false,
+    "first_touch_s": 2.122,
+    "in_cone_before_contact_fraction": 0.5981308411214953,
+    "in_cone_full_fraction": 0.7621359223300971,
+    "horizontal_outside_before_contact": 0.08411214953271028,
+    "vertical_outside_before_contact": 0.40186915887850466,
+    "ball_behind_camera_before_contact": 0.0,
+    "half_field_of_view_degs": [
+      43.5,
+      29.0
+    ],
+    "last_precontact_frustum_angles_deg": [
+      -34.15820202212077,
+      -76.55897474030432
+    ],
+    "peak_ball_spin_rad_s": 40.249925253899384,
+    "all_grader_fields_reproduced": true
+  },
+  {
+    "seed": 11470001,
+    "layout": 7,
+    "success": false,
+    "first_touch_s": 2.176,
+    "in_cone_before_contact_fraction": 0.5137614678899083,
+    "in_cone_full_fraction": 0.7073170731707317,
+    "horizontal_outside_before_contact": 0.14678899082568808,
+    "vertical_outside_before_contact": 0.48623853211009177,
+    "ball_behind_camera_before_contact": 0.0,
+    "half_field_of_view_degs": [
+      43.5,
+      29.0
+    ],
+    "last_precontact_frustum_angles_deg": [
+      -11.151553897828139,
+      -75.91486286658773
+    ],
+    "peak_ball_spin_rad_s": 32.99125538728979,
+    "all_grader_fields_reproduced": true
+  },
+  {
+    "seed": 11470002,
+    "layout": 8,
+    "success": false,
+    "first_touch_s": 1.274,
+    "in_cone_before_contact_fraction": 0.671875,
+    "in_cone_full_fraction": 0.8530465949820788,
+    "horizontal_outside_before_contact": 0.109375,
+    "vertical_outside_before_contact": 0.21875,
+    "ball_behind_camera_before_contact": 0.0,
+    "half_field_of_view_degs": [
+      43.5,
+      29.0
+    ],
+    "last_precontact_frustum_angles_deg": [
+      -7.572705342629193,
+      -54.67311308260201
+    ],
+    "peak_ball_spin_rad_s": 20.465557283813585,
+    "all_grader_fields_reproduced": true
+  },
+  {
+    "seed": 11470003,
+    "layout": 9,
+    "success": false,
+    "first_touch_s": 1.544,
+    "in_cone_before_contact_fraction": 0.48717948717948717,
+    "in_cone_full_fraction": 0.8786666666666667,
+    "horizontal_outside_before_contact": 0.11538461538461539,
+    "vertical_outside_before_contact": 0.46153846153846156,
+    "ball_behind_camera_before_contact": 0.0,
+    "half_field_of_view_degs": [
+      43.5,
+      29.0
+    ],
+    "last_precontact_frustum_angles_deg": [
+      -15.472057234900202,
+      -57.07330522365243
+    ],
+    "peak_ball_spin_rad_s": 6.675171516489355,
+    "all_grader_fields_reproduced": true
+  },
+  {
+    "seed": 11470004,
+    "layout": 10,
+    "success": false,
+    "first_touch_s": 2.004,
+    "in_cone_before_contact_fraction": 0.0,
+    "in_cone_full_fraction": 0.0,
+    "horizontal_outside_before_contact": 0.594059405940594,
+    "vertical_outside_before_contact": 1.0,
+    "ball_behind_camera_before_contact": 0.0,
+    "half_field_of_view_degs": [
+      43.5,
+      29.0
+    ],
+    "last_precontact_frustum_angles_deg": [
+      -24.926566652633156,
+      -58.08752196060412
+    ],
+    "peak_ball_spin_rad_s": 6.81755544545005,
+    "all_grader_fields_reproduced": true
+  },
+  {
+    "seed": 11470005,
+    "layout": 11,
+    "success": false,
+    "first_touch_s": null,
+    "in_cone_before_contact_fraction": 0.0,
+    "in_cone_full_fraction": 0.0,
+    "horizontal_outside_before_contact": 0.015,
+    "vertical_outside_before_contact": 1.0,
+    "ball_behind_camera_before_contact": 0.0,
+    "half_field_of_view_degs": [
+      43.5,
+      29.0
+    ],
+    "last_precontact_frustum_angles_deg": [
+      -30.94170220981127,
+      -48.82949527343182
+    ],
+    "peak_ball_spin_rad_s": 0.0,
+    "all_grader_fields_reproduced": true
+  },
+  {
+    "seed": 11470006,
+    "layout": 6,
+    "success": true,
+    "first_touch_s": 2.07,
+    "in_cone_before_contact_fraction": 0.6057692307692307,
+    "in_cone_full_fraction": 0.8229166666666666,
+    "horizontal_outside_before_contact": 0.20192307692307693,
+    "vertical_outside_before_contact": 0.3942307692307692,
+    "ball_behind_camera_before_contact": 0.0,
+    "half_field_of_view_degs": [
+      43.5,
+      29.0
+    ],
+    "last_precontact_frustum_angles_deg": [
+      -30.09314324284262,
+      -74.10741159873253
+    ],
+    "peak_ball_spin_rad_s": 35.6861471992464,
+    "all_grader_fields_reproduced": true
+  },
+  {
+    "seed": 11470007,
+    "layout": 7,
+    "success": false,
+    "first_touch_s": 1.6380000000000001,
+    "in_cone_before_contact_fraction": 0.5853658536585366,
+    "in_cone_full_fraction": 0.5913978494623656,
+    "horizontal_outside_before_contact": 0.18292682926829268,
+    "vertical_outside_before_contact": 0.4146341463414634,
+    "ball_behind_camera_before_contact": 0.0,
+    "half_field_of_view_degs": [
+      43.5,
+      29.0
+    ],
+    "last_precontact_frustum_angles_deg": [
+      9.30595693791358,
+      -65.44683864944389
+    ],
+    "peak_ball_spin_rad_s": 30.718167581274077,
+    "all_grader_fields_reproduced": true
+  },
+  {
+    "seed": 11470008,
+    "layout": 8,
+    "success": false,
+    "first_touch_s": 1.468,
+    "in_cone_before_contact_fraction": 0.5675675675675675,
+    "in_cone_full_fraction": 0.897,
+    "horizontal_outside_before_contact": 0.0945945945945946,
+    "vertical_outside_before_contact": 0.33783783783783783,
+    "ball_behind_camera_before_contact": 0.0,
+    "half_field_of_view_degs": [
+      43.5,
+      29.0
+    ],
+    "last_precontact_frustum_angles_deg": [
+      -18.384432570549876,
+      -61.29421772367417
+    ],
+    "peak_ball_spin_rad_s": 8.33902905258979,
+    "all_grader_fields_reproduced": true
+  },
+  {
+    "seed": 11470009,
+    "layout": 9,
+    "success": false,
+    "first_touch_s": 1.82,
+    "in_cone_before_contact_fraction": 0.42857142857142855,
+    "in_cone_full_fraction": 0.8703888334995015,
+    "horizontal_outside_before_contact": 0.0989010989010989,
+    "vertical_outside_before_contact": 0.5384615384615384,
+    "ball_behind_camera_before_contact": 0.0,
+    "half_field_of_view_degs": [
+      43.5,
+      29.0
+    ],
+    "last_precontact_frustum_angles_deg": [
+      10.739600017728945,
+      -67.29325688871725
+    ],
+    "peak_ball_spin_rad_s": 4.264691837925331,
+    "all_grader_fields_reproduced": true
+  },
+  {
+    "seed": 11470010,
+    "layout": 10,
+    "success": false,
+    "first_touch_s": 1.99,
+    "in_cone_before_contact_fraction": 0.0,
+    "in_cone_full_fraction": 0.0,
+    "horizontal_outside_before_contact": 0.58,
+    "vertical_outside_before_contact": 1.0,
+    "ball_behind_camera_before_contact": 0.0,
+    "half_field_of_view_degs": [
+      43.5,
+      29.0
+    ],
+    "last_precontact_frustum_angles_deg": [
+      -25.2903991014607,
+      -58.44422992950257
+    ],
+    "peak_ball_spin_rad_s": 5.2686869898846025,
+    "all_grader_fields_reproduced": true
+  },
+  {
+    "seed": 11470011,
+    "layout": 11,
+    "success": false,
+    "first_touch_s": null,
+    "in_cone_before_contact_fraction": 0.0,
+    "in_cone_full_fraction": 0.0,
+    "horizontal_outside_before_contact": 0.016,
+    "vertical_outside_before_contact": 1.0,
+    "ball_behind_camera_before_contact": 0.0,
+    "half_field_of_view_degs": [
+      43.5,
+      29.0
+    ],
+    "last_precontact_frustum_angles_deg": [
+      -28.11631109107447,
+      -49.17501612595317
+    ],
+    "peak_ball_spin_rad_s": 0.0,
+    "all_grader_fields_reproduced": true
+  }
+]

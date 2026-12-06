@@ -1,0 +1,90 @@
+{
+  "incumbent": [
+    {
+      "seed": 4930001,
+      "layout": 6,
+      "goal": false,
+      "first_s": 2.216,
+      "foot": "left",
+      "bouts": 1,
+      "first_ball_velocity_m_s": [
+        3.699417691385707,
+        0.8524940835293492
+      ],
+      "initial_shot_error_deg": 13.117740834606064,
+      "projected_goal_cross_y_m": 1.7816185814933354
+    },
+    {
+      "seed": 4930090,
+      "layout": 9,
+      "goal": false,
+      "first_s": 2.662,
+      "foot": "right",
+      "bouts": 1,
+      "first_ball_velocity_m_s": [
+        0.10310054217668166,
+        -0.047279806064565964
+      ],
+      "initial_shot_error_deg": -16.280750860326574,
+      "projected_goal_cross_y_m": -1.8260443749559854
+    },
+    {
+      "seed": 4930240,
+      "layout": 8,
+      "goal": false,
+      "first_s": 1.484,
+      "foot": "left",
+      "bouts": 3,
+      "first_ball_velocity_m_s": [
+        -0.3886950521117841,
+        0.3516132854073966
+      ],
+      "initial_shot_error_deg": 138.16224379014417,
+      "projected_goal_cross_y_m": null
+    }
+  ],
+  "slow-release": [
+    {
+      "seed": 4930001,
+      "layout": 6,
+      "goal": true,
+      "first_s": 2.5100000000000002,
+      "foot": "left",
+      "bouts": 1,
+      "first_ball_velocity_m_s": [
+        6.6977593476328074,
+        -0.23641660454497265
+      ],
+      "initial_shot_error_deg": -2.7579355483162336,
+      "projected_goal_cross_y_m": -0.3583060700461407
+    },
+    {
+      "seed": 4930090,
+      "layout": 9,
+      "goal": true,
+      "first_s": 2.044,
+      "foot": "right",
+      "bouts": 1,
+      "first_ball_velocity_m_s": [
+        6.3186867788355885,
+        -0.9893685359119389
+      ],
+      "initial_shot_error_deg": 0.4485575550358183,
+      "projected_goal_cross_y_m": 0.043922860144586906
+    },
+    {
+      "seed": 4930240,
+      "layout": 8,
+      "goal": true,
+      "first_s": 1.932,
+      "foot": "left",
+      "bouts": 1,
+      "first_ball_velocity_m_s": [
+        6.2776089163442,
+        -0.5226504247757993
+      ],
+      "initial_shot_error_deg": -5.048322592488367,
+      "projected_goal_cross_y_m": -0.6644375278891387
+    }
+  ]
+}

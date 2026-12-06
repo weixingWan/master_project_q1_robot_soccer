@@ -1,0 +1,2064 @@
+{
+  "baseline_sha256": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "public_seeds_used": false,
+  "train": {
+    "camera-denoise": {
+      "episodes": 12,
+      "goals": 1,
+      "touches": 9,
+      "effective": 8,
+      "falls": 1,
+      "outs": 7,
+      "score": 3.6458333333333335,
+      "paired": {
+        "overall": {
+          "n": 12,
+          "incumbent_goals": 1,
+          "candidate_goals": 1,
+          "rescued": 1,
+          "lost": 1,
+          "exact_two_sided_p": 1.0
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 4,
+            "incumbent_goals": 1,
+            "candidate_goals": 1,
+            "rescued": 1,
+            "lost": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 4,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "60.0": {
+            "n": 4,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    },
+    "camera-history": {
+      "episodes": 12,
+      "goals": 0,
+      "touches": 10,
+      "effective": 9,
+      "falls": 2,
+      "outs": 6,
+      "score": 3.0208333333333335,
+      "paired": {
+        "overall": {
+          "n": 12,
+          "incumbent_goals": 1,
+          "candidate_goals": 0,
+          "rescued": 0,
+          "lost": 1,
+          "exact_two_sided_p": 1.0
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 4,
+            "incumbent_goals": 1,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 4,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "60.0": {
+            "n": 4,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    },
+    "fast-release": {
+      "episodes": 12,
+      "goals": 1,
+      "touches": 9,
+      "effective": 8,
+      "falls": 3,
+      "outs": 5,
+      "score": 3.6458333333333335,
+      "paired": {
+        "overall": {
+          "n": 12,
+          "incumbent_goals": 1,
+          "candidate_goals": 1,
+          "rescued": 0,
+          "lost": 0,
+          "exact_two_sided_p": 1.0
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 4,
+            "incumbent_goals": 1,
+            "candidate_goals": 1,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 4,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "60.0": {
+            "n": 4,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    },
+    "incumbent": {
+      "episodes": 12,
+      "goals": 1,
+      "touches": 10,
+      "effective": 9,
+      "falls": 2,
+      "outs": 6,
+      "score": 3.9583333333333335,
+      "paired": {
+        "overall": {
+          "n": 12,
+          "incumbent_goals": 1,
+          "candidate_goals": 1,
+          "rescued": 0,
+          "lost": 0,
+          "exact_two_sided_p": 1.0
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 4,
+            "incumbent_goals": 1,
+            "candidate_goals": 1,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 4,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "60.0": {
+            "n": 4,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    },
+    "sight-brake": {
+      "episodes": 12,
+      "goals": 3,
+      "touches": 8,
+      "effective": 8,
+      "falls": 3,
+      "outs": 3,
+      "score": 5.3125,
+      "paired": {
+        "overall": {
+          "n": 12,
+          "incumbent_goals": 1,
+          "candidate_goals": 3,
+          "rescued": 3,
+          "lost": 1,
+          "exact_two_sided_p": 0.625
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 4,
+            "incumbent_goals": 1,
+            "candidate_goals": 1,
+            "rescued": 1,
+            "lost": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 4,
+            "incumbent_goals": 0,
+            "candidate_goals": 2,
+            "rescued": 2,
+            "lost": 0,
+            "exact_two_sided_p": 0.5
+          },
+          "60.0": {
+            "n": 4,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    },
+    "sight-release": {
+      "episodes": 12,
+      "goals": 1,
+      "touches": 9,
+      "effective": 8,
+      "falls": 2,
+      "outs": 6,
+      "score": 3.6458333333333335,
+      "paired": {
+        "overall": {
+          "n": 12,
+          "incumbent_goals": 1,
+          "candidate_goals": 1,
+          "rescued": 1,
+          "lost": 1,
+          "exact_two_sided_p": 1.0
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 4,
+            "incumbent_goals": 1,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 4,
+            "incumbent_goals": 0,
+            "candidate_goals": 1,
+            "rescued": 1,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "60.0": {
+            "n": 4,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    },
+    "slow-release": {
+      "episodes": 12,
+      "goals": 4,
+      "touches": 9,
+      "effective": 8,
+      "falls": 4,
+      "outs": 3,
+      "score": 6.458333333333333,
+      "paired": {
+        "overall": {
+          "n": 12,
+          "incumbent_goals": 1,
+          "candidate_goals": 4,
+          "rescued": 3,
+          "lost": 0,
+          "exact_two_sided_p": 0.25
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 4,
+            "incumbent_goals": 1,
+            "candidate_goals": 2,
+            "rescued": 1,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 4,
+            "incumbent_goals": 0,
+            "candidate_goals": 2,
+            "rescued": 2,
+            "lost": 0,
+            "exact_two_sided_p": 0.5
+          },
+          "60.0": {
+            "n": 4,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    }
+  },
+  "focus": {
+    "adaptive-release": {
+      "episodes": 18,
+      "goals": 9,
+      "touches": 14,
+      "effective": 12,
+      "falls": 1,
+      "outs": 4,
+      "score": 8.402777777777779,
+      "paired": {
+        "overall": {
+          "n": 18,
+          "incumbent_goals": 3,
+          "candidate_goals": 9,
+          "rescued": 6,
+          "lost": 0,
+          "exact_two_sided_p": 0.03125
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 6,
+            "incumbent_goals": 2,
+            "candidate_goals": 4,
+            "rescued": 2,
+            "lost": 0,
+            "exact_two_sided_p": 0.5
+          },
+          "0.0": {
+            "n": 6,
+            "incumbent_goals": 1,
+            "candidate_goals": 5,
+            "rescued": 4,
+            "lost": 0,
+            "exact_two_sided_p": 0.125
+          },
+          "60.0": {
+            "n": 6,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    },
+    "incumbent": {
+      "episodes": 18,
+      "goals": 3,
+      "touches": 14,
+      "effective": 11,
+      "falls": 3,
+      "outs": 7,
+      "score": 4.583333333333333,
+      "paired": {
+        "overall": {
+          "n": 18,
+          "incumbent_goals": 3,
+          "candidate_goals": 3,
+          "rescued": 0,
+          "lost": 0,
+          "exact_two_sided_p": 1.0
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 6,
+            "incumbent_goals": 2,
+            "candidate_goals": 2,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 6,
+            "incumbent_goals": 1,
+            "candidate_goals": 1,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "60.0": {
+            "n": 6,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    },
+    "slow-release": {
+      "episodes": 18,
+      "goals": 6,
+      "touches": 15,
+      "effective": 12,
+      "falls": 3,
+      "outs": 6,
+      "score": 6.666666666666667,
+      "paired": {
+        "overall": {
+          "n": 18,
+          "incumbent_goals": 3,
+          "candidate_goals": 6,
+          "rescued": 4,
+          "lost": 1,
+          "exact_two_sided_p": 0.375
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 6,
+            "incumbent_goals": 2,
+            "candidate_goals": 5,
+            "rescued": 3,
+            "lost": 0,
+            "exact_two_sided_p": 0.25
+          },
+          "0.0": {
+            "n": 6,
+            "incumbent_goals": 1,
+            "candidate_goals": 1,
+            "rescued": 1,
+            "lost": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "60.0": {
+            "n": 6,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    }
+  },
+  "all": {
+    "adaptive-release": {
+      "episodes": 24,
+      "goals": 11,
+      "touches": 18,
+      "effective": 17,
+      "falls": 5,
+      "outs": 3,
+      "score": 7.916666666666667,
+      "paired": {
+        "overall": {
+          "n": 24,
+          "incumbent_goals": 15,
+          "candidate_goals": 11,
+          "rescued": 3,
+          "lost": 7,
+          "exact_two_sided_p": 0.34375
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 8,
+            "incumbent_goals": 5,
+            "candidate_goals": 4,
+            "rescued": 2,
+            "lost": 3,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 8,
+            "incumbent_goals": 6,
+            "candidate_goals": 6,
+            "rescued": 1,
+            "lost": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "60.0": {
+            "n": 8,
+            "incumbent_goals": 4,
+            "candidate_goals": 1,
+            "rescued": 0,
+            "lost": 3,
+            "exact_two_sided_p": 0.25
+          }
+        }
+      }
+    },
+    "incumbent": {
+      "episodes": 24,
+      "goals": 15,
+      "touches": 22,
+      "effective": 21,
+      "falls": 2,
+      "outs": 4,
+      "score": 10.416666666666666,
+      "paired": {
+        "overall": {
+          "n": 24,
+          "incumbent_goals": 15,
+          "candidate_goals": 15,
+          "rescued": 0,
+          "lost": 0,
+          "exact_two_sided_p": 1.0
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 8,
+            "incumbent_goals": 5,
+            "candidate_goals": 5,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 8,
+            "incumbent_goals": 6,
+            "candidate_goals": 6,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "60.0": {
+            "n": 8,
+            "incumbent_goals": 4,
+            "candidate_goals": 4,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    },
+    "slow-release": {
+      "episodes": 24,
+      "goals": 10,
+      "touches": 20,
+      "effective": 19,
+      "falls": 4,
+      "outs": 5,
+      "score": 7.760416666666667,
+      "paired": {
+        "overall": {
+          "n": 24,
+          "incumbent_goals": 15,
+          "candidate_goals": 10,
+          "rescued": 4,
+          "lost": 9,
+          "exact_two_sided_p": 0.266845703125
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 8,
+            "incumbent_goals": 5,
+            "candidate_goals": 4,
+            "rescued": 2,
+            "lost": 3,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 8,
+            "incumbent_goals": 6,
+            "candidate_goals": 4,
+            "rescued": 1,
+            "lost": 3,
+            "exact_two_sided_p": 0.625
+          },
+          "60.0": {
+            "n": 8,
+            "incumbent_goals": 4,
+            "candidate_goals": 2,
+            "rescued": 1,
+            "lost": 3,
+            "exact_two_sided_p": 0.625
+          }
+        }
+      }
+    }
+  },
+  "range-focus": {
+    "incumbent": {
+      "episodes": 18,
+      "goals": 2,
+      "touches": 10,
+      "effective": 10,
+      "falls": 2,
+      "outs": 6,
+      "score": 3.3333333333333335,
+      "paired": {
+        "overall": {
+          "n": 18,
+          "incumbent_goals": 2,
+          "candidate_goals": 2,
+          "rescued": 0,
+          "lost": 0,
+          "exact_two_sided_p": 1.0
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 6,
+            "incumbent_goals": 2,
+            "candidate_goals": 2,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 6,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "60.0": {
+            "n": 6,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    },
+    "range-release": {
+      "episodes": 18,
+      "goals": 6,
+      "touches": 13,
+      "effective": 12,
+      "falls": 2,
+      "outs": 5,
+      "score": 6.388888888888889,
+      "paired": {
+        "overall": {
+          "n": 18,
+          "incumbent_goals": 2,
+          "candidate_goals": 6,
+          "rescued": 5,
+          "lost": 1,
+          "exact_two_sided_p": 0.21875
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 6,
+            "incumbent_goals": 2,
+            "candidate_goals": 3,
+            "rescued": 2,
+            "lost": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 6,
+            "incumbent_goals": 0,
+            "candidate_goals": 3,
+            "rescued": 3,
+            "lost": 0,
+            "exact_two_sided_p": 0.25
+          },
+          "60.0": {
+            "n": 6,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    }
+  },
+  "range-all": {
+    "incumbent": {
+      "episodes": 24,
+      "goals": 13,
+      "touches": 23,
+      "effective": 21,
+      "falls": 6,
+      "outs": 4,
+      "score": 9.583333333333334,
+      "paired": {
+        "overall": {
+          "n": 24,
+          "incumbent_goals": 13,
+          "candidate_goals": 13,
+          "rescued": 0,
+          "lost": 0,
+          "exact_two_sided_p": 1.0
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 8,
+            "incumbent_goals": 5,
+            "candidate_goals": 5,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 8,
+            "incumbent_goals": 4,
+            "candidate_goals": 4,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "60.0": {
+            "n": 8,
+            "incumbent_goals": 4,
+            "candidate_goals": 4,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    },
+    "range-release": {
+      "episodes": 24,
+      "goals": 10,
+      "touches": 22,
+      "effective": 20,
+      "falls": 8,
+      "outs": 4,
+      "score": 8.020833333333334,
+      "paired": {
+        "overall": {
+          "n": 24,
+          "incumbent_goals": 13,
+          "candidate_goals": 10,
+          "rescued": 2,
+          "lost": 5,
+          "exact_two_sided_p": 0.453125
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 8,
+            "incumbent_goals": 5,
+            "candidate_goals": 3,
+            "rescued": 0,
+            "lost": 2,
+            "exact_two_sided_p": 0.5
+          },
+          "0.0": {
+            "n": 8,
+            "incumbent_goals": 4,
+            "candidate_goals": 4,
+            "rescued": 1,
+            "lost": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "60.0": {
+            "n": 8,
+            "incumbent_goals": 4,
+            "candidate_goals": 3,
+            "rescued": 1,
+            "lost": 2,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    }
+  },
+  "projection-focus": {
+    "goal-projected": {
+      "episodes": 18,
+      "goals": 8,
+      "touches": 13,
+      "effective": 12,
+      "falls": 1,
+      "outs": 4,
+      "score": 7.638888888888889,
+      "paired": {
+        "overall": {
+          "n": 18,
+          "incumbent_goals": 4,
+          "candidate_goals": 8,
+          "rescued": 6,
+          "lost": 2,
+          "exact_two_sided_p": 0.2890625
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 6,
+            "incumbent_goals": 3,
+            "candidate_goals": 3,
+            "rescued": 1,
+            "lost": 1,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 6,
+            "incumbent_goals": 1,
+            "candidate_goals": 5,
+            "rescued": 5,
+            "lost": 1,
+            "exact_two_sided_p": 0.21875
+          },
+          "60.0": {
+            "n": 6,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    },
+    "incumbent": {
+      "episodes": 18,
+      "goals": 4,
+      "touches": 12,
+      "effective": 10,
+      "falls": 2,
+      "outs": 6,
+      "score": 4.861111111111111,
+      "paired": {
+        "overall": {
+          "n": 18,
+          "incumbent_goals": 4,
+          "candidate_goals": 4,
+          "rescued": 0,
+          "lost": 0,
+          "exact_two_sided_p": 1.0
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 6,
+            "incumbent_goals": 3,
+            "candidate_goals": 3,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 6,
+            "incumbent_goals": 1,
+            "candidate_goals": 1,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "60.0": {
+            "n": 6,
+            "incumbent_goals": 0,
+            "candidate_goals": 0,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    }
+  },
+  "joint-train": {
+    "incumbent": {
+      "episodes": 24,
+      "goals": 9,
+      "touches": 22,
+      "effective": 22,
+      "falls": 6,
+      "outs": 5,
+      "score": 7.65625,
+      "paired": {
+        "overall": {
+          "n": 24,
+          "incumbent_goals": 9,
+          "candidate_goals": 9,
+          "rescued": 0,
+          "lost": 0,
+          "exact_two_sided_p": 1.0
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 8,
+            "incumbent_goals": 2,
+            "candidate_goals": 2,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "0.0": {
+            "n": 8,
+            "incumbent_goals": 6,
+            "candidate_goals": 6,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          },
+          "60.0": {
+            "n": 8,
+            "incumbent_goals": 1,
+            "candidate_goals": 1,
+            "rescued": 0,
+            "lost": 0,
+            "exact_two_sided_p": 1.0
+          }
+        }
+      }
+    },
+    "joint-clock": {
+      "episodes": 24,
+      "goals": 13,
+      "touches": 21,
+      "effective": 19,
+      "falls": 4,
+      "outs": 4,
+      "score": 9.270833333333334,
+      "paired": {
+        "overall": {
+          "n": 24,
+          "incumbent_goals": 9,
+          "candidate_goals": 13,
+          "rescued": 6,
+          "lost": 2,
+          "exact_two_sided_p": 0.2890625
+        },
+        "by_heading": {
+          "-60.0": {
+            "n": 8,
+            "incumbent_goals": 2,
+            "candidate_goals": 4,
+            "rescued": 2,
+            "lost": 0,
+            "exact_two_sided_p": 0.5
+          },
+          "0.0": {
+            "n": 8,
+            "incumbent_goals": 6,
+            "candidate_goals": 6,
+            "rescued": 2,
+            "lost": 2,
+            "exact_two_sided_p": 1.0
+          },
+          "60.0": {
+            "n": 8,
+            "incumbent_goals": 1,
+            "candidate_goals": 3,
+            "rescued": 2,
+            "lost": 0,
+            "exact_two_sided_p": 0.5
+          }
+        }
+      }
+    }
+  },
+  "camera_fit": {
+    "training_trajectories": 582,
+    "distinct_fitting_starts": 436,
+    "distinct_offline_holdout_starts": 78,
+    "frames": 50147,
+    "arms": {
+      "camera-denoise": {
+        "strength": 0.75,
+        "compile_max_error": 1.1920928955078125e-07,
+        "visible_heldout_raw_rmse_m": 0.6413505621460653,
+        "visible_heldout_temporal_rmse_m": 0.5294358049314821,
+        "offline_holdout_correction_error": 0.283554424923524,
+        "visible_0.8m_last_0.4s": {
+          "frames": 111,
+          "measured_rmse_m": 0.23440940466359847,
+          "temporal_rmse_m": 0.20079384887898594
+        }
+      },
+      "camera-history": {
+        "strength": 0.7,
+        "compile_max_error": 1.1920928955078125e-07,
+        "visible_heldout_raw_rmse_m": 0.6413505621460653,
+        "visible_heldout_temporal_rmse_m": 0.5559495512981723,
+        "offline_holdout_correction_error": 0.4315714475551607,
+        "visible_0.8m_last_0.4s": {
+          "frames": 111,
+          "measured_rmse_m": 0.23440940466359847,
+          "temporal_rmse_m": 0.14634243969444427
+        }
+      }
+    }
+  },
+  "clock_decision": {
+    "train": {
+      "fast-release": {
+        "episodes": 12,
+        "goals": 1,
+        "touches": 9,
+        "effective": 8,
+        "falls": 3,
+        "outs": 5,
+        "score": 3.6458333333333335
+      },
+      "slow-release": {
+        "episodes": 12,
+        "goals": 4,
+        "touches": 9,
+        "effective": 8,
+        "falls": 4,
+        "outs": 3,
+        "score": 6.458333333333333
+      },
+      "camera-denoise": {
+        "episodes": 12,
+        "goals": 1,
+        "touches": 9,
+        "effective": 8,
+        "falls": 1,
+        "outs": 7,
+        "score": 3.6458333333333335
+      },
+      "camera-history": {
+        "episodes": 12,
+        "goals": 0,
+        "touches": 10,
+        "effective": 9,
+        "falls": 2,
+        "outs": 6,
+        "score": 3.0208333333333335
+      },
+      "sight-release": {
+        "episodes": 12,
+        "goals": 1,
+        "touches": 9,
+        "effective": 8,
+        "falls": 2,
+        "outs": 6,
+        "score": 3.6458333333333335
+      },
+      "sight-brake": {
+        "episodes": 12,
+        "goals": 3,
+        "touches": 8,
+        "effective": 8,
+        "falls": 3,
+        "outs": 3,
+        "score": 5.3125
+      },
+      "incumbent": {
+        "episodes": 12,
+        "goals": 1,
+        "touches": 10,
+        "effective": 9,
+        "falls": 2,
+        "outs": 6,
+        "score": 3.9583333333333335
+      }
+    },
+    "selected": "slow-release",
+    "focus": {
+      "incumbent": {
+        "episodes": 18,
+        "goals": 3,
+        "touches": 14,
+        "effective": 11,
+        "falls": 3,
+        "outs": 7,
+        "score": 4.583333333333333
+      },
+      "slow-release": {
+        "episodes": 18,
+        "goals": 6,
+        "touches": 15,
+        "effective": 12,
+        "falls": 3,
+        "outs": 6,
+        "score": 6.666666666666667
+      }
+    },
+    "all": {
+      "incumbent": {
+        "episodes": 24,
+        "goals": 15,
+        "touches": 22,
+        "effective": 21,
+        "falls": 2,
+        "outs": 4,
+        "score": 10.416666666666666
+      },
+      "slow-release": {
+        "episodes": 24,
+        "goals": 10,
+        "touches": 20,
+        "effective": 19,
+        "falls": 4,
+        "outs": 5,
+        "score": 7.760416666666667
+      }
+    },
+    "conclusion": "Did not pass all"
+  },
+  "adaptive_fit": {
+    "paired_training_episodes": 24,
+    "surplus_units": [
+      508,
+      90,
+      827,
+      763,
+      179,
+      224,
+      743,
+      27,
+      613,
+      472,
+      374,
+      894,
+      765,
+      263,
+      740,
+      398
+    ],
+    "calibration_episodes": 129,
+    "compression_action_rmse": 5.3963261094764815e-06,
+    "gate_coefficients": [
+      0.1424686461687088,
+      0.05190899968147278
+    ],
+    "gate_intercept": -1.3275637882474967,
+    "launch_examples": [
+      {
+        "seed": 4930001,
+        "extra_reward": 1.0,
+        "desired_slow_share": 0.9,
+        "fit_slow_share": 0.7065726043880913
+      },
+      {
+        "seed": 4930030,
+        "extra_reward": 0.0,
+        "desired_slow_share": 0.4,
+        "fit_slow_share": 0.6030471699275572
+      },
+      {
+        "seed": 4930060,
+        "extra_reward": 0.12,
+        "desired_slow_share": 0.7,
+        "fit_slow_share": 0.7919944819526443
+      },
+      {
+        "seed": 4930090,
+        "extra_reward": 1.0,
+        "desired_slow_share": 0.9,
+        "fit_slow_share": 0.6823106723749363
+      },
+      {
+        "seed": 4930121,
+        "extra_reward": -0.12,
+        "desired_slow_share": 0.2,
+        "fit_slow_share": 0.3597905641155845
+      },
+      {
+        "seed": 4930150,
+        "extra_reward": 0.0,
+        "desired_slow_share": 0.4,
+        "fit_slow_share": 0.34154087308634207
+      },
+      {
+        "seed": 4930181,
+        "extra_reward": 0.0,
+        "desired_slow_share": 0.4,
+        "fit_slow_share": 0.7214508709178333
+      },
+      {
+        "seed": 4930210,
+        "extra_reward": -0.16,
+        "desired_slow_share": 0.2,
+        "fit_slow_share": 0.6390487084605088
+      },
+      {
+        "seed": 4930240,
+        "extra_reward": 1.0,
+        "desired_slow_share": 0.9,
+        "fit_slow_share": 0.7816268961596762
+      },
+      {
+        "seed": 4930271,
+        "extra_reward": -0.28,
+        "desired_slow_share": 0.2,
+        "fit_slow_share": 0.6943187008593367
+      },
+      {
+        "seed": 4930300,
+        "extra_reward": 0.0,
+        "desired_slow_share": 0.4,
+        "fit_slow_share": 0.412583132350319
+      },
+      {
+        "seed": 4930330,
+        "extra_reward": 0.0,
+        "desired_slow_share": 0.4,
+        "fit_slow_share": 0.4000022011746162
+      }
+    ]
+  },
+  "adaptive_decision": {
+    "name": "adaptive-release",
+    "fitted_from": "train/incumbent and train/slow-release",
+    "fresh_start_rule": "More verified goals, with at most two additional falls, to advance",
+    "focus": {
+      "incumbent": {
+        "episodes": 18,
+        "goals": 3,
+        "touches": 14,
+        "effective": 11,
+        "falls": 3,
+        "outs": 7,
+        "score": 4.583333333333333
+      },
+      "adaptive-release": {
+        "episodes": 18,
+        "goals": 9,
+        "touches": 14,
+        "effective": 12,
+        "falls": 1,
+        "outs": 4,
+        "score": 8.402777777777779
+      }
+    },
+    "all": {
+      "incumbent": {
+        "episodes": 24,
+        "goals": 15,
+        "touches": 22,
+        "effective": 21,
+        "falls": 2,
+        "outs": 4,
+        "score": 10.416666666666666
+      },
+      "adaptive-release": {
+        "episodes": 24,
+        "goals": 11,
+        "touches": 18,
+        "effective": 17,
+        "falls": 5,
+        "outs": 3,
+        "score": 7.916666666666667
+      }
+    },
+    "conclusion": "Did not pass all"
+  },
+  "range_fit": {
+    "fit_seeds": 367,
+    "heldout_seeds": 147,
+    "training_windows": 4920,
+    "holdout_windows": 2064,
+    "parameters": [
+      0.0,
+      16.0,
+      5.0,
+      0.68,
+      1.34
+    ],
+    "strength": 0.7109174025466686,
+    "clock_compression_rmse": 1.0784982271513989e-05,
+    "training_weighted_mse": 0.0612249561300752,
+    "visibility_zero": {
+      "frames": 2772,
+      "mean_slow_share": 0.0,
+      "max_slow_share": 0.0
+    },
+    "visibility_one": {
+      "frames": 685,
+      "mean_slow_share": -4.330187763912363e-09,
+      "max_slow_share": 1.6949591952197807e-07
+    },
+    "heldout": {
+      "0.4": {
+        "-60": {
+          "frames": 132,
+          "mean_slow_share": 0.2343919277191162,
+          "max_slow_share": 0.6986781358718872
+        },
+        "0": {
+          "frames": 372,
+          "mean_slow_share": 0.20492582023143768,
+          "max_slow_share": 0.7078168392181396
+        },
+        "60": {
+          "frames": 156,
+          "mean_slow_share": 0.0,
+          "max_slow_share": 0.0
+        }
+      },
+      "0.8": {
+        "-60": {
+          "frames": 552,
+          "mean_slow_share": 0.4851592183113098,
+          "max_slow_share": 0.7108583450317383
+        },
+        "0": {
+          "frames": 60,
+          "mean_slow_share": 0.3769168555736542,
+          "max_slow_share": 0.7106929421424866
+        },
+        "60": {
+          "frames": 312,
+          "mean_slow_share": 0.0,
+          "max_slow_share": 0.0
+        }
+      },
+      "1.5": {
+        "-60": {
+          "frames": 60,
+          "mean_slow_share": 0.03997097536921501,
+          "max_slow_share": 0.38405463099479675
+        },
+        "0": {
+          "frames": 12,
+          "mean_slow_share": 7.062329832052683e-09,
+          "max_slow_share": 8.474795976098903e-08
+        },
+        "60": {
+          "frames": 36,
+          "mean_slow_share": 0.059635963290929794,
+          "max_slow_share": 0.6626283526420593
+        }
+      },
+      "3.0": {
+        "-60": {
+          "frames": 252,
+          "mean_slow_share": 8.743836765745527e-09,
+          "max_slow_share": 3.3899183904395613e-07
+        },
+        "0": {
+          "frames": 36,
+          "mean_slow_share": 1.4124659664105366e-08,
+          "max_slow_share": 3.3899183904395613e-07
+        },
+        "60": {
+          "frames": 84,
+          "mean_slow_share": 5.0445212451677435e-09,
+          "max_slow_share": 8.474795976098903e-08
+        }
+      }
+    },
+    "extra_lags": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "gate_source": "Delayed camera forward, lateral and visibility. Target from paired native heading-conditioned outcomes.",
+    "validation_panels": {
+      "range-focus": 9716000,
+      "range-all": 9718000
+    }
+  },
+  "goal_projection_fit": {
+    "training_seeds": 367,
+    "heldout_seeds": 147,
+    "no_absolute_sites": true,
+    "max_gate_with_fewer_than_three_sightings": 0.0,
+    "deployed_projection_vs_raw_goal_ray_rmse_m": 0.3018396080335661,
+    "parameters": {
+      "steepness": 36.0,
+      "confidence": 8.0,
+      "lower": 0.75,
+      "upper": 1.25,
+      "margin": 0.28
+    },
+    "sector_directions_deg": [
+      -60,
+      0,
+      60
+    ],
+    "sector_strengths": [
+      0.3784791926817155,
+      0.7375626878366484,
+      0.6675298384234977
+    ],
+    "compression_action_rmse": 2.887139818700381e-06,
+    "heldout": {
+      "0.4": {
+        "windows": 660,
+        "mean_gate": 0.3106791766974981
+      },
+      "0.8": {
+        "windows": 924,
+        "mean_gate": 0.41993316879715437
+      },
+      "3.0": {
+        "windows": 372,
+        "mean_gate": 0.0
+      },
+      "1.5": {
+        "windows": 108,
+        "mean_gate": 0.018518518518518517
+      }
+    },
+    "focus_guard_start": 9720000
+  },
+  "goal_projection_compile": {
+    "episodes": 60,
+    "frames": 2100,
+    "native_latent_compile_max_abs": 9.313225746154785e-07,
+    "max_correction_below_three_sights": 2.7939677238464355e-09,
+    "max_correction_after_launch": 5.90135243783152e-07,
+    "active_windows": 454
+  },
+  "goal_projection_screen": {
+    "incumbent": {
+      "episodes": 18,
+      "goals": 4,
+      "touches": 12,
+      "effective": 10,
+      "falls": 2,
+      "outs": 6,
+      "score": 4.861111111111111
+    },
+    "candidate": {
+      "episodes": 18,
+      "goals": 8,
+      "touches": 13,
+      "effective": 12,
+      "falls": 1,
+      "outs": 4,
+      "score": 7.638888888888889
+    },
+    "advances": true
+  },
+  "clock_audit": {
+    "holdout_episodes": 83,
+    "train_median_gravity_decay_frames": 1.0,
+    "previous_command_lag_offset": 0,
+    "previous_command_strength": 40.0,
+    "signed_command_min": 0.8707736479140307,
+    "signed_command_max": 1.8986218191098903,
+    "confusion": {
+      "gravity": {
+        "reset_frames": 83,
+        "detected_real_resets": 83,
+        "actual_nonreset_frames": 123132,
+        "nonreset_frames_classified_reset": 17,
+        "mature_frames": 119065,
+        "mature_classified_reset": 121,
+        "mature_timing_reactivation_frames": 532,
+        "mature_timing_reactivation_max": 0.2637921869754791
+      },
+      "joint": {
+        "reset_frames": 83,
+        "detected_real_resets": 83,
+        "actual_nonreset_frames": 123132,
+        "nonreset_frames_classified_reset": 0,
+        "mature_frames": 119065,
+        "mature_classified_reset": 0,
+        "mature_timing_reactivation_frames": 0,
+        "mature_timing_reactivation_max": 4.0559741334714864e-20
+      }
+    }
+  },
+  "joint_clock": {
+    "parent": "adaptive-release.pt",
+    "initial_baseline": "25/40",
+    "corrected_lanes": [
+      248,
+      144,
+      793,
+      340,
+      433,
+      619,
+      937,
+      508,
+      90,
+      827,
+      763,
+      179,
+      224,
+      743,
+      27,
+      613,
+      472,
+      374,
+      894,
+      765,
+      263,
+      740,
+      398
+    ],
+    "teacher_hash_training_goals": 370,
+    "holdout": {
+      "corrective_training": {
+        "episodes": 8,
+        "mature_frames": 3712,
+        "all_reset_zero": true,
+        "nonreset_signed_command_min": -0.022557517084198543,
+        "gravity_mature_classified_reset": 0,
+        "joint_mature_classified_reset": 0
+      },
+      "incumbent_traces": {
+        "episodes": 48,
+        "mature_frames": 54274,
+        "all_reset_zero": true,
+        "nonreset_signed_command_min": -0.020795935061657063,
+        "gravity_mature_classified_reset": 8,
+        "joint_mature_classified_reset": 0
+      }
+    },
+    "selection": "One matched 24-layout hash-training panel. Advance if 0.8 m scores increase, total goals do not decrease and falls rise by at most two.",
+    "panel_start": 4940000
+  },
+  "joint_screen": {
+    "incumbent": {
+      "episodes": 24,
+      "goals": 9,
+      "touches": 22,
+      "effective": 22,
+      "falls": 6,
+      "outs": 5,
+      "score": 7.65625
+    },
+    "candidate": {
+      "episodes": 24,
+      "goals": 13,
+      "touches": 21,
+      "effective": 19,
+      "falls": 4,
+      "outs": 4,
+      "score": 9.270833333333334
+    },
+    "incumbent_near": 0,
+    "candidate_near": 4,
+    "advances": true
+  },
+  "range_decision": {
+    "name": "range-release",
+    "rule": "Strictly more goals and at most two extra falls in each panel.",
+    "range-focus": {
+      "incumbent": {
+        "episodes": 18,
+        "goals": 2,
+        "touches": 10,
+        "effective": 10,
+        "falls": 2,
+        "outs": 6,
+        "score": 3.3333333333333335
+      },
+      "range-release": {
+        "episodes": 18,
+        "goals": 6,
+        "touches": 13,
+        "effective": 12,
+        "falls": 2,
+        "outs": 5,
+        "score": 6.388888888888889
+      }
+    },
+    "range-all": {
+      "incumbent": {
+        "episodes": 24,
+        "goals": 13,
+        "touches": 23,
+        "effective": 21,
+        "falls": 6,
+        "outs": 4,
+        "score": 9.583333333333334
+      },
+      "range-release": {
+        "episodes": 24,
+        "goals": 10,
+        "touches": 22,
+        "effective": 20,
+        "falls": 8,
+        "outs": 4,
+        "score": 8.020833333333334
+      }
+    },
+    "conclusion": "Did not pass range-all"
+  },
+  "flight_traces": {
+    "incumbent": [
+      {
+        "seed": 4930001,
+        "layout": 6,
+        "goal": false,
+        "first_s": 2.216,
+        "foot": "left",
+        "bouts": 1,
+        "first_ball_velocity_m_s": [
+          3.699417691385707,
+          0.8524940835293492
+        ],
+        "initial_shot_error_deg": 13.117740834606064,
+        "projected_goal_cross_y_m": 1.7816185814933354
+      },
+      {
+        "seed": 4930090,
+        "layout": 9,
+        "goal": false,
+        "first_s": 2.662,
+        "foot": "right",
+        "bouts": 1,
+        "first_ball_velocity_m_s": [
+          0.10310054217668166,
+          -0.047279806064565964
+        ],
+        "initial_shot_error_deg": -16.280750860326574,
+        "projected_goal_cross_y_m": -1.8260443749559854
+      },
+      {
+        "seed": 4930240,
+        "layout": 8,
+        "goal": false,
+        "first_s": 1.484,
+        "foot": "left",
+        "bouts": 3,
+        "first_ball_velocity_m_s": [
+          -0.3886950521117841,
+          0.3516132854073966
+        ],
+        "initial_shot_error_deg": 138.16224379014417,
+        "projected_goal_cross_y_m": null
+      }
+    ],
+    "slow-release": [
+      {
+        "seed": 4930001,
+        "layout": 6,
+        "goal": true,
+        "first_s": 2.5100000000000002,
+        "foot": "left",
+        "bouts": 1,
+        "first_ball_velocity_m_s": [
+          6.6977593476328074,
+          -0.23641660454497265
+        ],
+        "initial_shot_error_deg": -2.7579355483162336,
+        "projected_goal_cross_y_m": -0.3583060700461407
+      },
+      {
+        "seed": 4930090,
+        "layout": 9,
+        "goal": true,
+        "first_s": 2.044,
+        "foot": "right",
+        "bouts": 1,
+        "first_ball_velocity_m_s": [
+          6.3186867788355885,
+          -0.9893685359119389
+        ],
+        "initial_shot_error_deg": 0.4485575550358183,
+        "projected_goal_cross_y_m": 0.043922860144586906
+      },
+      {
+        "seed": 4930240,
+        "layout": 8,
+        "goal": true,
+        "first_s": 1.932,
+        "foot": "left",
+        "bouts": 1,
+        "first_ball_velocity_m_s": [
+          6.2776089163442,
+          -0.5226504247757993
+        ],
+        "initial_shot_error_deg": -5.048322592488367,
+        "projected_goal_cross_y_m": -0.6644375278891387
+      }
+    ]
+  },
+  "thread_check": {
+    "episodes": 24,
+    "windows": 288,
+    "identical_windows": 288,
+    "action_rmse": 0.0,
+    "max_action_difference": 0.0
+  },
+  "corrective_trajectories": {
+    "training_goals": [
+      {
+        "seed": 4930210,
+        "layout": 7,
+        "actor": "camera-denoise",
+        "trajectory": "camera-denoise-4930210.npz",
+        "metadata": "camera-denoise-4930210.json",
+        "bytes": 874070
+      },
+      {
+        "seed": 4930001,
+        "layout": 6,
+        "actor": "sight-brake",
+        "trajectory": "sight-brake-4930001.npz",
+        "metadata": "sight-brake-4930001.json",
+        "bytes": 749756
+      },
+      {
+        "seed": 4930090,
+        "layout": 9,
+        "actor": "sight-brake",
+        "trajectory": "sight-brake-4930090.npz",
+        "metadata": "sight-brake-4930090.json",
+        "bytes": 3920401
+      },
+      {
+        "seed": 4930271,
+        "layout": 9,
+        "actor": "sight-brake",
+        "trajectory": "sight-brake-4930271.npz",
+        "metadata": "sight-brake-4930271.json",
+        "bytes": 3055746
+      },
+      {
+        "seed": 4930090,
+        "layout": 9,
+        "actor": "sight-release",
+        "trajectory": "sight-release-4930090.npz",
+        "metadata": "sight-release-4930090.json",
+        "bytes": 1423862
+      },
+      {
+        "seed": 4930001,
+        "layout": 6,
+        "actor": "slow-release",
+        "trajectory": "slow-release-4930001.npz",
+        "metadata": "slow-release-4930001.json",
+        "bytes": 827934
+      },
+      {
+        "seed": 4930090,
+        "layout": 9,
+        "actor": "slow-release",
+        "trajectory": "slow-release-4930090.npz",
+        "metadata": "slow-release-4930090.json",
+        "bytes": 666691
+      },
+      {
+        "seed": 4930240,
+        "layout": 8,
+        "actor": "slow-release",
+        "trajectory": "slow-release-4930240.npz",
+        "metadata": "slow-release-4930240.json",
+        "bytes": 803188
+      }
+    ],
+    "unique_recovered_starts": 5
+  },
+  "common_qualification": {
+    "frozen": {
+      "n": 30,
+      "goals": 13,
+      "contacts": 23,
+      "effective": 21,
+      "falls": 3,
+      "outs": 7,
+      "timeouts": 7,
+      "score": 7.666666666666667,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 4,
+          "contacts": 5,
+          "effective": 5,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 1,
+          "score": 10.625
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 2,
+          "contacts": 8,
+          "effective": 8,
+          "falls": 0,
+          "outs": 5,
+          "timeouts": 5,
+          "score": 4.375
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 4,
+          "contacts": 5,
+          "effective": 5,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 1,
+          "score": 10.625
+        },
+        "3.0": {
+          "n": 6,
+          "goals": 3,
+          "contacts": 5,
+          "effective": 3,
+          "falls": 3,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 8.333333333333334
+        }
+      }
+    },
+    "slow-release": {
+      "n": 30,
+      "goals": 12,
+      "contacts": 25,
+      "effective": 23,
+      "falls": 7,
+      "outs": 6,
+      "timeouts": 5,
+      "score": 7.541666666666667,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 3,
+          "contacts": 5,
+          "effective": 5,
+          "falls": 1,
+          "outs": 1,
+          "timeouts": 1,
+          "score": 8.75
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 4,
+          "contacts": 8,
+          "effective": 7,
+          "falls": 3,
+          "outs": 3,
+          "timeouts": 2,
+          "score": 6.145833333333333
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 3,
+          "contacts": 6,
+          "effective": 6,
+          "falls": 1,
+          "outs": 1,
+          "timeouts": 1,
+          "score": 9.375
+        },
+        "3.0": {
+          "n": 6,
+          "goals": 2,
+          "contacts": 6,
+          "effective": 5,
+          "falls": 2,
+          "outs": 1,
+          "timeouts": 1,
+          "score": 7.291666666666667
+        }
+      }
+    },
+    "adaptive-release": {
+      "n": 30,
+      "goals": 14,
+      "contacts": 24,
+      "effective": 23,
+      "falls": 2,
+      "outs": 7,
+      "timeouts": 7,
+      "score": 8.208333333333334,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 3,
+          "contacts": 5,
+          "effective": 5,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 2,
+          "score": 8.75
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 6,
+          "contacts": 9,
+          "effective": 8,
+          "falls": 0,
+          "outs": 3,
+          "timeouts": 3,
+          "score": 8.333333333333334
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 3,
+          "contacts": 5,
+          "effective": 5,
+          "falls": 1,
+          "outs": 1,
+          "timeouts": 1,
+          "score": 8.75
+        },
+        "3.0": {
+          "n": 6,
+          "goals": 2,
+          "contacts": 5,
+          "effective": 5,
+          "falls": 1,
+          "outs": 2,
+          "timeouts": 1,
+          "score": 6.875
+        }
+      }
+    },
+    "range-release": {
+      "n": 30,
+      "goals": 14,
+      "contacts": 25,
+      "effective": 24,
+      "falls": 6,
+      "outs": 6,
+      "timeouts": 4,
+      "score": 8.333333333333334,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 4,
+          "contacts": 5,
+          "effective": 5,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 1,
+          "score": 10.625
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 7,
+          "contacts": 8,
+          "effective": 8,
+          "falls": 2,
+          "outs": 0,
+          "timeouts": 3,
+          "score": 9.0625
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 1,
+          "contacts": 6,
+          "effective": 5,
+          "falls": 3,
+          "outs": 2,
+          "timeouts": 0,
+          "score": 5.416666666666667
+        },
+        "3.0": {
+          "n": 6,
+          "goals": 2,
+          "contacts": 6,
+          "effective": 6,
+          "falls": 1,
+          "outs": 3,
+          "timeouts": 0,
+          "score": 7.5
+        }
+      }
+    },
+    "goal-projected": {
+      "n": 30,
+      "goals": 16,
+      "contacts": 26,
+      "effective": 26,
+      "falls": 1,
+      "outs": 9,
+      "timeouts": 4,
+      "score": 9.25,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 3,
+          "contacts": 5,
+          "effective": 5,
+          "falls": 0,
+          "outs": 2,
+          "timeouts": 1,
+          "score": 8.75
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 5,
+          "contacts": 9,
+          "effective": 9,
+          "falls": 0,
+          "outs": 4,
+          "timeouts": 3,
+          "score": 7.5
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 4,
+          "contacts": 6,
+          "effective": 6,
+          "falls": 0,
+          "outs": 2,
+          "timeouts": 0,
+          "score": 11.25
+        },
+        "3.0": {
+          "n": 6,
+          "goals": 4,
+          "contacts": 6,
+          "effective": 6,
+          "falls": 1,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 11.25
+        }
+      }
+    },
+    "joint-clock": {
+      "n": 30,
+      "goals": 15,
+      "contacts": 26,
+      "effective": 24,
+      "falls": 3,
+      "outs": 7,
+      "timeouts": 5,
+      "score": 8.791666666666666,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 3,
+          "contacts": 5,
+          "effective": 5,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 2,
+          "score": 8.75
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 3,
+          "contacts": 10,
+          "effective": 8,
+          "falls": 1,
+          "outs": 5,
+          "timeouts": 3,
+          "score": 5.729166666666667
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 3,
+          "contacts": 5,
+          "effective": 5,
+          "falls": 2,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 8.75
+        },
+        "3.0": {
+          "n": 6,
+          "goals": 6,
+          "contacts": 6,
+          "effective": 6,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        }
+      }
+    }
+  }
+}

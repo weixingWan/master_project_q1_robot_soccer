@@ -1,0 +1,6 @@
+{
+  "parent": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "training": "18 matched native training starts, twelve at 0.8 m",
+  "units": "Metres in the ordinary Actor's local forward and left ball input, scaled by its own observed visibility. No offset during a missing detection.",
+  "method": "Direct search then two kernel ridge response-surface proposals. Choose by total goals plus 1.25 times 0.8 m goals minus 0.32 times falls."
+}

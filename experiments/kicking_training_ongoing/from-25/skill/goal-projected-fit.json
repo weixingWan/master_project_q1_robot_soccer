@@ -1,0 +1,44 @@
+{
+  "training_seeds": 367,
+  "heldout_seeds": 147,
+  "no_absolute_sites": true,
+  "max_gate_with_fewer_than_three_sightings": 0.0,
+  "deployed_projection_vs_raw_goal_ray_rmse_m": 0.3018396080335661,
+  "parameters": {
+    "steepness": 36.0,
+    "confidence": 8.0,
+    "lower": 0.75,
+    "upper": 1.25,
+    "margin": 0.28
+  },
+  "sector_directions_deg": [
+    -60,
+    0,
+    60
+  ],
+  "sector_strengths": [
+    0.3784791926817155,
+    0.7375626878366484,
+    0.6675298384234977
+  ],
+  "compression_action_rmse": 2.887139818700381e-06,
+  "heldout": {
+    "0.4": {
+      "windows": 660,
+      "mean_gate": 0.3106791766974981
+    },
+    "0.8": {
+      "windows": 924,
+      "mean_gate": 0.41993316879715437
+    },
+    "3.0": {
+      "windows": 372,
+      "mean_gate": 0.0
+    },
+    "1.5": {
+      "windows": 108,
+      "mean_gate": 0.018518518518518517
+    }
+  },
+  "focus_guard_start": 9720000
+}

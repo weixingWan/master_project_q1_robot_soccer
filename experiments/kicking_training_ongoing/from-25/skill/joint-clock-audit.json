@@ -1,0 +1,30 @@
+{
+  "holdout_episodes": 83,
+  "train_median_gravity_decay_frames": 1.0,
+  "previous_command_lag_offset": 0,
+  "previous_command_strength": 40.0,
+  "signed_command_min": 0.8707736479140307,
+  "signed_command_max": 1.8986218191098903,
+  "confusion": {
+    "gravity": {
+      "reset_frames": 83,
+      "detected_real_resets": 83,
+      "actual_nonreset_frames": 123132,
+      "nonreset_frames_classified_reset": 17,
+      "mature_frames": 119065,
+      "mature_classified_reset": 121,
+      "mature_timing_reactivation_frames": 532,
+      "mature_timing_reactivation_max": 0.2637921869754791
+    },
+    "joint": {
+      "reset_frames": 83,
+      "detected_real_resets": 83,
+      "actual_nonreset_frames": 123132,
+      "nonreset_frames_classified_reset": 0,
+      "mature_frames": 119065,
+      "mature_classified_reset": 0,
+      "mature_timing_reactivation_frames": 0,
+      "mature_timing_reactivation_max": 4.0559741334714864e-20
+    }
+  }
+}

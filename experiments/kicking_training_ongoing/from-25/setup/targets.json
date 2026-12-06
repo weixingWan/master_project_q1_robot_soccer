@@ -1,0 +1,67 @@
+{
+  "make-space": {
+    "requested_pelvis_x_z_pitch_stagger": [
+      -0.055,
+      -0.025,
+      0.0,
+      0.0
+    ],
+    "foot_position_residual_m": [
+      6.064713351798999e-17,
+      5.56803001126317e-17
+    ],
+    "max_joint_offset_rad": 0.4712089319567285
+  },
+  "look-down": {
+    "requested_pelvis_x_z_pitch_stagger": [
+      0.0,
+      -0.02,
+      14.0,
+      0.0
+    ],
+    "foot_position_residual_m": [
+      5.849388785869383e-17,
+      3.4170089680666066e-17
+    ],
+    "max_joint_offset_rad": 0.47797600726523626
+  },
+  "space-and-look": {
+    "requested_pelvis_x_z_pitch_stagger": [
+      -0.065,
+      -0.03,
+      12.0,
+      0.0
+    ],
+    "foot_position_residual_m": [
+      6.293006791785826e-17,
+      4.603558683464875e-17
+    ],
+    "max_joint_offset_rad": 0.6598149307214931
+  },
+  "left-ready": {
+    "requested_pelvis_x_z_pitch_stagger": [
+      -0.035,
+      -0.025,
+      8.0,
+      0.055
+    ],
+    "foot_position_residual_m": [
+      4.046035655711836e-17,
+      1.0614466625631893e-16
+    ],
+    "max_joint_offset_rad": 0.5779699469671367
+  },
+  "right-ready": {
+    "requested_pelvis_x_z_pitch_stagger": [
+      -0.035,
+      -0.025,
+      8.0,
+      -0.055
+    ],
+    "foot_position_residual_m": [
+      9.739201700399851e-17,
+      6.283435673255384e-17
+    ],
+    "max_joint_offset_rad": 0.5779699469671362
+  }
+}

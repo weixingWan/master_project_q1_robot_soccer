@@ -1,0 +1,8 @@
+{
+  "episodes": 60,
+  "frames": 2100,
+  "native_latent_compile_max_abs": 9.313225746154785e-07,
+  "max_correction_below_three_sights": 2.7939677238464355e-09,
+  "max_correction_after_launch": 5.90135243783152e-07,
+  "active_windows": 454
+}

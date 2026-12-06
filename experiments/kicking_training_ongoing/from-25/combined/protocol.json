@@ -1,0 +1,5 @@
+{
+  "rule": "Choose a combined checkpoint with more 0.8 m goals and at least as many total goals as the 25-goal parent. Prefer total goals then focus goals then fewer falls.",
+  "training_starts": 24,
+  "training_seed_base": 13700000
+}

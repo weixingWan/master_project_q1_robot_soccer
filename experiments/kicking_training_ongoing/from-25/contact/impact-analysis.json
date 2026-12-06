@@ -1,0 +1,4018 @@
+{
+  "groups": {
+    "0.8": {
+      "overall": {
+        "n": 36,
+        "goals": 1,
+        "contacts": 27,
+        "effective": 26,
+        "foot_first_aimed": 4,
+        "any_flight_aimed": 5,
+        "multiple_bouts": 5,
+        "body_first": 9,
+        "first_foot": {
+          "left": 21,
+          "right": 6
+        },
+        "ends": {
+          "out": 16,
+          "evaluation_horizon": 13,
+          "fall": 6,
+          "goal": 1
+        },
+        "classifications": {
+          "out after foot contact": 15,
+          "timeout after foot contact": 6,
+          "fall after foot contact": 5,
+          "no foot contact": 9,
+          "goal": 1
+        },
+        "first_shot_median": {
+          "speed_m_s": 2.0172,
+          "error_angle_deg": 13.1295,
+          "robot_heading_error_deg": -1.213,
+          "foot_heading_error_deg": -23.8375,
+          "foot_speed_m_s": 2.1403,
+          "preimpact_foot_velocity_error_deg": -7.3643,
+          "first_s": 1.66
+        },
+        "first_shot_median_absolute": {
+          "error_angle_deg": 23.1133,
+          "robot_heading_error_deg": 8.6862,
+          "foot_heading_error_deg": 23.8375,
+          "preimpact_foot_velocity_error_deg": 11.679
+        }
+      },
+      "goals": {
+        "n": 1,
+        "goals": 1,
+        "contacts": 1,
+        "effective": 1,
+        "foot_first_aimed": 1,
+        "any_flight_aimed": 1,
+        "multiple_bouts": 0,
+        "body_first": 1,
+        "first_foot": {
+          "right": 1
+        },
+        "ends": {
+          "goal": 1
+        },
+        "classifications": {
+          "goal": 1
+        },
+        "first_shot_median": {
+          "speed_m_s": 5.5248,
+          "error_angle_deg": -0.3743,
+          "robot_heading_error_deg": 10.0135,
+          "foot_heading_error_deg": 23.1154,
+          "foot_speed_m_s": 0.9247,
+          "preimpact_foot_velocity_error_deg": 37.8638,
+          "first_s": 2.07
+        },
+        "first_shot_median_absolute": {
+          "error_angle_deg": 0.3743,
+          "robot_heading_error_deg": 10.0135,
+          "foot_heading_error_deg": 23.1154,
+          "preimpact_foot_velocity_error_deg": 37.8638
+        }
+      },
+      "misses": {
+        "n": 35,
+        "goals": 0,
+        "contacts": 26,
+        "effective": 25,
+        "foot_first_aimed": 3,
+        "any_flight_aimed": 4,
+        "multiple_bouts": 5,
+        "body_first": 8,
+        "first_foot": {
+          "left": 21,
+          "right": 5
+        },
+        "ends": {
+          "out": 16,
+          "evaluation_horizon": 13,
+          "fall": 6
+        },
+        "classifications": {
+          "out after foot contact": 15,
+          "timeout after foot contact": 6,
+          "fall after foot contact": 5,
+          "no foot contact": 9
+        },
+        "first_shot_median": {
+          "speed_m_s": 1.9366,
+          "error_angle_deg": 15.9473,
+          "robot_heading_error_deg": -2.0013,
+          "foot_heading_error_deg": -24.229,
+          "foot_speed_m_s": 2.1537,
+          "preimpact_foot_velocity_error_deg": -7.5895,
+          "first_s": 1.657
+        },
+        "first_shot_median_absolute": {
+          "error_angle_deg": 23.7034,
+          "robot_heading_error_deg": 8.3505,
+          "foot_heading_error_deg": 24.229,
+          "preimpact_foot_velocity_error_deg": 11.5082
+        }
+      },
+      "by_heading": {
+        "-60": {
+          "n": 12,
+          "goals": 1,
+          "contacts": 12,
+          "effective": 12,
+          "foot_first_aimed": 3,
+          "any_flight_aimed": 3,
+          "multiple_bouts": 0,
+          "body_first": 7,
+          "first_foot": {
+            "left": 11,
+            "right": 1
+          },
+          "ends": {
+            "out": 8,
+            "goal": 1,
+            "fall": 3
+          },
+          "classifications": {
+            "out after foot contact": 8,
+            "goal": 1,
+            "fall after foot contact": 3
+          },
+          "first_shot_median": {
+            "speed_m_s": 4.915,
+            "error_angle_deg": 23.7034,
+            "robot_heading_error_deg": 6.3294,
+            "foot_heading_error_deg": -28.7979,
+            "foot_speed_m_s": 2.3825,
+            "preimpact_foot_velocity_error_deg": 8.6027,
+            "first_s": 2.092
+          },
+          "first_shot_median_absolute": {
+            "error_angle_deg": 23.7034,
+            "robot_heading_error_deg": 6.3294,
+            "foot_heading_error_deg": 28.7979,
+            "preimpact_foot_velocity_error_deg": 10.6719
+          }
+        },
+        "0": {
+          "n": 12,
+          "goals": 0,
+          "contacts": 12,
+          "effective": 11,
+          "foot_first_aimed": 0,
+          "any_flight_aimed": 1,
+          "multiple_bouts": 5,
+          "body_first": 2,
+          "first_foot": {
+            "left": 10,
+            "right": 2
+          },
+          "ends": {
+            "out": 7,
+            "evaluation_horizon": 5
+          },
+          "classifications": {
+            "out after foot contact": 7,
+            "timeout after foot contact": 5
+          },
+          "first_shot_median": {
+            "speed_m_s": 0.2455,
+            "error_angle_deg": -0.7247,
+            "robot_heading_error_deg": -18.3191,
+            "foot_heading_error_deg": -9.2177,
+            "foot_speed_m_s": 0.8027,
+            "preimpact_foot_velocity_error_deg": -93.1136,
+            "first_s": 1.476
+          },
+          "first_shot_median_absolute": {
+            "error_angle_deg": 41.8242,
+            "robot_heading_error_deg": 18.3191,
+            "foot_heading_error_deg": 9.2177,
+            "preimpact_foot_velocity_error_deg": 93.1136
+          }
+        },
+        "60": {
+          "n": 12,
+          "goals": 0,
+          "contacts": 3,
+          "effective": 3,
+          "foot_first_aimed": 1,
+          "any_flight_aimed": 1,
+          "multiple_bouts": 0,
+          "body_first": 0,
+          "first_foot": {
+            "right": 3
+          },
+          "ends": {
+            "fall": 3,
+            "evaluation_horizon": 8,
+            "out": 1
+          },
+          "classifications": {
+            "fall after foot contact": 2,
+            "no foot contact": 9,
+            "timeout after foot contact": 1
+          },
+          "first_shot_median": {
+            "speed_m_s": 1.6989,
+            "error_angle_deg": -9.1322,
+            "robot_heading_error_deg": 8.6862,
+            "foot_heading_error_deg": -43.0926,
+            "foot_speed_m_s": 0.5948,
+            "preimpact_foot_velocity_error_deg": -8.6685,
+            "first_s": 1.99
+          },
+          "first_shot_median_absolute": {
+            "error_angle_deg": 9.1322,
+            "robot_heading_error_deg": 8.6862,
+            "foot_heading_error_deg": 43.0926,
+            "preimpact_foot_velocity_error_deg": 22.1866
+          }
+        }
+      }
+    },
+    "1.5": {
+      "overall": {
+        "n": 12,
+        "goals": 7,
+        "contacts": 10,
+        "effective": 10,
+        "foot_first_aimed": 7,
+        "any_flight_aimed": 9,
+        "multiple_bouts": 2,
+        "body_first": 8,
+        "first_foot": {
+          "right": 8,
+          "left": 2
+        },
+        "ends": {
+          "goal": 7,
+          "out": 2,
+          "evaluation_horizon": 2,
+          "fall": 1
+        },
+        "classifications": {
+          "goal": 7,
+          "out after foot contact": 2,
+          "no foot contact": 2,
+          "fall after foot contact": 1
+        },
+        "first_shot_median": {
+          "speed_m_s": 3.0581,
+          "error_angle_deg": -2.0218,
+          "robot_heading_error_deg": 2.0898,
+          "foot_heading_error_deg": 7.6957,
+          "foot_speed_m_s": 1.492,
+          "preimpact_foot_velocity_error_deg": 38.4157,
+          "first_s": 3.045
+        },
+        "first_shot_median_absolute": {
+          "error_angle_deg": 7.2845,
+          "robot_heading_error_deg": 6.3581,
+          "foot_heading_error_deg": 14.7695,
+          "preimpact_foot_velocity_error_deg": 38.4157
+        }
+      },
+      "goals": {
+        "n": 7,
+        "goals": 7,
+        "contacts": 7,
+        "effective": 7,
+        "foot_first_aimed": 4,
+        "any_flight_aimed": 6,
+        "multiple_bouts": 2,
+        "body_first": 5,
+        "first_foot": {
+          "right": 6,
+          "left": 1
+        },
+        "ends": {
+          "goal": 7
+        },
+        "classifications": {
+          "goal": 7
+        },
+        "first_shot_median": {
+          "speed_m_s": 2.8548,
+          "error_angle_deg": -3.7206,
+          "robot_heading_error_deg": 6.2581,
+          "foot_heading_error_deg": 4.1653,
+          "foot_speed_m_s": 1.3979,
+          "preimpact_foot_velocity_error_deg": 34.5663,
+          "first_s": 3.038
+        },
+        "first_shot_median_absolute": {
+          "error_angle_deg": 5.8216,
+          "robot_heading_error_deg": 6.4581,
+          "foot_heading_error_deg": 15.0118,
+          "preimpact_foot_velocity_error_deg": 34.5663
+        }
+      },
+      "misses": {
+        "n": 5,
+        "goals": 0,
+        "contacts": 3,
+        "effective": 3,
+        "foot_first_aimed": 3,
+        "any_flight_aimed": 3,
+        "multiple_bouts": 0,
+        "body_first": 3,
+        "first_foot": {
+          "right": 2,
+          "left": 1
+        },
+        "ends": {
+          "out": 2,
+          "evaluation_horizon": 2,
+          "fall": 1
+        },
+        "classifications": {
+          "out after foot contact": 2,
+          "no foot contact": 2,
+          "fall after foot contact": 1
+        },
+        "first_shot_median": {
+          "speed_m_s": 3.452,
+          "error_angle_deg": 2.2688,
+          "robot_heading_error_deg": -6.1521,
+          "foot_heading_error_deg": 11.2261,
+          "foot_speed_m_s": 1.586,
+          "preimpact_foot_velocity_error_deg": 51.8675,
+          "first_s": 3.052
+        },
+        "first_shot_median_absolute": {
+          "error_angle_deg": 8.7475,
+          "robot_heading_error_deg": 6.1521,
+          "foot_heading_error_deg": 12.4128,
+          "preimpact_foot_velocity_error_deg": 51.8675
+        }
+      },
+      "by_heading": {
+        "-60": {
+          "n": 4,
+          "goals": 1,
+          "contacts": 4,
+          "effective": 4,
+          "foot_first_aimed": 3,
+          "any_flight_aimed": 4,
+          "multiple_bouts": 1,
+          "body_first": 3,
+          "first_foot": {
+            "right": 3,
+            "left": 1
+          },
+          "ends": {
+            "goal": 1,
+            "out": 2,
+            "fall": 1
+          },
+          "classifications": {
+            "goal": 1,
+            "out after foot contact": 2,
+            "fall after foot contact": 1
+          },
+          "first_shot_median": {
+            "speed_m_s": 2.7599,
+            "error_angle_deg": 6.4104,
+            "robot_heading_error_deg": -0.6547,
+            "foot_heading_error_deg": -3.2251,
+            "foot_speed_m_s": 1.4677,
+            "preimpact_foot_velocity_error_deg": 43.2169,
+            "first_s": 3.016
+          },
+          "first_shot_median_absolute": {
+            "error_angle_deg": 9.6497,
+            "robot_heading_error_deg": 9.5159,
+            "foot_heading_error_deg": 15.0446,
+            "preimpact_foot_velocity_error_deg": 43.2169
+          }
+        },
+        "0": {
+          "n": 4,
+          "goals": 4,
+          "contacts": 4,
+          "effective": 4,
+          "foot_first_aimed": 3,
+          "any_flight_aimed": 3,
+          "multiple_bouts": 0,
+          "body_first": 3,
+          "first_foot": {
+            "right": 3,
+            "left": 1
+          },
+          "ends": {
+            "goal": 4
+          },
+          "classifications": {
+            "goal": 4
+          },
+          "first_shot_median": {
+            "speed_m_s": 4.5606,
+            "error_angle_deg": -4.9927,
+            "robot_heading_error_deg": 2.7976,
+            "foot_heading_error_deg": 9.3462,
+            "foot_speed_m_s": 1.7498,
+            "preimpact_foot_velocity_error_deg": 42.897,
+            "first_s": 3.088
+          },
+          "first_shot_median_absolute": {
+            "error_angle_deg": 4.9927,
+            "robot_heading_error_deg": 3.8942,
+            "foot_heading_error_deg": 16.6868,
+            "preimpact_foot_velocity_error_deg": 42.897
+          }
+        },
+        "60": {
+          "n": 4,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "foot_first_aimed": 1,
+          "any_flight_aimed": 2,
+          "multiple_bouts": 1,
+          "body_first": 2,
+          "first_foot": {
+            "right": 2
+          },
+          "ends": {
+            "goal": 2,
+            "evaluation_horizon": 2
+          },
+          "classifications": {
+            "goal": 2,
+            "no foot contact": 2
+          },
+          "first_shot_median": {
+            "speed_m_s": 2.091,
+            "error_angle_deg": 17.6987,
+            "robot_heading_error_deg": 5.7482,
+            "foot_heading_error_deg": 9.2566,
+            "foot_speed_m_s": 1.4362,
+            "preimpact_foot_velocity_error_deg": 5.4658,
+            "first_s": 3.147
+          },
+          "first_shot_median_absolute": {
+            "error_angle_deg": 18.0217,
+            "robot_heading_error_deg": 14.4809,
+            "foot_heading_error_deg": 9.2566,
+            "preimpact_foot_velocity_error_deg": 27.7432
+          }
+        }
+      }
+    }
+  },
+  "episodes": [
+    {
+      "seed": 11470000,
+      "layout": 6,
+      "distance": 0.8,
+      "heading": -60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 2.122,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.58,
+      "vision_fraction": 0.6650485436893204,
+      "ball_y_range_m": [
+        -0.03089711166753673,
+        1.548194380704653
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.06858665472021604,
+      "terminal_ball_xy": [
+        7.022361212396452,
+        1.548194380704653
+      ],
+      "first_goal_cross_y": 1.548194380704653,
+      "foot_bouts": 1,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 17
+      },
+      "pre_first_foot_displacement_m": 0.016973211599247785,
+      "pre_first_halfsecond_vision_fraction": 0.46153846153846156,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        7.644311428070068,
+        -2.3713228702545166,
+        0.95135498046875,
+        0.30809691548347473
+      ],
+      "shots": [
+        {
+          "speed_m_s": 6.490458631819969,
+          "error_angle_deg": 6.715830461023541,
+          "projected_goal_y_m": 0.8843931142544433,
+          "aimed_inside": true,
+          "quarter_second_ray": {
+            "speed_m_s": 4.397207817827445,
+            "error_angle_deg": 11.255233455301225,
+            "projected_goal_y_m": 1.2495738384607695,
+            "aimed_inside": true
+          },
+          "release_z_m": 0.11243176822795317,
+          "contact_height_above_ball_center_m": -0.0013052328173784183,
+          "ball_at_touch_xy": [
+            -0.9774568434774342,
+            -0.027544828746212963
+          ],
+          "knee_overlap": true,
+          "first_s": 2.122,
+          "last_s": 2.182,
+          "foot": "left",
+          "robot_heading_error_deg": 12.620303170639101,
+          "foot_heading_error_deg": -49.788045953409345,
+          "preimpact_foot_velocity_error_deg": 29.228148478528247,
+          "foot_speed_m_s": 2.286366843546879,
+          "foot_contact_local_xy_m": [
+            0.04265246365735964,
+            0.018437018787525974
+          ],
+          "robot_ball_distance_m": 0.07433747047801391,
+          "release_robot_ball_distance_m": 0.4980447615645958
+        }
+      ]
+    },
+    {
+      "seed": 11470001,
+      "layout": 7,
+      "distance": 0.8,
+      "heading": -60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 2.176,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.54,
+      "vision_fraction": 0.6341463414634146,
+      "ball_y_range_m": [
+        0.9793136583143885,
+        1.6586675282134467
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.07657798018116942,
+      "terminal_ball_xy": [
+        7.0135709106664565,
+        1.6586675282134467
+      ],
+      "first_goal_cross_y": 1.6586675282134467,
+      "foot_bouts": 1,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 54
+      },
+      "pre_first_foot_displacement_m": 0.09097378872954959,
+      "pre_first_halfsecond_vision_fraction": 0.11538461538461539,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        5.803697109222412,
+        -1.5922143459320068,
+        0.9937331080436707,
+        0.11177901178598404
+      ],
+      "shots": [
+        {
+          "speed_m_s": 4.993577901680912,
+          "error_angle_deg": 8.483854112677115,
+          "projected_goal_y_m": 0.8182768508647064,
+          "aimed_inside": true,
+          "quarter_second_ray": {
+            "speed_m_s": 3.3314593495468827,
+            "error_angle_deg": 14.091556573117686,
+            "projected_goal_y_m": 1.1566630104406825,
+            "aimed_inside": true
+          },
+          "release_z_m": 0.10861950073404293,
+          "contact_height_above_ball_center_m": 0.0035232620761255218,
+          "ball_at_touch_xy": [
+            1.113152085120585,
+            1.0061927580179189
+          ],
+          "knee_overlap": true,
+          "first_s": 2.176,
+          "last_s": 2.234,
+          "foot": "left",
+          "robot_heading_error_deg": 9.140156121233368,
+          "foot_heading_error_deg": -32.89781407425667,
+          "preimpact_foot_velocity_error_deg": 11.679005160154745,
+          "foot_speed_m_s": 2.338015785511878,
+          "foot_contact_local_xy_m": [
+            0.02947970577550796,
+            0.003625489143858022
+          ],
+          "robot_ball_distance_m": 0.08976466476050214,
+          "release_robot_ball_distance_m": 0.45909053301077823
+        }
+      ]
+    },
+    {
+      "seed": 11470002,
+      "layout": 8,
+      "distance": 0.8,
+      "heading": 0.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 1.274,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.12,
+      "vision_fraction": 0.7204301075268817,
+      "ball_y_range_m": [
+        -2.5965017552797462,
+        -0.03749714587506168
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.36671249748794266,
+      "terminal_ball_xy": [
+        7.004197092396348,
+        -2.5965017552797462
+      ],
+      "first_goal_cross_y": -2.5965017552797462,
+      "foot_bouts": 1,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.5,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        8.376161575317383,
+        0.10165847092866898,
+        0.9999815821647644,
+        -0.006071995012462139
+      ],
+      "shots": [
+        {
+          "speed_m_s": 2.860319787672628,
+          "error_angle_deg": -18.66677607742537,
+          "projected_goal_y_m": -2.654594148514578,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 1.9279535219008896,
+            "error_angle_deg": -19.463093687236544,
+            "projected_goal_y_m": -2.5951656789039292,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.11096824417256551,
+          "contact_height_above_ball_center_m": 0.02249161111336148,
+          "ball_at_touch_xy": [
+            -1.0029511968446798,
+            -0.03785958149061761
+          ],
+          "knee_overlap": false,
+          "first_s": 1.274,
+          "last_s": 1.286,
+          "foot": "left",
+          "robot_heading_error_deg": -2.7896474491987093,
+          "foot_heading_error_deg": -23.837468680380365,
+          "preimpact_foot_velocity_error_deg": -6.388531363099404,
+          "foot_speed_m_s": 5.189644204186425,
+          "foot_contact_local_xy_m": [
+            0.08038502455333435,
+            -0.009639225887969567
+          ],
+          "robot_ball_distance_m": 0.37594204334995934,
+          "release_robot_ball_distance_m": 0.4609934660901809
+        }
+      ]
+    },
+    {
+      "seed": 11470003,
+      "layout": 9,
+      "distance": 0.8,
+      "heading": 0.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 1.544,
+      "goal": false,
+      "classification": "timeout after foot contact",
+      "cause": "evaluation_horizon",
+      "first_sight_s": 0.14,
+      "vision_fraction": 0.791,
+      "ball_y_range_m": [
+        0.9531827157715932,
+        4.082332561047308
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.0526510142016254,
+      "terminal_ball_xy": [
+        6.9313089051708,
+        4.082332561047308
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 2,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 142,
+        "right_knee_link": 128
+      },
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.15384615384615385,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        5.011006832122803,
+        3.7429006099700928,
+        0.6807353496551514,
+        -0.7325294613838196
+      ],
+      "shots": [
+        {
+          "speed_m_s": 0.22929478136657963,
+          "error_angle_deg": -49.336473842055895,
+          "projected_goal_y_m": -8.901143444991533,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.5630593537243749,
+            "error_angle_deg": 5.033050819702343,
+            "projected_goal_y_m": 0.5321953285099701,
+            "aimed_inside": true
+          },
+          "release_z_m": 0.0985377949354002,
+          "contact_height_above_ball_center_m": -0.006974200629107322,
+          "ball_at_touch_xy": [
+            1.0151331530917993,
+            1.018702369822148
+          ],
+          "knee_overlap": true,
+          "first_s": 1.544,
+          "last_s": 1.562,
+          "foot": "left",
+          "robot_heading_error_deg": -39.16178648784121,
+          "foot_heading_error_deg": -10.723015246038365,
+          "preimpact_foot_velocity_error_deg": -122.04140652954297,
+          "foot_speed_m_s": 0.5775751358762563,
+          "foot_contact_local_xy_m": [
+            0.03113299338732506,
+            -0.03395576606151069
+          ],
+          "robot_ball_distance_m": 0.18337243668439782,
+          "release_robot_ball_distance_m": 0.14547023777057858
+        },
+        {
+          "speed_m_s": 0.47060238504623325,
+          "error_angle_deg": -7.969551254231182,
+          "projected_goal_y_m": -0.8731981084390559,
+          "aimed_inside": true,
+          "quarter_second_ray": {
+            "speed_m_s": 0.214699361440716,
+            "error_angle_deg": -8.763831440088365,
+            "projected_goal_y_m": -0.9527740965627051,
+            "aimed_inside": true
+          },
+          "release_z_m": 0.09879663022041821,
+          "contact_height_above_ball_center_m": -0.058813638714295194,
+          "ball_at_touch_xy": [
+            1.0339703569833518,
+            1.0027152371126835
+          ],
+          "knee_overlap": true,
+          "first_s": 1.796,
+          "last_s": 1.834,
+          "foot": "right",
+          "robot_heading_error_deg": -20.695792932337422,
+          "foot_heading_error_deg": -24.79080148551263,
+          "preimpact_foot_velocity_error_deg": -11.682171232010955,
+          "foot_speed_m_s": 1.801133441401087,
+          "foot_contact_local_xy_m": [
+            0.07968190856608406,
+            0.022432313941752362
+          ],
+          "robot_ball_distance_m": 0.05322501495561421,
+          "release_robot_ball_distance_m": 0.055920615945005456
+        }
+      ]
+    },
+    {
+      "seed": 11470004,
+      "layout": 10,
+      "distance": 0.8,
+      "heading": 60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 2.004,
+      "goal": false,
+      "classification": "fall after foot contact",
+      "cause": "fall",
+      "first_sight_s": 1.6,
+      "vision_fraction": 0.015267175572519083,
+      "ball_y_range_m": [
+        -0.034409556505332825,
+        -0.017775800849501807
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.23069483365477694,
+      "terminal_ball_xy": [
+        -0.2840788543291855,
+        -0.017775800849501807
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 1,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.07692307692307693,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        8.01233959197998,
+        -1.2113080024719238,
+        0.9917888641357422,
+        0.12788605690002441
+      ],
+      "shots": [
+        {
+          "speed_m_s": 2.0171779174310482,
+          "error_angle_deg": 2.023678676556532,
+          "projected_goal_y_m": 0.27733063975049665,
+          "aimed_inside": true,
+          "quarter_second_ray": {
+            "speed_m_s": 0.6716410846880511,
+            "error_angle_deg": 0.0705471350862306,
+            "projected_goal_y_m": 0.009251299101436562,
+            "aimed_inside": true
+          },
+          "release_z_m": 0.14661000751691022,
+          "contact_height_above_ball_center_m": -0.05396122629741886,
+          "ball_at_touch_xy": [
+            -0.9896515737313382,
+            -0.03041944272983663
+          ],
+          "knee_overlap": false,
+          "first_s": 2.004,
+          "last_s": 2.0380000000000003,
+          "foot": "right",
+          "robot_heading_error_deg": 6.153695602923101,
+          "foot_heading_error_deg": -43.813619585742636,
+          "preimpact_foot_velocity_error_deg": -30.69113540961507,
+          "foot_speed_m_s": 1.2604101784830533,
+          "foot_contact_local_xy_m": [
+            0.11534708445026788,
+            0.014488446765523647
+          ],
+          "robot_ball_distance_m": 0.23069483365477694,
+          "release_robot_ball_distance_m": 0.27298195370412154
+        }
+      ]
+    },
+    {
+      "seed": 11470005,
+      "layout": 11,
+      "distance": 0.8,
+      "heading": 60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": null,
+      "goal": false,
+      "classification": "no foot contact",
+      "cause": "evaluation_horizon",
+      "first_sight_s": 4.14,
+      "vision_fraction": 0.007333333333333333,
+      "ball_y_range_m": [
+        0.9980851976661669,
+        0.9980851976661669
+      ],
+      "effective": false,
+      "reached": false,
+      "min_robot_ball_m": 0.3833920515872098,
+      "terminal_ball_xy": [
+        1.032735347749111,
+        0.9980851976661669
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 0,
+      "first_body_before_foot": null,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": null,
+      "pre_first_halfsecond_vision_fraction": null,
+      "first_touch_observed": null,
+      "shots": []
+    },
+    {
+      "seed": 11470006,
+      "layout": 6,
+      "distance": 0.8,
+      "heading": -60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 2.07,
+      "goal": true,
+      "classification": "goal",
+      "cause": "goal",
+      "first_sight_s": 0.62,
+      "vision_fraction": 0.6840277777777778,
+      "ball_y_range_m": [
+        -0.10983388291987584,
+        0.5903874570875928
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.06631675545950845,
+      "terminal_ball_xy": [
+        7.500303012629023,
+        0.5903874570875928
+      ],
+      "first_goal_cross_y": -0.10095567702736293,
+      "foot_bouts": 1,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 10
+      },
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.6153846153846154,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        7.773831844329834,
+        -2.081569194793701,
+        0.9655637145042419,
+        0.26016661524772644
+      ],
+      "shots": [
+        {
+          "speed_m_s": 5.524771595070973,
+          "error_angle_deg": -0.3743201289552539,
+          "projected_goal_y_m": -0.049473501133581003,
+          "aimed_inside": true,
+          "quarter_second_ray": {
+            "speed_m_s": 3.4289431922969658,
+            "error_angle_deg": -0.9034784303418095,
+            "projected_goal_y_m": -0.10456323746840271,
+            "aimed_inside": true
+          },
+          "release_z_m": 0.11873329787870672,
+          "contact_height_above_ball_center_m": -0.020719849061050052,
+          "ball_at_touch_xy": [
+            -0.9879873189464273,
+            0.02900086824989999
+          ],
+          "knee_overlap": true,
+          "first_s": 2.07,
+          "last_s": 2.116,
+          "foot": "right",
+          "robot_heading_error_deg": 10.01351193220738,
+          "foot_heading_error_deg": 23.115425483038717,
+          "preimpact_foot_velocity_error_deg": 37.86377975176983,
+          "foot_speed_m_s": 0.9247175688005929,
+          "foot_contact_local_xy_m": [
+            0.06541254737522638,
+            0.03596299403771776
+          ],
+          "robot_ball_distance_m": 0.06631675545950845,
+          "release_robot_ball_distance_m": 0.4403310690608676
+        }
+      ]
+    },
+    {
+      "seed": 11470007,
+      "layout": 7,
+      "distance": 0.8,
+      "heading": -60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 1.6380000000000001,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.58,
+      "vision_fraction": 0.521505376344086,
+      "ball_y_range_m": [
+        1.0334851632935538,
+        2.8963788377363606
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.27527227437219826,
+      "terminal_ball_xy": [
+        7.036988334593689,
+        2.8963788377363606
+      ],
+      "first_goal_cross_y": 2.8963788377363606,
+      "foot_bouts": 1,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.7692307692307693,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        6.320732593536377,
+        0.06362626701593399,
+        0.9876512885093689,
+        -0.15666840970516205
+      ],
+      "shots": [
+        {
+          "speed_m_s": 5.2154878340619515,
+          "error_angle_deg": 24.293412553813646,
+          "projected_goal_y_m": 2.411183651903584,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 5.2154878340619515,
+            "error_angle_deg": 29.44676476521793,
+            "projected_goal_y_m": 2.411183651903578,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.20578617688045914,
+          "contact_height_above_ball_center_m": -0.015379605682218966,
+          "ball_at_touch_xy": [
+            1.007380677586529,
+            1.033603085187387
+          ],
+          "knee_overlap": false,
+          "first_s": 1.6380000000000001,
+          "last_s": 1.676,
+          "foot": "left",
+          "robot_heading_error_deg": -1.203927411480719,
+          "foot_heading_error_deg": -14.239504289742067,
+          "preimpact_foot_velocity_error_deg": -11.337296346149397,
+          "foot_speed_m_s": 3.9873524912192937,
+          "foot_contact_local_xy_m": [
+            0.06449761642553296,
+            0.013906395493519913
+          ],
+          "robot_ball_distance_m": 0.27586281656899053,
+          "release_robot_ball_distance_m": 0.6395390688641756
+        }
+      ]
+    },
+    {
+      "seed": 11470008,
+      "layout": 8,
+      "distance": 0.8,
+      "heading": 0.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 1.468,
+      "goal": false,
+      "classification": "timeout after foot contact",
+      "cause": "evaluation_horizon",
+      "first_sight_s": 0.14,
+      "vision_fraction": 0.8136666666666666,
+      "ball_y_range_m": [
+        -3.163238946120079,
+        0.11321446760179245
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.04597059157307977,
+      "terminal_ball_xy": [
+        4.206046415848438,
+        -3.163238946120079
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 1,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 261
+      },
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.23076923076923078,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        6.899709701538086,
+        4.516918659210205,
+        0.8320765495300293,
+        -0.5546608567237854
+      ],
+      "shots": [
+        {
+          "speed_m_s": 0.10826610791203406,
+          "error_angle_deg": 81.91943352460102,
+          "projected_goal_y_m": null,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.06706683968452595,
+            "error_angle_deg": -29.084495670480333,
+            "projected_goal_y_m": -4.504049810016394,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.09792844366588148,
+          "contact_height_above_ball_center_m": 0.04275368992550847,
+          "ball_at_touch_xy": [
+            -1.0043958926971777,
+            0.028911600680367005
+          ],
+          "knee_overlap": true,
+          "first_s": 1.468,
+          "last_s": 1.61,
+          "foot": "left",
+          "robot_heading_error_deg": -36.69859304196232,
+          "foot_heading_error_deg": -6.605444401902175,
+          "preimpact_foot_velocity_error_deg": -175.542630225985,
+          "foot_speed_m_s": 0.7479410759528704,
+          "foot_contact_local_xy_m": [
+            0.0035009902274453094,
+            -0.028796674404053226
+          ],
+          "robot_ball_distance_m": 0.23591804552534834,
+          "release_robot_ball_distance_m": 0.1645672417952409
+        }
+      ]
+    },
+    {
+      "seed": 11470009,
+      "layout": 9,
+      "distance": 0.8,
+      "heading": 0.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 1.82,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.16,
+      "vision_fraction": 0.7746759720837487,
+      "ball_y_range_m": [
+        -3.612886531383676,
+        0.984454111760916
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.07014750723641908,
+      "terminal_ball_xy": [
+        7.005156758600625,
+        -3.612886531383676
+      ],
+      "first_goal_cross_y": -3.612886531383676,
+      "foot_bouts": 2,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 69,
+        "right_knee_link": 22
+      },
+      "pre_first_foot_displacement_m": 0.011833628394320863,
+      "pre_first_halfsecond_vision_fraction": 0.0,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        5.951378345489502,
+        1.6413732767105103,
+        0.907396137714386,
+        -0.420276403427124
+      ],
+      "shots": [
+        {
+          "speed_m_s": 0.3285434462305113,
+          "error_angle_deg": 13.129462250542046,
+          "projected_goal_y_m": 1.37938292438109,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.4185983517625464,
+            "error_angle_deg": -13.62492040652681,
+            "projected_goal_y_m": -1.5359728353074291,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.09975117820546558,
+          "contact_height_above_ball_center_m": -0.06277218630818265,
+          "ball_at_touch_xy": [
+            0.9788726616336206,
+            0.9728184941004308
+          ],
+          "knee_overlap": true,
+          "first_s": 1.82,
+          "last_s": 1.866,
+          "foot": "right",
+          "robot_heading_error_deg": -14.796324344879134,
+          "foot_heading_error_deg": -26.796764044793907,
+          "preimpact_foot_velocity_error_deg": -0.8331230127469748,
+          "foot_speed_m_s": 1.126197917232079,
+          "foot_contact_local_xy_m": [
+            0.08177574662956556,
+            0.022395076639774966
+          ],
+          "robot_ball_distance_m": 0.07112915377099793,
+          "release_robot_ball_distance_m": 0.07685860155080979
+        },
+        {
+          "speed_m_s": 0.4752124230702589,
+          "error_angle_deg": -30.0545162623471,
+          "projected_goal_y_m": -3.8345166491281226,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.41587687521190836,
+            "error_angle_deg": -29.133949293829698,
+            "projected_goal_y_m": -3.6088974643483627,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.09957296503515543,
+          "contact_height_above_ball_center_m": -0.06372334188556794,
+          "ball_at_touch_xy": [
+            1.0766795104567954,
+            0.9783242478025853
+          ],
+          "knee_overlap": true,
+          "first_s": 2.096,
+          "last_s": 2.162,
+          "foot": "left",
+          "robot_heading_error_deg": -13.343294491323205,
+          "foot_heading_error_deg": -18.600777439346544,
+          "preimpact_foot_velocity_error_deg": -51.52224231457314,
+          "foot_speed_m_s": 0.436546064414792,
+          "foot_contact_local_xy_m": [
+            0.07784378907854421,
+            -0.02000130908879258
+          ],
+          "robot_ball_distance_m": 0.09046641659539552,
+          "release_robot_ball_distance_m": 0.1410552355396346
+        }
+      ]
+    },
+    {
+      "seed": 11470010,
+      "layout": 10,
+      "distance": 0.8,
+      "heading": 60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 1.99,
+      "goal": false,
+      "classification": "fall after foot contact",
+      "cause": "fall",
+      "first_sight_s": 2.7600000000000002,
+      "vision_fraction": 0.013888888888888888,
+      "ball_y_range_m": [
+        -0.20826680893535515,
+        -0.02973721572656688
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.2396236357606949,
+      "terminal_ball_xy": [
+        -0.40989466193636376,
+        -0.20826680893535515
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 1,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {
+        "right_knee_link": 3
+      },
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.0,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        8.011865615844727,
+        -1.4707694053649902,
+        0.9874285459518433,
+        0.15806588530540466
+      ],
+      "shots": [
+        {
+          "speed_m_s": 1.6988560568530628,
+          "error_angle_deg": -15.245589247285013,
+          "projected_goal_y_m": -2.1569917358122583,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.48599681688452373,
+            "error_angle_deg": -16.867400656612606,
+            "projected_goal_y_m": -2.3206398390914185,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.13170483464922259,
+          "contact_height_above_ball_center_m": -0.06526813648842349,
+          "ball_at_touch_xy": [
+            -1.0357256896356895,
+            -0.030008146860474434
+          ],
+          "knee_overlap": true,
+          "first_s": 1.99,
+          "last_s": 2.0220000000000002,
+          "foot": "right",
+          "robot_heading_error_deg": 8.686185945245514,
+          "foot_heading_error_deg": -43.09257802991887,
+          "preimpact_foot_velocity_error_deg": -8.668496449102301,
+          "foot_speed_m_s": 0.5947787165019837,
+          "foot_contact_local_xy_m": [
+            0.12348446548232583,
+            0.009418591143553617
+          ],
+          "robot_ball_distance_m": 0.2396236357606949,
+          "release_robot_ball_distance_m": 0.29641902894465244
+        }
+      ]
+    },
+    {
+      "seed": 11470011,
+      "layout": 11,
+      "distance": 0.8,
+      "heading": 60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": null,
+      "goal": false,
+      "classification": "no foot contact",
+      "cause": "evaluation_horizon",
+      "first_sight_s": 0.98,
+      "vision_fraction": 0.009333333333333334,
+      "ball_y_range_m": [
+        0.979140966648945,
+        0.979140966648945
+      ],
+      "effective": false,
+      "reached": false,
+      "min_robot_ball_m": 0.3295021245424707,
+      "terminal_ball_xy": [
+        1.035194798573368,
+        0.979140966648945
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 0,
+      "first_body_before_foot": null,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": null,
+      "pre_first_halfsecond_vision_fraction": null,
+      "first_touch_observed": null,
+      "shots": []
+    },
+    {
+      "seed": 11470012,
+      "layout": 6,
+      "distance": 0.8,
+      "heading": -60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 2.13,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.54,
+      "vision_fraction": 0.7357723577235772,
+      "ball_y_range_m": [
+        0.016595476923047997,
+        2.374878455130217
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.08941275597110285,
+      "terminal_ball_xy": [
+        7.002571987673245,
+        2.374878455130217
+      ],
+      "first_goal_cross_y": 2.374878455130217,
+      "foot_bouts": 1,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 20
+      },
+      "pre_first_foot_displacement_m": 0.01806872818981336,
+      "pre_first_halfsecond_vision_fraction": 0.7307692307692307,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        7.901734828948975,
+        -1.2858213186264038,
+        0.9855563640594482,
+        0.16934773325920105
+      ],
+      "shots": [
+        {
+          "speed_m_s": 3.542623573001826,
+          "error_angle_deg": 10.995742189010901,
+          "projected_goal_y_m": 1.4915410087275007,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 2.9664919109811936,
+            "error_angle_deg": 18.822839697511448,
+            "projected_goal_y_m": 2.374095981108275,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.1002226690011502,
+          "contact_height_above_ball_center_m": 0.005292486074934433,
+          "ball_at_touch_xy": [
+            -0.9532176172829069,
+            0.018592795227485085
+          ],
+          "knee_overlap": true,
+          "first_s": 2.13,
+          "last_s": 2.19,
+          "foot": "left",
+          "robot_heading_error_deg": 5.149591566405324,
+          "foot_heading_error_deg": -59.90456306937019,
+          "preimpact_foot_velocity_error_deg": 18.65765212684649,
+          "foot_speed_m_s": 2.140321675558706,
+          "foot_contact_local_xy_m": [
+            0.04604887531506275,
+            0.041271644653785196
+          ],
+          "robot_ball_distance_m": 0.09408405025093894,
+          "release_robot_ball_distance_m": 0.31925817647571036
+        }
+      ]
+    },
+    {
+      "seed": 11470013,
+      "layout": 7,
+      "distance": 0.8,
+      "heading": -60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 2.18,
+      "goal": false,
+      "classification": "fall after foot contact",
+      "cause": "fall",
+      "first_sight_s": 0.5,
+      "vision_fraction": 0.43410852713178294,
+      "ball_y_range_m": [
+        0.969968146005419,
+        1.1380078491320336
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.1192792167747781,
+      "terminal_ball_xy": [
+        1.7086308313288416,
+        1.1380078491320336
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 1,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 40
+      },
+      "pre_first_foot_displacement_m": 0.06186103273635384,
+      "pre_first_halfsecond_vision_fraction": 0.23076923076923078,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        5.8959784507751465,
+        -1.0951608419418335,
+        0.999153196811676,
+        0.04114442318677902
+      ],
+      "shots": [
+        {
+          "speed_m_s": 1.4448847405370195,
+          "error_angle_deg": 28.67418387728961,
+          "projected_goal_y_m": 2.917983913686493,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 1.4455358732733306,
+            "error_angle_deg": 30.28923294961471,
+            "projected_goal_y_m": 2.920259876476766,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.09911545880316243,
+          "contact_height_above_ball_center_m": 0.010782378633469258,
+          "ball_at_touch_xy": [
+            1.1090265858246366,
+            0.9709767352177304
+          ],
+          "knee_overlap": true,
+          "first_s": 2.18,
+          "last_s": 2.262,
+          "foot": "left",
+          "robot_heading_error_deg": 8.014785867733696,
+          "foot_heading_error_deg": -43.93500515709186,
+          "preimpact_foot_velocity_error_deg": 13.421685558159124,
+          "foot_speed_m_s": 2.167089013805816,
+          "foot_contact_local_xy_m": [
+            0.03055207425862315,
+            0.018299541436476885
+          ],
+          "robot_ball_distance_m": 0.12650212460783258,
+          "release_robot_ball_distance_m": 0.2766834453307101
+        }
+      ]
+    },
+    {
+      "seed": 11470014,
+      "layout": 8,
+      "distance": 0.8,
+      "heading": 0.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 1.274,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.08,
+      "vision_fraction": 0.5976095617529881,
+      "ball_y_range_m": [
+        -2.1539546238545966,
+        0.003760469501946473
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.39308238618148705,
+      "terminal_ball_xy": [
+        7.007172327698263,
+        -2.1539546238545966
+      ],
+      "first_goal_cross_y": -2.1539546238545966,
+      "foot_bouts": 1,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.3076923076923077,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        8.390430450439453,
+        0.19894810020923615,
+        0.9997234344482422,
+        -0.023517156019806862
+      ],
+      "shots": [
+        {
+          "speed_m_s": 1.1250802303076552,
+          "error_angle_deg": -17.184911570501544,
+          "projected_goal_y_m": -2.4559760557866026,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.9442636964373353,
+            "error_angle_deg": -15.529414543807594,
+            "projected_goal_y_m": -2.1520229796991797,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.10023187033154098,
+          "contact_height_above_ball_center_m": 0.06013797120354131,
+          "ball_at_touch_xy": [
+            -0.9944923581714101,
+            0.0033620056725200027
+          ],
+          "knee_overlap": false,
+          "first_s": 1.274,
+          "last_s": 1.276,
+          "foot": "left",
+          "robot_heading_error_deg": -2.819412612108092,
+          "foot_heading_error_deg": -27.007796849557522,
+          "preimpact_foot_velocity_error_deg": -7.8146916350368265,
+          "foot_speed_m_s": 5.37042809272387,
+          "foot_contact_local_xy_m": [
+            0.08554308336096889,
+            -0.01276303893116846
+          ],
+          "robot_ball_distance_m": 0.39776500344333365,
+          "release_robot_ball_distance_m": 0.4143945817251147
+        }
+      ]
+    },
+    {
+      "seed": 11470015,
+      "layout": 9,
+      "distance": 0.8,
+      "heading": 0.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 1.518,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.1,
+      "vision_fraction": 0.8116036505867015,
+      "ball_y_range_m": [
+        -1.6342910381938685,
+        1.0044321121490556
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.05018351326600105,
+      "terminal_ball_xy": [
+        7.00347451090863,
+        -1.6342910381938685
+      ],
+      "first_goal_cross_y": -1.6342910381938685,
+      "foot_bouts": 1,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 127
+      },
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.23076923076923078,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        5.367695331573486,
+        3.2653005123138428,
+        0.7523380517959595,
+        -0.6587772369384766
+      ],
+      "shots": [
+        {
+          "speed_m_s": 0.17205615608160196,
+          "error_angle_deg": 93.7060502680943,
+          "projected_goal_y_m": null,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.0234725058207377,
+            "error_angle_deg": null,
+            "projected_goal_y_m": null,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.09795812900045016,
+          "contact_height_above_ball_center_m": 0.010244597205933847,
+          "ball_at_touch_xy": [
+            1.0393602902609476,
+            0.9871765788723884
+          ],
+          "knee_overlap": true,
+          "first_s": 1.518,
+          "last_s": 1.604,
+          "foot": "left",
+          "robot_heading_error_deg": -36.69322146381648,
+          "foot_heading_error_deg": -7.712341775277587,
+          "preimpact_foot_velocity_error_deg": -169.84165717918884,
+          "foot_speed_m_s": 0.7050217418472747,
+          "foot_contact_local_xy_m": [
+            0.042514958754087416,
+            -0.02885907244281341
+          ],
+          "robot_ball_distance_m": 0.22498243827298653,
+          "release_robot_ball_distance_m": 0.1684860268424893
+        }
+      ]
+    },
+    {
+      "seed": 11470016,
+      "layout": 10,
+      "distance": 0.8,
+      "heading": 60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 1.95,
+      "goal": false,
+      "classification": "timeout after foot contact",
+      "cause": "evaluation_horizon",
+      "first_sight_s": 7.5200000000000005,
+      "vision_fraction": 0.59,
+      "ball_y_range_m": [
+        -2.9973407032492885,
+        -0.004665928455258408
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.22301671897082095,
+      "terminal_ball_xy": [
+        5.15554659275742,
+        -2.9973407032492885
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 1,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {
+        "right_knee_link": 7
+      },
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.0,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        7.858222961425781,
+        -1.816107988357544,
+        0.9793676733970642,
+        0.20208662748336792
+      ],
+      "shots": [
+        {
+          "speed_m_s": 0.15048615960550346,
+          "error_angle_deg": -9.132182773171394,
+          "projected_goal_y_m": -1.2761372644064255,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.11710608142522706,
+            "error_angle_deg": -26.268834251095612,
+            "projected_goal_y_m": -3.903106993322669,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.09881230998867778,
+          "contact_height_above_ball_center_m": -0.07602688302716429,
+          "ball_at_touch_xy": [
+            -0.9519454156763152,
+            -0.00502674455359701
+          ],
+          "knee_overlap": true,
+          "first_s": 1.95,
+          "last_s": 1.982,
+          "foot": "right",
+          "robot_heading_error_deg": 11.41257513350445,
+          "foot_heading_error_deg": -29.22408763326023,
+          "preimpact_foot_velocity_error_deg": 22.186582656110705,
+          "foot_speed_m_s": 0.470209005550744,
+          "foot_contact_local_xy_m": [
+            0.11619457886462611,
+            -0.005351224111367743
+          ],
+          "robot_ball_distance_m": 0.22301671897082095,
+          "release_robot_ball_distance_m": 0.2266830574132463
+        }
+      ]
+    },
+    {
+      "seed": 11470017,
+      "layout": 11,
+      "distance": 0.8,
+      "heading": 60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": null,
+      "goal": false,
+      "classification": "no foot contact",
+      "cause": "evaluation_horizon",
+      "first_sight_s": 5.66,
+      "vision_fraction": 0.006,
+      "ball_y_range_m": [
+        1.0083226762461184,
+        1.0083226762461184
+      ],
+      "effective": false,
+      "reached": true,
+      "min_robot_ball_m": 0.3662869821292686,
+      "terminal_ball_xy": [
+        0.9855191135319405,
+        1.0083226762461184
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 0,
+      "first_body_before_foot": null,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": null,
+      "pre_first_halfsecond_vision_fraction": null,
+      "first_touch_observed": null,
+      "shots": []
+    },
+    {
+      "seed": 11470018,
+      "layout": 6,
+      "distance": 0.8,
+      "heading": -60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 2.224,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.56,
+      "vision_fraction": 0.6652719665271967,
+      "ball_y_range_m": [
+        -0.005856369080949107,
+        1.951001612488973
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.13821026857839444,
+      "terminal_ball_xy": [
+        7.046548160221704,
+        1.951001612488973
+      ],
+      "first_goal_cross_y": 1.951001612488973,
+      "foot_bouts": 1,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 53
+      },
+      "pre_first_foot_displacement_m": 0.09534714833181693,
+      "pre_first_halfsecond_vision_fraction": 0.5384615384615384,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        7.849006175994873,
+        -0.9421887397766113,
+        0.9905354976654053,
+        0.13725684583187103
+      ],
+      "shots": [
+        {
+          "speed_m_s": 5.1769809187528715,
+          "error_angle_deg": 23.11332575730365,
+          "projected_goal_y_m": 3.1645013261228847,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 3.5104785846662425,
+            "error_angle_deg": 20.60349924252679,
+            "projected_goal_y_m": 2.4256780754368683,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.09992494101228343,
+          "contact_height_above_ball_center_m": 0.012176152105841234,
+          "ball_at_touch_xy": [
+            -0.867794431315927,
+            -0.0038392196941962847
+          ],
+          "knee_overlap": true,
+          "first_s": 2.224,
+          "last_s": 2.3040000000000003,
+          "foot": "left",
+          "robot_heading_error_deg": 3.870518687670531,
+          "foot_heading_error_deg": -58.21668283433237,
+          "preimpact_foot_velocity_error_deg": 7.198849852850873,
+          "foot_speed_m_s": 1.9097540276227842,
+          "foot_contact_local_xy_m": [
+            0.03262508414571588,
+            0.03117118492300616
+          ],
+          "robot_ball_distance_m": 0.14232200700415013,
+          "release_robot_ball_distance_m": 0.5053449077072777
+        }
+      ]
+    },
+    {
+      "seed": 11470019,
+      "layout": 7,
+      "distance": 0.8,
+      "heading": -60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 1.484,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.56,
+      "vision_fraction": 0.15441176470588236,
+      "ball_y_range_m": [
+        0.9893752004522153,
+        2.9222549219672187
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.39682054694933805,
+      "terminal_ball_xy": [
+        7.0291951190761575,
+        2.9222549219672187
+      ],
+      "first_goal_cross_y": 2.9222549219672187,
+      "foot_bouts": 1,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.8461538461538461,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        6.354817867279053,
+        0.6451814770698547,
+        0.9721208214759827,
+        -0.23448042571544647
+      ],
+      "shots": [
+        {
+          "speed_m_s": 1.8560645060744179,
+          "error_angle_deg": 29.140868072427995,
+          "projected_goal_y_m": 3.065338783297813,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 1.584094480991155,
+            "error_angle_deg": 29.475324046931338,
+            "projected_goal_y_m": 2.9128423842023237,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.09947674239768121,
+          "contact_height_above_ball_center_m": 0.049236926745186094,
+          "ball_at_touch_xy": [
+            1.049365521330787,
+            0.9897950972686727
+          ],
+          "knee_overlap": false,
+          "first_s": 1.484,
+          "last_s": 1.508,
+          "foot": "left",
+          "robot_heading_error_deg": -4.9991962186541485,
+          "foot_heading_error_deg": -13.16677733290515,
+          "preimpact_foot_velocity_error_deg": -9.93577584833233,
+          "foot_speed_m_s": 4.734275267220904,
+          "foot_contact_local_xy_m": [
+            0.10741982261973235,
+            0.04220042887037105
+          ],
+          "robot_ball_distance_m": 0.39682054694933805,
+          "release_robot_ball_distance_m": 0.4697334077778818
+        }
+      ]
+    },
+    {
+      "seed": 11470020,
+      "layout": 8,
+      "distance": 0.8,
+      "heading": 0.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 1.266,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.2,
+      "vision_fraction": 0.6732673267326733,
+      "ball_y_range_m": [
+        -2.0926769346582863,
+        -0.03515574236064954
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.3742726584525733,
+      "terminal_ball_xy": [
+        7.0076881215569,
+        -2.0926769346582863
+      ],
+      "first_goal_cross_y": -2.0926769346582863,
+      "foot_bouts": 1,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.6538461538461539,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        8.358528137207031,
+        0.35667675733566284,
+        0.9993274807929993,
+        -0.0366685651242733
+      ],
+      "shots": [
+        {
+          "speed_m_s": 2.350203001071435,
+          "error_angle_deg": -14.578935434220243,
+          "projected_goal_y_m": -2.041746400387246,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 1.7100677065608134,
+            "error_angle_deg": -15.635034064294945,
+            "projected_goal_y_m": -2.0906975497848213,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.10784029927826128,
+          "contact_height_above_ball_center_m": 0.03689526310887245,
+          "ball_at_touch_xy": [
+            -0.9865851538072492,
+            -0.035402097478749124
+          ],
+          "knee_overlap": false,
+          "first_s": 1.266,
+          "last_s": 1.274,
+          "foot": "left",
+          "robot_heading_error_deg": -2.977909587392727,
+          "foot_heading_error_deg": -19.417211503276338,
+          "preimpact_foot_velocity_error_deg": -10.491736010746484,
+          "foot_speed_m_s": 4.583545936517357,
+          "foot_contact_local_xy_m": [
+            0.15527036005540448,
+            0.011981617893582264
+          ],
+          "robot_ball_distance_m": 0.3742726584525733,
+          "release_robot_ball_distance_m": 0.4630056369284292
+        }
+      ]
+    },
+    {
+      "seed": 11470021,
+      "layout": 9,
+      "distance": 0.8,
+      "heading": 0.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 1.494,
+      "goal": false,
+      "classification": "timeout after foot contact",
+      "cause": "evaluation_horizon",
+      "first_sight_s": 0.12,
+      "vision_fraction": 0.020666666666666667,
+      "ball_y_range_m": [
+        -1.9310829914843115,
+        1.0898151465438963
+      ],
+      "effective": false,
+      "reached": true,
+      "min_robot_ball_m": 0.00855128812940629,
+      "terminal_ball_xy": [
+        -6.654312362495777,
+        -1.9310829914843115
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 2,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 339,
+        "right_knee_link": 218
+      },
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.15384615384615385,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        5.733785152435303,
+        2.609530210494995,
+        0.8240218162536621,
+        -0.5665580630302429
+      ],
+      "shots": [
+        {
+          "speed_m_s": 0.08469533925915372,
+          "error_angle_deg": 94.15263620018702,
+          "projected_goal_y_m": null,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.14770889315220004,
+            "error_angle_deg": 7.30910668825039,
+            "projected_goal_y_m": 0.775267254820044,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.09719329874732575,
+          "contact_height_above_ball_center_m": 0.031719077769280096,
+          "ball_at_touch_xy": [
+            1.0282185957122494,
+            1.022012772576785
+          ],
+          "knee_overlap": true,
+          "first_s": 1.494,
+          "last_s": 1.578,
+          "foot": "left",
+          "robot_heading_error_deg": -30.420392003626503,
+          "foot_heading_error_deg": -1.0055234706203837,
+          "preimpact_foot_velocity_error_deg": -157.6333432829008,
+          "foot_speed_m_s": 0.6666819424265397,
+          "foot_contact_local_xy_m": [
+            0.006618093085835881,
+            -0.03073026209231388
+          ],
+          "robot_ball_distance_m": 0.2190465192404091,
+          "release_robot_ball_distance_m": 0.15038178254152818
+        },
+        {
+          "speed_m_s": 0.20481172963238908,
+          "error_angle_deg": -144.13812891545518,
+          "projected_goal_y_m": null,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.20974655409064696,
+            "error_angle_deg": -153.68906658560252,
+            "projected_goal_y_m": null,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.09870468682868869,
+          "contact_height_above_ball_center_m": -0.04377769227596462,
+          "ball_at_touch_xy": [
+            1.109680656820343,
+            1.0631960873057948
+          ],
+          "knee_overlap": false,
+          "first_s": 7.662,
+          "last_s": 7.692,
+          "foot": "left",
+          "robot_heading_error_deg": -12.871360291534822,
+          "foot_heading_error_deg": -13.226976926963815,
+          "preimpact_foot_velocity_error_deg": -135.36468920641258,
+          "foot_speed_m_s": 0.10394512059471843,
+          "foot_contact_local_xy_m": [
+            -0.04488726847980076,
+            -0.02325689961302112
+          ],
+          "robot_ball_distance_m": 0.18772341226995706,
+          "release_robot_ball_distance_m": 0.2240885562680311
+        }
+      ]
+    },
+    {
+      "seed": 11470022,
+      "layout": 10,
+      "distance": 0.8,
+      "heading": 60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": null,
+      "goal": false,
+      "classification": "no foot contact",
+      "cause": "out",
+      "first_sight_s": 7.58,
+      "vision_fraction": 0.008703220191470844,
+      "ball_y_range_m": [
+        -4.502226792458513,
+        0.02521436021392547
+      ],
+      "effective": false,
+      "reached": true,
+      "min_robot_ball_m": 0.1427916387729592,
+      "terminal_ball_xy": [
+        2.694580297166023,
+        -4.502226792458513
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 0,
+      "first_body_before_foot": null,
+      "nonfoot_contact_bodies": {
+        "right_knee_link": 16
+      },
+      "pre_first_foot_displacement_m": null,
+      "pre_first_halfsecond_vision_fraction": null,
+      "first_touch_observed": null,
+      "shots": []
+    },
+    {
+      "seed": 11470023,
+      "layout": 11,
+      "distance": 0.8,
+      "heading": 60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": null,
+      "goal": false,
+      "classification": "no foot contact",
+      "cause": "evaluation_horizon",
+      "first_sight_s": 0.86,
+      "vision_fraction": 0.013333333333333334,
+      "ball_y_range_m": [
+        0.9832208709271505,
+        0.9832208709271505
+      ],
+      "effective": false,
+      "reached": false,
+      "min_robot_ball_m": 0.35660770565020444,
+      "terminal_ball_xy": [
+        0.9657962391746178,
+        0.9832208709271505
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 0,
+      "first_body_before_foot": null,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": null,
+      "pre_first_halfsecond_vision_fraction": null,
+      "first_touch_observed": null,
+      "shots": []
+    },
+    {
+      "seed": 11470024,
+      "layout": 6,
+      "distance": 0.8,
+      "heading": -60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 1.8860000000000001,
+      "goal": false,
+      "classification": "fall after foot contact",
+      "cause": "fall",
+      "first_sight_s": 0.56,
+      "vision_fraction": 0.3816793893129771,
+      "ball_y_range_m": [
+        -0.016333049487149476,
+        0.9204291638271433
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.19377994072087573,
+      "terminal_ball_xy": [
+        0.0032329868901041082,
+        0.9204291638271433
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 1,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 14
+      },
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.46153846153846156,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        7.797456741333008,
+        -2.356477975845337,
+        0.951644241809845,
+        0.3072023093700409
+      ],
+      "shots": [
+        {
+          "speed_m_s": 3.2907597508429443,
+          "error_angle_deg": 42.96382387149924,
+          "projected_goal_y_m": 7.171205401641607,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 1.6290890442009713,
+            "error_angle_deg": 48.37902233385947,
+            "projected_goal_y_m": 7.8268903151462315,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.10292607320906284,
+          "contact_height_above_ball_center_m": -0.015329911868308649,
+          "ball_at_touch_xy": [
+            -0.9952513328750472,
+            -0.015723306132138588
+          ],
+          "knee_overlap": true,
+          "first_s": 1.8860000000000001,
+          "last_s": 1.924,
+          "foot": "left",
+          "robot_heading_error_deg": 17.382281179783284,
+          "foot_heading_error_deg": -24.698028172240132,
+          "preimpact_foot_velocity_error_deg": -6.2809136369225005,
+          "foot_speed_m_s": 4.073490315316544,
+          "foot_contact_local_xy_m": [
+            0.0678867916771091,
+            0.04229422035879927
+          ],
+          "robot_ball_distance_m": 0.19377994072087573,
+          "release_robot_ball_distance_m": 0.4077448966030025
+        }
+      ]
+    },
+    {
+      "seed": 11470025,
+      "layout": 7,
+      "distance": 0.8,
+      "heading": -60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 1.6600000000000001,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.62,
+      "vision_fraction": 0.5314009661835749,
+      "ball_y_range_m": [
+        0.9975348284089383,
+        4.312322355217085
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.27579426890244946,
+      "terminal_ball_xy": [
+        7.01321375661393,
+        4.312322355217085
+      ],
+      "first_goal_cross_y": 4.312322355217085,
+      "foot_bouts": 1,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.6923076923076923,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        6.3307061195373535,
+        -0.4707674980163574,
+        0.9977549910545349,
+        -0.06697014719247818
+      ],
+      "shots": [
+        {
+          "speed_m_s": 4.836405135091954,
+          "error_angle_deg": 35.85085343078535,
+          "projected_goal_y_m": 3.734412987414826,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 4.836405135091954,
+            "error_angle_deg": 43.050800352800884,
+            "projected_goal_y_m": 3.734412987414819,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.24105490793157006,
+          "contact_height_above_ball_center_m": -0.030614456115707026,
+          "ball_at_touch_xy": [
+            0.975252688669838,
+            0.9978186653078421
+          ],
+          "knee_overlap": false,
+          "first_s": 1.6600000000000001,
+          "last_s": 1.702,
+          "foot": "left",
+          "robot_heading_error_deg": 6.202495110960665,
+          "foot_heading_error_deg": -12.635070778828574,
+          "preimpact_foot_velocity_error_deg": -7.052565219497847,
+          "foot_speed_m_s": 4.2637040239799,
+          "foot_contact_local_xy_m": [
+            0.08395173578158456,
+            0.019112802493373507
+          ],
+          "robot_ball_distance_m": 0.27579426890244946,
+          "release_robot_ball_distance_m": 0.6070355698401484
+        }
+      ]
+    },
+    {
+      "seed": 11470026,
+      "layout": 8,
+      "distance": 0.8,
+      "heading": 0.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 1.464,
+      "goal": false,
+      "classification": "timeout after foot contact",
+      "cause": "evaluation_horizon",
+      "first_sight_s": 0.12,
+      "vision_fraction": 0.788,
+      "ball_y_range_m": [
+        -0.01858954074699243,
+        3.8229324520457415
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.1656772537728237,
+      "terminal_ball_xy": [
+        3.167745563816373,
+        3.8229324520457415
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 2,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.15384615384615385,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        7.642570495605469,
+        3.1869468688964844,
+        0.9242700934410095,
+        -0.38173919916152954
+      ],
+      "shots": [
+        {
+          "speed_m_s": 0.2617233825869445,
+          "error_angle_deg": 135.10741563288724,
+          "projected_goal_y_m": null,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.26299082070164687,
+            "error_angle_deg": 135.14515783660613,
+            "projected_goal_y_m": null,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.09957142960417203,
+          "contact_height_above_ball_center_m": 0.07257223070391733,
+          "ball_at_touch_xy": [
+            -0.9627398217673531,
+            -0.01866677292305613
+          ],
+          "knee_overlap": false,
+          "first_s": 1.464,
+          "last_s": 1.81,
+          "foot": "left",
+          "robot_heading_error_deg": -28.548677688911482,
+          "foot_heading_error_deg": -7.597560357873468,
+          "preimpact_foot_velocity_error_deg": -134.93260718453914,
+          "foot_speed_m_s": 0.812369842323391,
+          "foot_contact_local_xy_m": [
+            0.044713140778913196,
+            -0.027890865617257468
+          ],
+          "robot_ball_distance_m": 0.30823229009495934,
+          "release_robot_ball_distance_m": 0.23513784841306812
+        },
+        {
+          "speed_m_s": 0.4065385285432682,
+          "error_angle_deg": -24.294850803578807,
+          "projected_goal_y_m": -3.6170769835639196,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.09717756032538617,
+            "error_angle_deg": 42.74180725433537,
+            "projected_goal_y_m": 7.317903452397157,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.10990300854601764,
+          "contact_height_above_ball_center_m": -0.07115528473967198,
+          "ball_at_touch_xy": [
+            -1.0274001620266207,
+            0.0657055544810434
+          ],
+          "knee_overlap": false,
+          "first_s": 2.11,
+          "last_s": 2.174,
+          "foot": "left",
+          "robot_heading_error_deg": -18.64340651737456,
+          "foot_heading_error_deg": -12.5454852049171,
+          "preimpact_foot_velocity_error_deg": -48.24366581418545,
+          "foot_speed_m_s": 0.5251893760963685,
+          "foot_contact_local_xy_m": [
+            0.1068385080542868,
+            -0.008902401799656564
+          ],
+          "robot_ball_distance_m": 0.1674854912954496,
+          "release_robot_ball_distance_m": 0.18880777339791452
+        }
+      ]
+    },
+    {
+      "seed": 11470027,
+      "layout": 9,
+      "distance": 0.8,
+      "heading": 0.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 2.5180000000000002,
+      "goal": false,
+      "classification": "timeout after foot contact",
+      "cause": "evaluation_horizon",
+      "first_sight_s": 0.12,
+      "vision_fraction": 0.8073333333333333,
+      "ball_y_range_m": [
+        -3.78907248962358,
+        1.0396099890630819
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.03478081260717297,
+      "terminal_ball_xy": [
+        6.0512261734761745,
+        -3.78907248962358
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 1,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 231,
+        "right_knee_link": 120
+      },
+      "pre_first_foot_displacement_m": 0.09353981976264941,
+      "pre_first_halfsecond_vision_fraction": 0.0,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        5.992053031921387,
+        1.2759795188903809,
+        0.928851306438446,
+        -0.3704528212547302
+      ],
+      "shots": [
+        {
+          "speed_m_s": 0.12025908169905075,
+          "error_angle_deg": -34.31198451770503,
+          "projected_goal_y_m": -4.683312086233063,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.12024859530237798,
+            "error_angle_deg": -34.4611439193444,
+            "projected_goal_y_m": -4.687249105117196,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.09971052475441058,
+          "contact_height_above_ball_center_m": -0.07647202220280096,
+          "ball_at_touch_xy": [
+            1.0328080569117108,
+            0.9630402934162327
+          ],
+          "knee_overlap": false,
+          "first_s": 2.5180000000000002,
+          "last_s": 2.574,
+          "foot": "right",
+          "robot_heading_error_deg": -12.540240195023422,
+          "foot_heading_error_deg": 0.8032710575693268,
+          "preimpact_foot_velocity_error_deg": -64.18579576858802,
+          "foot_speed_m_s": 0.030027837642818453,
+          "foot_contact_local_xy_m": [
+            0.10389284862676362,
+            0.012520068659338218
+          ],
+          "robot_ball_distance_m": 0.10390205157820208,
+          "release_robot_ball_distance_m": 0.1178772716125711
+        }
+      ]
+    },
+    {
+      "seed": 11470028,
+      "layout": 10,
+      "distance": 0.8,
+      "heading": 60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": null,
+      "goal": false,
+      "classification": "no foot contact",
+      "cause": "fall",
+      "first_sight_s": 4.6000000000000005,
+      "vision_fraction": 0.013422818791946308,
+      "ball_y_range_m": [
+        0.02201322771405691,
+        0.02201322771405691
+      ],
+      "effective": false,
+      "reached": true,
+      "min_robot_ball_m": 0.2590386625240869,
+      "terminal_ball_xy": [
+        -0.9656743049955058,
+        0.02201322771405691
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 0,
+      "first_body_before_foot": null,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": null,
+      "pre_first_halfsecond_vision_fraction": null,
+      "first_touch_observed": null,
+      "shots": []
+    },
+    {
+      "seed": 11470029,
+      "layout": 11,
+      "distance": 0.8,
+      "heading": 60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": null,
+      "goal": false,
+      "classification": "no foot contact",
+      "cause": "evaluation_horizon",
+      "first_sight_s": 2.42,
+      "vision_fraction": 0.006,
+      "ball_y_range_m": [
+        1.0225301628289236,
+        1.0225301628289236
+      ],
+      "effective": false,
+      "reached": false,
+      "min_robot_ball_m": 0.3416495971811763,
+      "terminal_ball_xy": [
+        0.9557592787415254,
+        1.0225301628289236
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 0,
+      "first_body_before_foot": null,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": null,
+      "pre_first_halfsecond_vision_fraction": null,
+      "first_touch_observed": null,
+      "shots": []
+    },
+    {
+      "seed": 11470030,
+      "layout": 6,
+      "distance": 0.8,
+      "heading": -60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 2.114,
+      "goal": false,
+      "classification": "fall after foot contact",
+      "cause": "fall",
+      "first_sight_s": 0.6,
+      "vision_fraction": 0.515625,
+      "ball_y_range_m": [
+        0.0035076002022298345,
+        0.4453687288867763
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.11753918526950272,
+      "terminal_ball_xy": [
+        -0.10439608635485097,
+        0.4453687288867763
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 1,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 23
+      },
+      "pre_first_foot_displacement_m": 0.020223417591195832,
+      "pre_first_halfsecond_vision_fraction": 0.7307692307692307,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        7.675927639007568,
+        -2.1170265674591064,
+        0.9600984454154968,
+        0.27966219186782837
+      ],
+      "shots": [
+        {
+          "speed_m_s": 2.11996601321548,
+          "error_angle_deg": 31.60814323293989,
+          "projected_goal_y_m": 4.694723980657586,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 2.1207708361640005,
+            "error_angle_deg": 33.563276314861156,
+            "projected_goal_y_m": 4.700618235693746,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.09932569503438478,
+          "contact_height_above_ball_center_m": 0.011644449565056558,
+          "ball_at_touch_xy": [
+            -0.9361578745802622,
+            0.006852154386292482
+          ],
+          "knee_overlap": true,
+          "first_s": 2.114,
+          "last_s": 2.206,
+          "foot": "left",
+          "robot_heading_error_deg": 6.456322631884755,
+          "foot_heading_error_deg": -47.562172765407446,
+          "preimpact_foot_velocity_error_deg": 10.006574163364078,
+          "foot_speed_m_s": 2.427044150402204,
+          "foot_contact_local_xy_m": [
+            0.02194382313058568,
+            0.009003815129884355
+          ],
+          "robot_ball_distance_m": 0.1230336071142791,
+          "release_robot_ball_distance_m": 0.32024908803955393
+        }
+      ]
+    },
+    {
+      "seed": 11470031,
+      "layout": 7,
+      "distance": 0.8,
+      "heading": -60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 1.6540000000000001,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.5,
+      "vision_fraction": 0.4785276073619632,
+      "ball_y_range_m": [
+        0.9603300732014532,
+        2.106157823814697
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.25419547566423045,
+      "terminal_ball_xy": [
+        7.034131762390939,
+        2.106157823814697
+      ],
+      "first_goal_cross_y": 2.106157823814697,
+      "foot_bouts": 1,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.5769230769230769,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        6.279496669769287,
+        -0.08670914173126221,
+        0.9924195408821106,
+        -0.12289607524871826
+      ],
+      "shots": [
+        {
+          "speed_m_s": 6.263639524069833,
+          "error_angle_deg": 18.76505462566788,
+          "projected_goal_y_m": 1.8162386490679636,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 6.263639524069833,
+            "error_angle_deg": 23.996373504536454,
+            "projected_goal_y_m": 1.8162386490679627,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.22330323030266233,
+          "contact_height_above_ball_center_m": -0.02001776647865168,
+          "ball_at_touch_xy": [
+            1.0171414744263947,
+            0.9603802217840495
+          ],
+          "knee_overlap": false,
+          "first_s": 1.6540000000000001,
+          "last_s": 1.696,
+          "foot": "left",
+          "robot_heading_error_deg": -1.2130107093442644,
+          "foot_heading_error_deg": -15.339357960812402,
+          "preimpact_foot_velocity_error_deg": -5.095532545253957,
+          "foot_speed_m_s": 3.7642077484581407,
+          "foot_contact_local_xy_m": [
+            0.04170044130120937,
+            0.010143434367668906
+          ],
+          "robot_ball_distance_m": 0.2623807586839699,
+          "release_robot_ball_distance_m": 0.7059202932875609
+        }
+      ]
+    },
+    {
+      "seed": 11470032,
+      "layout": 8,
+      "distance": 0.8,
+      "heading": 0.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 1.274,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.12,
+      "vision_fraction": 0.5850746268656717,
+      "ball_y_range_m": [
+        -2.173846238298068,
+        -0.043071186319396416
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.3830726596104541,
+      "terminal_ball_xy": [
+        7.01153751611026,
+        -2.173846238298068
+      ],
+      "first_goal_cross_y": -2.173846238298068,
+      "foot_bouts": 1,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.34615384615384615,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        8.350265502929688,
+        0.4424099624156952,
+        0.9989321827888489,
+        -0.046201061457395554
+      ],
+      "shots": [
+        {
+          "speed_m_s": 2.0489897810916786,
+          "error_angle_deg": -15.433809877649521,
+          "projected_goal_y_m": -2.1717057751574513,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 1.5162112082534789,
+            "error_angle_deg": -16.06683933283294,
+            "projected_goal_y_m": -2.1707683349881135,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.10369334287720938,
+          "contact_height_above_ball_center_m": 0.04375763652953264,
+          "ball_at_touch_xy": [
+            -0.973249846541281,
+            -0.04335323711045542
+          ],
+          "knee_overlap": false,
+          "first_s": 1.274,
+          "last_s": 1.28,
+          "foot": "left",
+          "robot_heading_error_deg": -4.52580519221078,
+          "foot_heading_error_deg": -24.620544017964704,
+          "preimpact_foot_velocity_error_deg": -7.364333907239267,
+          "foot_speed_m_s": 5.150635837187478,
+          "foot_contact_local_xy_m": [
+            0.0843354380205613,
+            -0.01256922897310327
+          ],
+          "robot_ball_distance_m": 0.39107516713133067,
+          "release_robot_ball_distance_m": 0.4456419579564338
+        }
+      ]
+    },
+    {
+      "seed": 11470033,
+      "layout": 9,
+      "distance": 0.8,
+      "heading": 0.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 1.484,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.1,
+      "vision_fraction": 0.7223476297968398,
+      "ball_y_range_m": [
+        -1.631206536092368,
+        1.0812456135439792
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.08773727419253453,
+      "terminal_ball_xy": [
+        7.000250354590498,
+        -1.631206536092368
+      ],
+      "first_goal_cross_y": -1.631206536092368,
+      "foot_bouts": 3,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 20
+      },
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.15384615384615385,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        6.050093173980713,
+        2.069772481918335,
+        0.8785686492919922,
+        -0.4776161015033722
+      ],
+      "shots": [
+        {
+          "speed_m_s": 0.14184903350493047,
+          "error_angle_deg": 141.3142744703192,
+          "projected_goal_y_m": null,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.49046655403013983,
+            "error_angle_deg": 35.988316701396,
+            "projected_goal_y_m": 4.02181476682483,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.09960800163110882,
+          "contact_height_above_ball_center_m": 0.057656039388981103,
+          "ball_at_touch_xy": [
+            0.9526260878657282,
+            1.0095611387376862
+          ],
+          "knee_overlap": false,
+          "first_s": 1.484,
+          "last_s": 1.6320000000000001,
+          "foot": "left",
+          "robot_heading_error_deg": -21.841883458808493,
+          "foot_heading_error_deg": 4.151584630290142,
+          "preimpact_foot_velocity_error_deg": -138.2515361521579,
+          "foot_speed_m_s": 0.7929553446626051,
+          "foot_contact_local_xy_m": [
+            -0.0025254230034198314,
+            -0.03374872149800461
+          ],
+          "robot_ball_distance_m": 0.25201661416464155,
+          "release_robot_ball_distance_m": 0.13535075973967647
+        },
+        {
+          "speed_m_s": 0.5993421189973707,
+          "error_angle_deg": 31.482206901690983,
+          "projected_goal_y_m": 3.437860168685204,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.5090098527505961,
+            "error_angle_deg": -0.12639739005252784,
+            "projected_goal_y_m": -0.01367757959540361,
+            "aimed_inside": true
+          },
+          "release_z_m": 0.10506900199262505,
+          "contact_height_above_ball_center_m": -0.04647112358203771,
+          "ball_at_touch_xy": [
+            0.9432511534026191,
+            1.0534743066562866
+          ],
+          "knee_overlap": false,
+          "first_s": 1.754,
+          "last_s": 1.764,
+          "foot": "right",
+          "robot_heading_error_deg": -14.80230392686978,
+          "foot_heading_error_deg": -44.77390825598569,
+          "preimpact_foot_velocity_error_deg": -5.614224006901851,
+          "foot_speed_m_s": 2.5733428073978803,
+          "foot_contact_local_xy_m": [
+            -0.04217363522157196,
+            0.023464820749583906
+          ],
+          "robot_ball_distance_m": 0.09781084658438918,
+          "release_robot_ball_distance_m": 0.0999005588800063
+        },
+        {
+          "speed_m_s": 1.6879482420868823,
+          "error_angle_deg": -16.202495859966064,
+          "projected_goal_y_m": -1.8372976513544168,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.9765502004626615,
+            "error_angle_deg": -13.759841256984938,
+            "projected_goal_y_m": -1.4652626440400884,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.10032207637727356,
+          "contact_height_above_ball_center_m": -0.043688843229936644,
+          "ball_at_touch_xy": [
+            1.0007463436719852,
+            1.0802577350372158
+          ],
+          "knee_overlap": true,
+          "first_s": 1.9060000000000001,
+          "last_s": 1.99,
+          "foot": "left",
+          "robot_heading_error_deg": -10.217685868952842,
+          "foot_heading_error_deg": 1.8923466629149754,
+          "preimpact_foot_velocity_error_deg": -48.120689866084646,
+          "foot_speed_m_s": 0.8553280674567585,
+          "foot_contact_local_xy_m": [
+            0.07810164751764757,
+            -0.01938647369804276
+          ],
+          "robot_ball_distance_m": 0.08773727419253453,
+          "release_robot_ball_distance_m": 0.19876566653149963
+        }
+      ]
+    },
+    {
+      "seed": 11470034,
+      "layout": 10,
+      "distance": 0.8,
+      "heading": 60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": null,
+      "goal": false,
+      "classification": "no foot contact",
+      "cause": "evaluation_horizon",
+      "first_sight_s": 21.66,
+      "vision_fraction": 0.012,
+      "ball_y_range_m": [
+        -0.0066761648639360825,
+        1.163731532251403
+      ],
+      "effective": false,
+      "reached": true,
+      "min_robot_ball_m": 0.16046534591436878,
+      "terminal_ball_xy": [
+        1.0410541302282756,
+        1.163731532251403
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 0,
+      "first_body_before_foot": null,
+      "nonfoot_contact_bodies": {
+        "right_knee_link": 51
+      },
+      "pre_first_foot_displacement_m": null,
+      "pre_first_halfsecond_vision_fraction": null,
+      "first_touch_observed": null,
+      "shots": []
+    },
+    {
+      "seed": 11470035,
+      "layout": 11,
+      "distance": 0.8,
+      "heading": 60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": null,
+      "goal": false,
+      "classification": "no foot contact",
+      "cause": "evaluation_horizon",
+      "first_sight_s": 0.3,
+      "vision_fraction": 0.012,
+      "ball_y_range_m": [
+        1.049550823194368,
+        1.049550823194368
+      ],
+      "effective": false,
+      "reached": false,
+      "min_robot_ball_m": 0.3538126724263939,
+      "terminal_ball_xy": [
+        1.0063289863081764,
+        1.049550823194368
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 0,
+      "first_body_before_foot": null,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": null,
+      "pre_first_halfsecond_vision_fraction": null,
+      "first_touch_observed": null,
+      "shots": []
+    },
+    {
+      "seed": 11470000,
+      "layout": 12,
+      "distance": 1.5,
+      "heading": -60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 2.512,
+      "goal": true,
+      "classification": "goal",
+      "cause": "goal",
+      "first_sight_s": 0.58,
+      "vision_fraction": 0.7009646302250804,
+      "ball_y_range_m": [
+        -0.13829570003555197,
+        0.09027531549114437
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.14597726387401763,
+      "terminal_ball_xy": [
+        7.495047073866269,
+        -0.13829570003555197
+      ],
+      "first_goal_cross_y": -0.08590591277967281,
+      "foot_bouts": 3,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.6923076923076923,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        6.68269681930542,
+        -5.118063926696777,
+        0.7878432869911194,
+        0.615875780582428
+      ],
+      "shots": [
+        {
+          "speed_m_s": 0.32000186365798744,
+          "error_angle_deg": 25.24241334272883,
+          "projected_goal_y_m": 3.7608340421156408,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.1479290947206095,
+            "error_angle_deg": 10.092962368959315,
+            "projected_goal_y_m": 1.4132987761626983,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.10000676170765273,
+          "contact_height_above_ball_center_m": -0.0014537427824722893,
+          "ball_at_touch_xy": [
+            -0.9969195839684898,
+            -0.030835037307436072
+          ],
+          "knee_overlap": false,
+          "first_s": 2.512,
+          "last_s": 2.536,
+          "foot": "right",
+          "robot_heading_error_deg": 42.64775425498355,
+          "foot_heading_error_deg": -17.676351816879006,
+          "preimpact_foot_velocity_error_deg": 34.56629802331926,
+          "foot_speed_m_s": 0.767022098276957,
+          "foot_contact_local_xy_m": [
+            0.10180546796977287,
+            0.02861170770847885
+          ],
+          "robot_ball_distance_m": 0.38923419198070885,
+          "release_robot_ball_distance_m": 0.3646390453515896
+        },
+        {
+          "speed_m_s": 0.6683891236977746,
+          "error_angle_deg": 76.21504555105386,
+          "projected_goal_y_m": 31.812529682092702,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.605996384491659,
+            "error_angle_deg": 63.79915813057717,
+            "projected_goal_y_m": 15.861668998852771,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.10911768612822571,
+          "contact_height_above_ball_center_m": -0.06761306480996948,
+          "ball_at_touch_xy": [
+            -0.9289383878053529,
+            -0.00793636166401006
+          ],
+          "knee_overlap": false,
+          "first_s": 2.842,
+          "last_s": 2.852,
+          "foot": "right",
+          "robot_heading_error_deg": 35.12246522373338,
+          "foot_heading_error_deg": 11.173904248683296,
+          "preimpact_foot_velocity_error_deg": 10.640411593166062,
+          "foot_speed_m_s": 0.5894284500881668,
+          "foot_contact_local_xy_m": [
+            0.09571522415828819,
+            0.02581672283957027
+          ],
+          "robot_ball_distance_m": 0.15273833444300314,
+          "release_robot_ball_distance_m": 0.15081314147804947
+        },
+        {
+          "speed_m_s": 6.055251777599958,
+          "error_angle_deg": 0.3482000573535057,
+          "projected_goal_y_m": 0.04530132790599012,
+          "aimed_inside": true,
+          "quarter_second_ray": {
+            "speed_m_s": 6.055251777599958,
+            "error_angle_deg": 0.4239677130848199,
+            "projected_goal_y_m": 0.045301327905989605,
+            "aimed_inside": true
+          },
+          "release_z_m": 0.2774111087740066,
+          "contact_height_above_ball_center_m": -0.04790523135873008,
+          "ball_at_touch_xy": [
+            -0.9125402343556389,
+            0.05372919254446747
+          ],
+          "knee_overlap": false,
+          "first_s": 2.94,
+          "last_s": 3.0060000000000002,
+          "foot": "right",
+          "robot_heading_error_deg": 12.405865537891716,
+          "foot_heading_error_deg": 27.0570026270634,
+          "preimpact_foot_velocity_error_deg": 37.00260122007552,
+          "foot_speed_m_s": 0.5446021399292856,
+          "foot_contact_local_xy_m": [
+            0.09018795227479291,
+            0.019041468049441033
+          ],
+          "robot_ball_distance_m": 0.17492459953683262,
+          "release_robot_ball_distance_m": 0.6300617985508242
+        }
+      ]
+    },
+    {
+      "seed": 11470001,
+      "layout": 13,
+      "distance": 1.5,
+      "heading": -60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 2.98,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.54,
+      "vision_fraction": 0.6182965299684543,
+      "ball_y_range_m": [
+        -1.9118812054636403,
+        1.0269184432475842
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.018992426455463514,
+      "terminal_ball_xy": [
+        7.001886980064203,
+        -1.9118812054636403
+      ],
+      "first_goal_cross_y": -1.9118812054636403,
+      "foot_bouts": 1,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 17
+      },
+      "pre_first_foot_displacement_m": 0.037967182996379516,
+      "pre_first_halfsecond_vision_fraction": 0.3076923076923077,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        5.975111484527588,
+        0.16895894706249237,
+        0.9810566902160645,
+        -0.1937207281589508
+      ],
+      "shots": [
+        {
+          "speed_m_s": 2.067686312071736,
+          "error_angle_deg": -8.747470410690301,
+          "projected_goal_y_m": -0.9468147705616042,
+          "aimed_inside": true,
+          "quarter_second_ray": {
+            "speed_m_s": 1.984390284477293,
+            "error_angle_deg": -18.03233211158797,
+            "projected_goal_y_m": -1.9109505375965772,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.09943606839246252,
+          "contact_height_above_ball_center_m": 0.0020547683007455797,
+          "ball_at_touch_xy": [
+            1.0246875693573736,
+            0.9876433103411489
+          ],
+          "knee_overlap": true,
+          "first_s": 2.98,
+          "last_s": 3.016,
+          "foot": "right",
+          "robot_heading_error_deg": -6.152104665690962,
+          "foot_heading_error_deg": 11.226086694891519,
+          "preimpact_foot_velocity_error_deg": 51.867549041591005,
+          "foot_speed_m_s": 1.3494283024375595,
+          "foot_contact_local_xy_m": [
+            -0.019090210570794817,
+            0.029144125405098146
+          ],
+          "robot_ball_distance_m": 0.0897469572498375,
+          "release_robot_ball_distance_m": 0.0234022871459763
+        }
+      ]
+    },
+    {
+      "seed": 11470002,
+      "layout": 14,
+      "distance": 1.5,
+      "heading": 0.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 2.904,
+      "goal": true,
+      "classification": "goal",
+      "cause": "goal",
+      "first_sight_s": 0.12,
+      "vision_fraction": 0.6037151702786377,
+      "ball_y_range_m": [
+        -1.2652088315014802,
+        -0.017097352338519015
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.07493018310840913,
+      "terminal_ball_xy": [
+        7.49708941987685,
+        -0.26572131251884984
+      ],
+      "first_goal_cross_y": -1.0625251958248616,
+      "foot_bouts": 1,
+      "first_body_before_foot": false,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 11
+      },
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.38461538461538464,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        7.925312042236328,
+        -1.535111427307129,
+        0.9800248146057129,
+        0.19887511432170868
+      ],
+      "shots": [
+        {
+          "speed_m_s": 6.26633949227729,
+          "error_angle_deg": -5.82159155054687,
+          "projected_goal_y_m": -0.7664404896620683,
+          "aimed_inside": true,
+          "quarter_second_ray": {
+            "speed_m_s": 4.701434025717001,
+            "error_angle_deg": -8.805461415798181,
+            "projected_goal_y_m": -0.9699591109272474,
+            "aimed_inside": true
+          },
+          "release_z_m": 0.15855501899120716,
+          "contact_height_above_ball_center_m": -0.01638377980794531,
+          "ball_at_touch_xy": [
+            -1.0041539093553156,
+            -0.0369366421417467
+          ],
+          "knee_overlap": true,
+          "first_s": 2.904,
+          "last_s": 2.956,
+          "foot": "right",
+          "robot_heading_error_deg": 6.258076394815548,
+          "foot_heading_error_deg": 18.846415833698178,
+          "preimpact_foot_velocity_error_deg": 42.26511822363031,
+          "foot_speed_m_s": 0.8957614840209827,
+          "foot_contact_local_xy_m": [
+            0.0508981654929072,
+            0.03118060607166427
+          ],
+          "robot_ball_distance_m": 0.07493018310840913,
+          "release_robot_ball_distance_m": 0.525398434724969
+        }
+      ]
+    },
+    {
+      "seed": 11470003,
+      "layout": 15,
+      "distance": 1.5,
+      "heading": 0.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 3.2720000000000002,
+      "goal": true,
+      "classification": "goal",
+      "cause": "goal",
+      "first_sight_s": 0.14,
+      "vision_fraction": 0.7342857142857143,
+      "ball_y_range_m": [
+        -1.079826849279076,
+        1.0188338981419585
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.015420375889569701,
+      "terminal_ball_xy": [
+        7.498810296839135,
+        -0.8753776864953429
+      ],
+      "first_goal_cross_y": -0.9212646362938935,
+      "foot_bouts": 1,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 27,
+        "right_knee_link": 14
+      },
+      "pre_first_foot_displacement_m": 0.056653699296240125,
+      "pre_first_halfsecond_vision_fraction": 0.38461538461538464,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        5.988462924957275,
+        -0.4872225224971771,
+        0.9964178800582886,
+        -0.08456587791442871
+      ],
+      "shots": [
+        {
+          "speed_m_s": 2.8548472031985606,
+          "error_angle_deg": -12.942171285241683,
+          "projected_goal_y_m": -1.3987118782051235,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 2.2417106662929043,
+            "error_angle_deg": -9.507129002764486,
+            "projected_goal_y_m": -0.9189447115381847,
+            "aimed_inside": true
+          },
+          "release_z_m": 0.116904981253186,
+          "contact_height_above_ball_center_m": -0.004712778826698211,
+          "ball_at_touch_xy": [
+            1.0744335599762551,
+            0.9767153641462789
+          ],
+          "knee_overlap": true,
+          "first_s": 3.2720000000000002,
+          "last_s": 3.3120000000000003,
+          "foot": "right",
+          "robot_heading_error_deg": -0.6629286260891725,
+          "foot_heading_error_deg": 4.165256029485491,
+          "preimpact_foot_velocity_error_deg": 43.52879390627942,
+          "foot_speed_m_s": 2.1016114690290384,
+          "foot_contact_local_xy_m": [
+            0.00937957892138226,
+            0.01672072498610293
+          ],
+          "robot_ball_distance_m": 0.015420375889569701,
+          "release_robot_ball_distance_m": 0.17331197603094142
+        }
+      ]
+    },
+    {
+      "seed": 11470004,
+      "layout": 16,
+      "distance": 1.5,
+      "heading": 60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 3.2560000000000002,
+      "goal": true,
+      "classification": "goal",
+      "cause": "goal",
+      "first_sight_s": 1.28,
+      "vision_fraction": 0.6060606060606061,
+      "ball_y_range_m": [
+        -0.19490849968522886,
+        0.21869381528517587
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.010044516156308875,
+      "terminal_ball_xy": [
+        7.497339886074793,
+        0.21869381528517587
+      ],
+      "first_goal_cross_y": -0.18542445563551074,
+      "foot_bouts": 1,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 10,
+        "right_knee_link": 5
+      },
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.15384615384615385,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        7.984553337097168,
+        0.10730046778917313,
+        0.9999423027038574,
+        -0.010740191675722599
+      ],
+      "shots": [
+        {
+          "speed_m_s": 3.261267183276487,
+          "error_angle_deg": -0.32295885551434317,
+          "projected_goal_y_m": -0.04362375160210798,
+          "aimed_inside": true,
+          "quarter_second_ray": {
+            "speed_m_s": 2.1416777720836517,
+            "error_angle_deg": -1.469086254771715,
+            "projected_goal_y_m": -0.1848234176931657,
+            "aimed_inside": true
+          },
+          "release_z_m": 0.10553591234437329,
+          "contact_height_above_ball_center_m": -0.01033469565443644,
+          "ball_at_touch_xy": [
+            -0.988772942318063,
+            -0.03062424988503237
+          ],
+          "knee_overlap": true,
+          "first_s": 3.2560000000000002,
+          "last_s": 3.31,
+          "foot": "right",
+          "robot_heading_error_deg": -8.732683611879542,
+          "foot_heading_error_deg": 3.5014111488435717,
+          "preimpact_foot_velocity_error_deg": 33.208954470785024,
+          "foot_speed_m_s": 1.251446927210069,
+          "foot_contact_local_xy_m": [
+            0.014343940134219791,
+            0.025332564990382993
+          ],
+          "robot_ball_distance_m": 0.016387518995208867,
+          "release_robot_ball_distance_m": 0.20711805235228525
+        }
+      ]
+    },
+    {
+      "seed": 11470005,
+      "layout": 17,
+      "distance": 1.5,
+      "heading": 60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": null,
+      "goal": false,
+      "classification": "no foot contact",
+      "cause": "evaluation_horizon",
+      "first_sight_s": 1.34,
+      "vision_fraction": 0.8823333333333333,
+      "ball_y_range_m": [
+        0.9980851976661669,
+        0.9980851976661669
+      ],
+      "effective": false,
+      "reached": false,
+      "min_robot_ball_m": 0.927661181948301,
+      "terminal_ball_xy": [
+        1.032735347749111,
+        0.9980851976661669
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 0,
+      "first_body_before_foot": null,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": null,
+      "pre_first_halfsecond_vision_fraction": null,
+      "first_touch_observed": null,
+      "shots": []
+    },
+    {
+      "seed": 11470006,
+      "layout": 12,
+      "distance": 1.5,
+      "heading": -60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 3.198,
+      "goal": false,
+      "classification": "out after foot contact",
+      "cause": "out",
+      "first_sight_s": 0.7000000000000001,
+      "vision_fraction": 0.7051282051282052,
+      "ball_y_range_m": [
+        0.012062160966709246,
+        2.1052467291192793
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.05518710746981688,
+      "terminal_ball_xy": [
+        7.001069281632373,
+        2.1052467291192793
+      ],
+      "first_goal_cross_y": 2.1052467291192793,
+      "foot_bouts": 1,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 17
+      },
+      "pre_first_foot_displacement_m": 0.0015235521641172476,
+      "pre_first_halfsecond_vision_fraction": 0.6153846153846154,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        7.986336708068848,
+        0.8735235929489136,
+        0.9942024946212769,
+        -0.1075238585472107
+      ],
+      "shots": [
+        {
+          "speed_m_s": 4.7257661501904495,
+          "error_angle_deg": 2.268761968196655,
+          "projected_goal_y_m": 0.3025809191703102,
+          "aimed_inside": true,
+          "quarter_second_ray": {
+            "speed_m_s": 3.4214898220419725,
+            "error_angle_deg": 11.411277475790174,
+            "projected_goal_y_m": 1.364338236467203,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.10001145443751715,
+          "contact_height_above_ball_center_m": 0.00356750144094696,
+          "ball_at_touch_xy": [
+            -0.9682328307190069,
+            0.019248590107475608
+          ],
+          "knee_overlap": true,
+          "first_s": 3.198,
+          "last_s": 3.246,
+          "foot": "left",
+          "robot_heading_error_deg": -12.879748980357336,
+          "foot_heading_error_deg": -38.862922423775224,
+          "preimpact_foot_velocity_error_deg": -27.60297817406361,
+          "foot_speed_m_s": 2.629304664528586,
+          "foot_contact_local_xy_m": [
+            0.03294991270195687,
+            -0.008767274624543995
+          ],
+          "robot_ball_distance_m": 0.06511418134727198,
+          "release_robot_ball_distance_m": 0.37490871845927914
+        }
+      ]
+    },
+    {
+      "seed": 11470007,
+      "layout": 13,
+      "distance": 1.5,
+      "heading": -60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 3.052,
+      "goal": false,
+      "classification": "fall after foot contact",
+      "cause": "fall",
+      "first_sight_s": 0.66,
+      "vision_fraction": 0.4305555555555556,
+      "ball_y_range_m": [
+        0.4962257493789092,
+        1.0334851632935538
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.015880174202365302,
+      "terminal_ball_xy": [
+        4.4985208430779,
+        0.4962257493789092
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 1,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 17
+      },
+      "pre_first_foot_displacement_m": 0.11119572045175988,
+      "pre_first_halfsecond_vision_fraction": 0.23076923076923078,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        5.852226734161377,
+        -1.3222589492797852,
+        0.9981231689453125,
+        0.06123816967010498
+      ],
+      "shots": [
+        {
+          "speed_m_s": 3.452048328237944,
+          "error_angle_deg": 10.551976985543861,
+          "projected_goal_y_m": 1.0545066350247179,
+          "aimed_inside": true,
+          "quarter_second_ray": {
+            "speed_m_s": 2.656117299814058,
+            "error_angle_deg": 0.9813895706574125,
+            "projected_goal_y_m": 0.08851138118172908,
+            "aimed_inside": true
+          },
+          "release_z_m": 0.11861511375524149,
+          "contact_height_above_ball_center_m": -0.0016154381593542072,
+          "ball_at_touch_xy": [
+            1.0729229827788092,
+            0.9330929731421979
+          ],
+          "knee_overlap": true,
+          "first_s": 3.052,
+          "last_s": 3.108,
+          "foot": "right",
+          "robot_heading_error_deg": 4.842625895672948,
+          "foot_heading_error_deg": 12.412840964107899,
+          "preimpact_foot_velocity_error_deg": 52.269584319924654,
+          "foot_speed_m_s": 1.5860101122716743,
+          "foot_contact_local_xy_m": [
+            -0.004677994648375912,
+            0.01509343454956295
+          ],
+          "robot_ball_distance_m": 0.03228350111848886,
+          "release_robot_ball_distance_m": 0.1911386713050657
+        }
+      ]
+    },
+    {
+      "seed": 11470008,
+      "layout": 14,
+      "distance": 1.5,
+      "heading": 0.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 2.876,
+      "goal": true,
+      "classification": "goal",
+      "cause": "goal",
+      "first_sight_s": 0.14,
+      "vision_fraction": 0.7147540983606557,
+      "ball_y_range_m": [
+        -0.48032695692067723,
+        0.07917184599224174
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.03679108242378753,
+      "terminal_ball_xy": [
+        7.490870551483452,
+        0.05018730679588269
+      ],
+      "first_goal_cross_y": -0.4539057659594035,
+      "foot_bouts": 1,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "right_knee_link": 17,
+        "left_knee_link": 13
+      },
+      "pre_first_foot_displacement_m": 0.03168775545519321,
+      "pre_first_halfsecond_vision_fraction": 0.6153846153846154,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        7.973557949066162,
+        -0.8946055173873901,
+        0.9940844178199768,
+        0.10861007124185562
+      ],
+      "shots": [
+        {
+          "speed_m_s": 6.4441358269850335,
+          "error_angle_deg": -3.7205966015935545,
+          "projected_goal_y_m": -0.49338934973918486,
+          "aimed_inside": true,
+          "quarter_second_ray": {
+            "speed_m_s": 4.667271253697669,
+            "error_angle_deg": -6.1642443069804465,
+            "projected_goal_y_m": -0.6858556680949858,
+            "aimed_inside": true
+          },
+          "release_z_m": 0.11751457412779104,
+          "contact_height_above_ball_center_m": -0.00033306433364205246,
+          "ball_at_touch_xy": [
+            -0.9830287850828939,
+            0.062096804269766076
+          ],
+          "knee_overlap": true,
+          "first_s": 2.876,
+          "last_s": 2.928,
+          "foot": "left",
+          "robot_heading_error_deg": -1.5303657812070228,
+          "foot_heading_error_deg": -48.48525959080628,
+          "preimpact_foot_velocity_error_deg": 5.038062792875364,
+          "foot_speed_m_s": 2.3893163598183307,
+          "foot_contact_local_xy_m": [
+            0.0348520293551329,
+            -0.009940786642673135
+          ],
+          "robot_ball_distance_m": 0.06329405864315184,
+          "release_robot_ball_distance_m": 0.43766908951522976
+        }
+      ]
+    },
+    {
+      "seed": 11470009,
+      "layout": 15,
+      "distance": 1.5,
+      "heading": 0.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": 3.41,
+      "goal": true,
+      "classification": "goal",
+      "cause": "goal",
+      "first_sight_s": 0.16,
+      "vision_fraction": 0.6589595375722543,
+      "ball_y_range_m": [
+        -0.29632474154551186,
+        0.983385043693242
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.02881229436677865,
+      "terminal_ball_xy": [
+        7.499530972794634,
+        0.08057179173224333
+      ],
+      "first_goal_cross_y": -0.20604078967484415,
+      "foot_bouts": 1,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "left_knee_link": 22,
+        "right_knee_link": 6
+      },
+      "pre_first_foot_displacement_m": 0.07086999727649035,
+      "pre_first_halfsecond_vision_fraction": 0.38461538461538464,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        5.911702632904053,
+        -1.0198627710342407,
+        0.9999527335166931,
+        0.009724749252200127
+      ],
+      "shots": [
+        {
+          "speed_m_s": 2.646950830953737,
+          "error_angle_deg": -4.163750408164264,
+          "projected_goal_y_m": -0.4379970550567478,
+          "aimed_inside": true,
+          "quarter_second_ray": {
+            "speed_m_s": 2.4027690640413972,
+            "error_angle_deg": -2.1453124880204033,
+            "projected_goal_y_m": -0.2032502380928357,
+            "aimed_inside": true
+          },
+          "release_z_m": 0.10596604073551141,
+          "contact_height_above_ball_center_m": 0.000589160135773592,
+          "ball_at_touch_xy": [
+            1.037635247177283,
+            0.9334032148705119
+          ],
+          "knee_overlap": true,
+          "first_s": 3.41,
+          "last_s": 3.448,
+          "foot": "right",
+          "robot_heading_error_deg": 6.45814087899684,
+          "foot_heading_error_deg": 14.527149950134637,
+          "preimpact_foot_velocity_error_deg": 43.997062764102786,
+          "foot_speed_m_s": 1.3979277918135449,
+          "foot_contact_local_xy_m": [
+            0.01949114797873415,
+            0.04683986376617616
+          ],
+          "robot_ball_distance_m": 0.06558295269849815,
+          "release_robot_ball_distance_m": 0.07816276102789198
+        }
+      ]
+    },
+    {
+      "seed": 11470010,
+      "layout": 16,
+      "distance": 1.5,
+      "heading": 60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "first_touch_s": 3.0380000000000003,
+      "goal": true,
+      "classification": "goal",
+      "cause": "goal",
+      "first_sight_s": 1.28,
+      "vision_fraction": 0.49097472924187724,
+      "ball_y_range_m": [
+        -0.02973721572656688,
+        0.572127548981651
+      ],
+      "effective": true,
+      "reached": true,
+      "min_robot_ball_m": 0.10837883376310765,
+      "terminal_ball_xy": [
+        7.480169855551075,
+        0.572127548981651
+      ],
+      "first_goal_cross_y": 0.37264455352158793,
+      "foot_bouts": 2,
+      "first_body_before_foot": true,
+      "nonfoot_contact_bodies": {
+        "right_knee_link": 27
+      },
+      "pre_first_foot_displacement_m": 0.0,
+      "pre_first_halfsecond_vision_fraction": 0.5769230769230769,
+      "first_touch_observed": [
+        0.0,
+        0.0,
+        0.0,
+        7.345402240753174,
+        -3.574800729751587,
+        0.9012723565101624,
+        0.4332529604434967
+      ],
+      "shots": [
+        {
+          "speed_m_s": 0.9208223663453918,
+          "error_angle_deg": 35.72037676799242,
+          "projected_goal_y_m": 5.763041457671119,
+          "aimed_inside": false,
+          "quarter_second_ray": {
+            "speed_m_s": 0.6940066641712775,
+            "error_angle_deg": 37.48676468402343,
+            "projected_goal_y_m": 6.116278299741526,
+            "aimed_inside": false
+          },
+          "release_z_m": 0.10013434884175931,
+          "contact_height_above_ball_center_m": -0.07200792330628647,
+          "ball_at_touch_xy": [
+            -1.0359948159734118,
+            -0.023249046036264303
+          ],
+          "knee_overlap": true,
+          "first_s": 3.0380000000000003,
+          "last_s": 3.044,
+          "foot": "right",
+          "robot_heading_error_deg": 20.229022709936462,
+          "foot_heading_error_deg": 15.011795524987985,
+          "preimpact_foot_velocity_error_deg": -22.277390836848532,
+          "foot_speed_m_s": 1.6209733361931151,
+          "foot_contact_local_xy_m": [
+            0.09561302644851044,
+            0.015789165837696843
+          ],
+          "robot_ball_distance_m": 0.12270868954471877,
+          "release_robot_ball_distance_m": 0.10837883376310765
+        },
+        {
+          "speed_m_s": 8.23020648626161,
+          "error_angle_deg": 2.1860654823346977,
+          "projected_goal_y_m": 0.27831452744402513,
+          "aimed_inside": true,
+          "quarter_second_ray": {
+            "speed_m_s": 8.23020648626161,
+            "error_angle_deg": 2.8228457971976435,
+            "projected_goal_y_m": 0.27831452744402474,
+            "aimed_inside": true
+          },
+          "release_z_m": 0.2848955146458499,
+          "contact_height_above_ball_center_m": -0.0322662819191564,
+          "ball_at_touch_xy": [
+            -0.9848013884483506,
+            0.020887828096259914
+          ],
+          "knee_overlap": true,
+          "first_s": 3.126,
+          "last_s": 3.198,
+          "foot": "right",
+          "robot_heading_error_deg": 0.4101706138122698,
+          "foot_heading_error_deg": 15.848301812509947,
+          "preimpact_foot_velocity_error_deg": 27.402118249030476,
+          "foot_speed_m_s": 0.8111865226080078,
+          "foot_contact_local_xy_m": [
+            0.07321314429407626,
+            0.01986499930507102
+          ],
+          "robot_ball_distance_m": 0.11477130936508456,
+          "release_robot_ball_distance_m": 0.7675356718529649
+        }
+      ]
+    },
+    {
+      "seed": 11470011,
+      "layout": 17,
+      "distance": 1.5,
+      "heading": 60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "first_touch_s": null,
+      "goal": false,
+      "classification": "no foot contact",
+      "cause": "evaluation_horizon",
+      "first_sight_s": 0.98,
+      "vision_fraction": 0.8876666666666667,
+      "ball_y_range_m": [
+        0.979140966648945,
+        0.979140966648945
+      ],
+      "effective": false,
+      "reached": false,
+      "min_robot_ball_m": 0.8846102245819741,
+      "terminal_ball_xy": [
+        1.035194798573368,
+        0.979140966648945
+      ],
+      "first_goal_cross_y": null,
+      "foot_bouts": 0,
+      "first_body_before_foot": null,
+      "nonfoot_contact_bodies": {},
+      "pre_first_foot_displacement_m": null,
+      "pre_first_halfsecond_vision_fraction": null,
+      "first_touch_observed": null,
+      "shots": []
+    }
+  ]
+}

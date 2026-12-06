@@ -1,0 +1,45 @@
+{
+  "name": "range-release",
+  "rule": "Strictly more goals and at most two extra falls in each panel.",
+  "range-focus": {
+    "incumbent": {
+      "episodes": 18,
+      "goals": 2,
+      "touches": 10,
+      "effective": 10,
+      "falls": 2,
+      "outs": 6,
+      "score": 3.3333333333333335
+    },
+    "range-release": {
+      "episodes": 18,
+      "goals": 6,
+      "touches": 13,
+      "effective": 12,
+      "falls": 2,
+      "outs": 5,
+      "score": 6.388888888888889
+    }
+  },
+  "range-all": {
+    "incumbent": {
+      "episodes": 24,
+      "goals": 13,
+      "touches": 23,
+      "effective": 21,
+      "falls": 6,
+      "outs": 4,
+      "score": 9.583333333333334
+    },
+    "range-release": {
+      "episodes": 24,
+      "goals": 10,
+      "touches": 22,
+      "effective": 20,
+      "falls": 8,
+      "outs": 4,
+      "score": 8.020833333333334
+    }
+  },
+  "conclusion": "Did not pass range-all"
+}

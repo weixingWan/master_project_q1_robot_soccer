@@ -1,0 +1,109 @@
+{
+  "train": {
+    "fast-release": {
+      "episodes": 12,
+      "goals": 1,
+      "touches": 9,
+      "effective": 8,
+      "falls": 3,
+      "outs": 5,
+      "score": 3.6458333333333335
+    },
+    "slow-release": {
+      "episodes": 12,
+      "goals": 4,
+      "touches": 9,
+      "effective": 8,
+      "falls": 4,
+      "outs": 3,
+      "score": 6.458333333333333
+    },
+    "camera-denoise": {
+      "episodes": 12,
+      "goals": 1,
+      "touches": 9,
+      "effective": 8,
+      "falls": 1,
+      "outs": 7,
+      "score": 3.6458333333333335
+    },
+    "camera-history": {
+      "episodes": 12,
+      "goals": 0,
+      "touches": 10,
+      "effective": 9,
+      "falls": 2,
+      "outs": 6,
+      "score": 3.0208333333333335
+    },
+    "sight-release": {
+      "episodes": 12,
+      "goals": 1,
+      "touches": 9,
+      "effective": 8,
+      "falls": 2,
+      "outs": 6,
+      "score": 3.6458333333333335
+    },
+    "sight-brake": {
+      "episodes": 12,
+      "goals": 3,
+      "touches": 8,
+      "effective": 8,
+      "falls": 3,
+      "outs": 3,
+      "score": 5.3125
+    },
+    "incumbent": {
+      "episodes": 12,
+      "goals": 1,
+      "touches": 10,
+      "effective": 9,
+      "falls": 2,
+      "outs": 6,
+      "score": 3.9583333333333335
+    }
+  },
+  "selected": "slow-release",
+  "focus": {
+    "incumbent": {
+      "episodes": 18,
+      "goals": 3,
+      "touches": 14,
+      "effective": 11,
+      "falls": 3,
+      "outs": 7,
+      "score": 4.583333333333333
+    },
+    "slow-release": {
+      "episodes": 18,
+      "goals": 6,
+      "touches": 15,
+      "effective": 12,
+      "falls": 3,
+      "outs": 6,
+      "score": 6.666666666666667
+    }
+  },
+  "all": {
+    "incumbent": {
+      "episodes": 24,
+      "goals": 15,
+      "touches": 22,
+      "effective": 21,
+      "falls": 2,
+      "outs": 4,
+      "score": 10.416666666666666
+    },
+    "slow-release": {
+      "episodes": 24,
+      "goals": 10,
+      "touches": 20,
+      "effective": 19,
+      "falls": 4,
+      "outs": 5,
+      "score": 7.760416666666667
+    }
+  },
+  "conclusion": "Did not pass all"
+}

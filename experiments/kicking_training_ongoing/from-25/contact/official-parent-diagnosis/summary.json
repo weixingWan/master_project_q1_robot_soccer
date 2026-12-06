@@ -1,0 +1,897 @@
+{
+  "checkpoint_sha256": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "report": "/home/wan/Downloads/robotkicking/linux-kicking-training/logs/kicking-full-goal-20261206/course-submission/kicking.json",
+  "source_report_sha256": "7cd709e688ef8d7637e0164a1ce55cc309c2d5ab35a94fa4888da33cd7c1d211",
+  "matched_episodes": 12,
+  "all_fields_exact": true,
+  "weak_cutoff_m_s": 1.0,
+  "half_goal_width_m": 1.3,
+  "minimum_forward_velocity_for_projection_m_s": 0.05,
+  "release_measurement": "First foot-contact bout (gaps up to 80 ms), horizontal ball velocity at the sampled frame nearest 40 ms after the end, before another bout.",
+  "first_release_class_order": [
+    "no foot",
+    "weak",
+    "wide",
+    "no forward projection",
+    "inside"
+  ],
+  "episodes": [
+    {
+      "first_sampled_in_goal_s": null,
+      "seconds_from_entry_to_end": null,
+      "in_goal_control_samples": 0,
+      "episode": 6,
+      "seed": 20261109,
+      "heading": -60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "goal": false,
+      "terminal": "out",
+      "foot": true,
+      "first_touch_s": 1.958,
+      "foot_bouts": 1,
+      "first_release": {
+        "speed_m_s": 3.865700034756136,
+        "error_angle_deg": 9.430052440003621,
+        "projected_goal_y_m": 1.2738977402482106,
+        "aimed_inside": true,
+        "quarter_second_ray": {
+          "speed_m_s": 2.753054096035441,
+          "error_angle_deg": 14.06004820341117,
+          "projected_goal_y_m": 1.7648637323447458,
+          "aimed_inside": false
+        },
+        "release_z_m": 0.10116261944016064,
+        "contact_height_above_ball_center_m": 0.004654642429673464,
+        "ball_at_touch_xy": [
+          -1.0075676110957859,
+          0.04160663464275726
+        ],
+        "knee_overlap": true,
+        "first_s": 1.958,
+        "last_s": 2.0140000000000002,
+        "foot": "left",
+        "robot_heading_error_deg": 9.823297603184052,
+        "foot_heading_error_deg": -37.77073190121447,
+        "preimpact_foot_velocity_error_deg": 12.385303589099486,
+        "foot_speed_m_s": 3.237727630275834,
+        "foot_contact_local_xy_m": [
+          0.03199158640558415,
+          0.012758029635554844
+        ],
+        "robot_ball_distance_m": 0.11949826944413187,
+        "release_robot_ball_distance_m": 0.3895793078151096
+      },
+      "first_crossing_y": 1.7662318355022582,
+      "camera": {
+        "precontact_control_frames": 98,
+        "in_cone_frames": 66,
+        "precontact_cone_fraction": 0.673469387755102,
+        "precontact_vertical_out_fraction": 0.32653061224489793,
+        "precontact_delivered_visible_fraction": 0.6326530612244898
+      },
+      "vision_fraction": 0.7183673469387755,
+      "first_release_class": "inside",
+      "weak": false,
+      "wide": false,
+      "no_forward_ray": false,
+      "all_fields_exact": true,
+      "n_grader_fields": 23
+    },
+    {
+      "first_sampled_in_goal_s": 3.42,
+      "seconds_from_entry_to_end": 0.98,
+      "in_goal_control_samples": 50,
+      "episode": 7,
+      "seed": 20261110,
+      "heading": -60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "goal": true,
+      "terminal": "goal",
+      "foot": true,
+      "first_touch_s": 1.602,
+      "foot_bouts": 1,
+      "first_release": {
+        "speed_m_s": 6.3685380257267195,
+        "error_angle_deg": 11.558257747408007,
+        "projected_goal_y_m": 1.1301279030271492,
+        "aimed_inside": true,
+        "quarter_second_ray": {
+          "speed_m_s": 6.3685380257267195,
+          "error_angle_deg": 15.323243105642423,
+          "projected_goal_y_m": 1.1301279030271556,
+          "aimed_inside": true
+        },
+        "release_z_m": 0.20650638201159754,
+        "contact_height_above_ball_center_m": -0.019734812688363856,
+        "ball_at_touch_xy": [
+          0.9883449226791261,
+          0.9863510681948632
+        ],
+        "knee_overlap": false,
+        "first_s": 1.602,
+        "last_s": 1.6420000000000001,
+        "foot": "left",
+        "robot_heading_error_deg": -3.887320160152704,
+        "foot_heading_error_deg": -16.29275436195581,
+        "preimpact_foot_velocity_error_deg": -9.739447711318524,
+        "foot_speed_m_s": 3.5488905643831856,
+        "foot_contact_local_xy_m": [
+          0.08466162878658708,
+          0.016351832439771063
+        ],
+        "robot_ball_distance_m": 0.26241651466985555,
+        "release_robot_ball_distance_m": 0.6875195581938487
+      },
+      "first_crossing_y": 1.0231198661175995,
+      "camera": {
+        "precontact_control_frames": 81,
+        "in_cone_frames": 47,
+        "precontact_cone_fraction": 0.5802469135802469,
+        "precontact_vertical_out_fraction": 0.41975308641975306,
+        "precontact_delivered_visible_fraction": 0.5679012345679012
+      },
+      "vision_fraction": 0.6545454545454545,
+      "first_release_class": "inside",
+      "weak": false,
+      "wide": false,
+      "no_forward_ray": false,
+      "all_fields_exact": true,
+      "n_grader_fields": 23
+    },
+    {
+      "first_sampled_in_goal_s": null,
+      "seconds_from_entry_to_end": null,
+      "in_goal_control_samples": 0,
+      "episode": 8,
+      "seed": 20261111,
+      "heading": 0.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "goal": false,
+      "terminal": "out",
+      "foot": true,
+      "first_touch_s": 1.442,
+      "foot_bouts": 2,
+      "first_release": {
+        "speed_m_s": 0.19135419849761953,
+        "error_angle_deg": 140.14864532487005,
+        "projected_goal_y_m": null,
+        "aimed_inside": false,
+        "quarter_second_ray": {
+          "speed_m_s": 0.9091348266403328,
+          "error_angle_deg": -27.56198900254737,
+          "projected_goal_y_m": -4.22673773913452,
+          "aimed_inside": false
+        },
+        "release_z_m": 0.09957569436379213,
+        "contact_height_above_ball_center_m": 0.059562644996339065,
+        "ball_at_touch_xy": [
+          -1.0496354875121965,
+          0.0023463842626740496
+        ],
+        "knee_overlap": false,
+        "first_s": 1.442,
+        "last_s": 1.612,
+        "foot": "left",
+        "robot_heading_error_deg": -17.894936267068015,
+        "foot_heading_error_deg": 4.860579537023019,
+        "preimpact_foot_velocity_error_deg": -118.04998226726485,
+        "foot_speed_m_s": 0.7724324280834727,
+        "foot_contact_local_xy_m": [
+          0.021603893916267467,
+          -0.030398645284956446
+        ],
+        "robot_ball_distance_m": 0.29514640222204896,
+        "release_robot_ball_distance_m": 0.17681517625757742
+      },
+      "first_crossing_y": null,
+      "camera": {
+        "precontact_control_frames": 73,
+        "in_cone_frames": 42,
+        "precontact_cone_fraction": 0.5753424657534246,
+        "precontact_vertical_out_fraction": 0.3561643835616438,
+        "precontact_delivered_visible_fraction": 0.5753424657534246
+      },
+      "vision_fraction": 0.4819277108433735,
+      "first_release_class": "weak",
+      "weak": true,
+      "wide": false,
+      "no_forward_ray": true,
+      "all_fields_exact": true,
+      "n_grader_fields": 23
+    },
+    {
+      "first_sampled_in_goal_s": 41.12,
+      "seconds_from_entry_to_end": 0.98,
+      "in_goal_control_samples": 50,
+      "episode": 9,
+      "seed": 20261112,
+      "heading": 0.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "goal": true,
+      "terminal": "goal",
+      "foot": true,
+      "first_touch_s": 1.57,
+      "foot_bouts": 2,
+      "first_release": {
+        "speed_m_s": 0.15758961073691788,
+        "error_angle_deg": 79.27050389948535,
+        "projected_goal_y_m": 17.397873910867517,
+        "aimed_inside": false,
+        "quarter_second_ray": {
+          "speed_m_s": 0.30736545531543286,
+          "error_angle_deg": 0.6772292354534891,
+          "projected_goal_y_m": 0.0724858840863124,
+          "aimed_inside": true
+        },
+        "release_z_m": 0.09733438343383287,
+        "contact_height_above_ball_center_m": -0.01847402754854148,
+        "ball_at_touch_xy": [
+          1.011104041525071,
+          0.9886770538216393
+        ],
+        "knee_overlap": true,
+        "first_s": 1.57,
+        "last_s": 1.582,
+        "foot": "left",
+        "robot_heading_error_deg": -32.359533562336175,
+        "foot_heading_error_deg": -4.146841937598671,
+        "preimpact_foot_velocity_error_deg": -118.1301854938865,
+        "foot_speed_m_s": 0.5049372280575478,
+        "foot_contact_local_xy_m": [
+          0.04294667450186085,
+          -0.03712805754313475
+        ],
+        "robot_ball_distance_m": 0.1929269531734707,
+        "release_robot_ball_distance_m": 0.15863465998123136
+      },
+      "first_crossing_y": -1.01395925740003,
+      "camera": {
+        "precontact_control_frames": 79,
+        "in_cone_frames": 40,
+        "precontact_cone_fraction": 0.5063291139240507,
+        "precontact_vertical_out_fraction": 0.4430379746835443,
+        "precontact_delivered_visible_fraction": 0.4810126582278481
+      },
+      "vision_fraction": 0.7985748218527315,
+      "first_release_class": "weak",
+      "weak": true,
+      "wide": true,
+      "no_forward_ray": false,
+      "all_fields_exact": true,
+      "n_grader_fields": 23
+    },
+    {
+      "first_sampled_in_goal_s": null,
+      "seconds_from_entry_to_end": null,
+      "in_goal_control_samples": 0,
+      "episode": 10,
+      "seed": 20261113,
+      "heading": 60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "goal": false,
+      "terminal": "evaluation_horizon",
+      "foot": false,
+      "first_touch_s": null,
+      "foot_bouts": 0,
+      "first_release": null,
+      "first_crossing_y": null,
+      "camera": {
+        "precontact_control_frames": 3000,
+        "in_cone_frames": 0,
+        "precontact_cone_fraction": 0.0,
+        "precontact_vertical_out_fraction": 0.3303333333333333,
+        "precontact_delivered_visible_fraction": 0.010666666666666666
+      },
+      "vision_fraction": 0.010666666666666666,
+      "first_release_class": "no foot",
+      "weak": false,
+      "wide": false,
+      "no_forward_ray": false,
+      "all_fields_exact": true,
+      "n_grader_fields": 23
+    },
+    {
+      "first_sampled_in_goal_s": null,
+      "seconds_from_entry_to_end": null,
+      "in_goal_control_samples": 0,
+      "episode": 11,
+      "seed": 20261114,
+      "heading": 60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "goal": false,
+      "terminal": "evaluation_horizon",
+      "foot": false,
+      "first_touch_s": null,
+      "foot_bouts": 0,
+      "first_release": null,
+      "first_crossing_y": null,
+      "camera": {
+        "precontact_control_frames": 3000,
+        "in_cone_frames": 0,
+        "precontact_cone_fraction": 0.0,
+        "precontact_vertical_out_fraction": 1.0,
+        "precontact_delivered_visible_fraction": 0.012666666666666666
+      },
+      "vision_fraction": 0.012666666666666666,
+      "first_release_class": "no foot",
+      "weak": false,
+      "wide": false,
+      "no_forward_ray": false,
+      "all_fields_exact": true,
+      "n_grader_fields": 23
+    },
+    {
+      "first_sampled_in_goal_s": 4.1,
+      "seconds_from_entry_to_end": 0.2,
+      "in_goal_control_samples": 11,
+      "episode": 30,
+      "seed": 20261133,
+      "heading": -60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "goal": false,
+      "terminal": "fall",
+      "foot": true,
+      "first_touch_s": 1.934,
+      "foot_bouts": 1,
+      "first_release": {
+        "speed_m_s": 6.8904497860671015,
+        "error_angle_deg": 0.18433961334634075,
+        "projected_goal_y_m": 0.023735421249147626,
+        "aimed_inside": true,
+        "quarter_second_ray": {
+          "speed_m_s": 6.8904497860671015,
+          "error_angle_deg": 0.2266860515576754,
+          "projected_goal_y_m": 0.023735421249147598,
+          "aimed_inside": true
+        },
+        "release_z_m": 0.19079444837197074,
+        "contact_height_above_ball_center_m": -0.011818232103006962,
+        "ball_at_touch_xy": [
+          -0.9914965997414494,
+          -0.04367638586452569
+        ],
+        "knee_overlap": true,
+        "first_s": 1.934,
+        "last_s": 1.992,
+        "foot": "left",
+        "robot_heading_error_deg": 12.219664612241502,
+        "foot_heading_error_deg": -22.74496207856526,
+        "preimpact_foot_velocity_error_deg": 7.845011577547677,
+        "foot_speed_m_s": 2.7872604890188666,
+        "foot_contact_local_xy_m": [
+          0.02889707711879869,
+          0.0051210752824491805
+        ],
+        "robot_ball_distance_m": 0.14584759799617406,
+        "release_robot_ball_distance_m": 0.6880358398466733
+      },
+      "first_crossing_y": -0.12539164653532106,
+      "camera": {
+        "precontact_control_frames": 97,
+        "in_cone_frames": 60,
+        "precontact_cone_fraction": 0.6185567010309279,
+        "precontact_vertical_out_fraction": 0.38144329896907214,
+        "precontact_delivered_visible_fraction": 0.5360824742268041
+      },
+      "vision_fraction": 0.5674418604651162,
+      "first_release_class": "inside",
+      "weak": false,
+      "wide": false,
+      "no_forward_ray": false,
+      "all_fields_exact": true,
+      "n_grader_fields": 23
+    },
+    {
+      "first_sampled_in_goal_s": null,
+      "seconds_from_entry_to_end": null,
+      "in_goal_control_samples": 0,
+      "episode": 31,
+      "seed": 20261134,
+      "heading": -60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "goal": false,
+      "terminal": "out",
+      "foot": true,
+      "first_touch_s": 1.564,
+      "foot_bouts": 1,
+      "first_release": {
+        "speed_m_s": 4.2078797063922595,
+        "error_angle_deg": 23.444707851966573,
+        "projected_goal_y_m": 2.397217417500163,
+        "aimed_inside": false,
+        "quarter_second_ray": {
+          "speed_m_s": 2.6322434781988613,
+          "error_angle_deg": 31.420076639596545,
+          "projected_goal_y_m": 2.759988423339583,
+          "aimed_inside": false
+        },
+        "release_z_m": 0.1493444541195965,
+        "contact_height_above_ball_center_m": -0.004582500517565369,
+        "ball_at_touch_xy": [
+          1.0072423180084096,
+          1.0447700945924985
+        ],
+        "knee_overlap": false,
+        "first_s": 1.564,
+        "last_s": 1.588,
+        "foot": "left",
+        "robot_heading_error_deg": -4.5685657894546905,
+        "foot_heading_error_deg": -13.88257025621226,
+        "preimpact_foot_velocity_error_deg": -12.200356342913693,
+        "foot_speed_m_s": 4.0373349486763015,
+        "foot_contact_local_xy_m": [
+          0.11550313643938623,
+          0.026333057675217358
+        ],
+        "robot_ball_distance_m": 0.3418753608909865,
+        "release_robot_ball_distance_m": 0.5455119149707394
+      },
+      "first_crossing_y": 2.614631958531756,
+      "camera": {
+        "precontact_control_frames": 79,
+        "in_cone_frames": 44,
+        "precontact_cone_fraction": 0.5569620253164557,
+        "precontact_vertical_out_fraction": 0.4430379746835443,
+        "precontact_delivered_visible_fraction": 0.5316455696202531
+      },
+      "vision_fraction": 0.5532994923857868,
+      "first_release_class": "wide",
+      "weak": false,
+      "wide": true,
+      "no_forward_ray": false,
+      "all_fields_exact": true,
+      "n_grader_fields": 23
+    },
+    {
+      "first_sampled_in_goal_s": null,
+      "seconds_from_entry_to_end": null,
+      "in_goal_control_samples": 0,
+      "episode": 32,
+      "seed": 20261135,
+      "heading": 0.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "goal": false,
+      "terminal": "fall",
+      "foot": true,
+      "first_touch_s": 1.492,
+      "foot_bouts": 1,
+      "first_release": {
+        "speed_m_s": 0.5137376056631987,
+        "error_angle_deg": 145.58456496307411,
+        "projected_goal_y_m": null,
+        "aimed_inside": false,
+        "quarter_second_ray": {
+          "speed_m_s": 0.8256144681186188,
+          "error_angle_deg": 2.2401778670891535,
+          "projected_goal_y_m": 0.31361786215956217,
+          "aimed_inside": true
+        },
+        "release_z_m": 0.09990013903539197,
+        "contact_height_above_ball_center_m": 0.04151676464000964,
+        "ball_at_touch_xy": [
+          -1.011648799801946,
+          0.013095660881499426
+        ],
+        "knee_overlap": false,
+        "first_s": 1.492,
+        "last_s": 1.864,
+        "foot": "left",
+        "robot_heading_error_deg": -46.360877055256154,
+        "foot_heading_error_deg": -17.03738024467337,
+        "preimpact_foot_velocity_error_deg": -158.49798381140863,
+        "foot_speed_m_s": 0.47156008670092736,
+        "foot_contact_local_xy_m": [
+          0.0363218742751697,
+          -0.02268678469563483
+        ],
+        "robot_ball_distance_m": 0.2170799035638998,
+        "release_robot_ball_distance_m": 0.0925100054146033
+      },
+      "first_crossing_y": null,
+      "camera": {
+        "precontact_control_frames": 75,
+        "in_cone_frames": 41,
+        "precontact_cone_fraction": 0.5466666666666666,
+        "precontact_vertical_out_fraction": 0.36,
+        "precontact_delivered_visible_fraction": 0.5066666666666667
+      },
+      "vision_fraction": 0.32,
+      "first_release_class": "weak",
+      "weak": true,
+      "wide": false,
+      "no_forward_ray": true,
+      "all_fields_exact": true,
+      "n_grader_fields": 23
+    },
+    {
+      "first_sampled_in_goal_s": null,
+      "seconds_from_entry_to_end": null,
+      "in_goal_control_samples": 0,
+      "episode": 33,
+      "seed": 20261136,
+      "heading": 0.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "goal": false,
+      "terminal": "out",
+      "foot": true,
+      "first_touch_s": 1.54,
+      "foot_bouts": 1,
+      "first_release": {
+        "speed_m_s": 0.08194063454519053,
+        "error_angle_deg": -90.15704701671746,
+        "projected_goal_y_m": null,
+        "aimed_inside": false,
+        "quarter_second_ray": {
+          "speed_m_s": 0.03210002471532962,
+          "error_angle_deg": null,
+          "projected_goal_y_m": null,
+          "aimed_inside": false
+        },
+        "release_z_m": 0.09950219094700744,
+        "contact_height_above_ball_center_m": 0.0031667933062060893,
+        "ball_at_touch_xy": [
+          1.0228273310626979,
+          1.02112106879018
+        ],
+        "knee_overlap": true,
+        "first_s": 1.54,
+        "last_s": 1.556,
+        "foot": "left",
+        "robot_heading_error_deg": -33.66232582545799,
+        "foot_heading_error_deg": -5.028932069113783,
+        "preimpact_foot_velocity_error_deg": -140.95280626174136,
+        "foot_speed_m_s": 0.5794286708459674,
+        "foot_contact_local_xy_m": [
+          0.04015167419037465,
+          -0.031603914176365946
+        ],
+        "robot_ball_distance_m": 0.21301718248977264,
+        "release_robot_ball_distance_m": 0.17456696547865688
+      },
+      "first_crossing_y": null,
+      "camera": {
+        "precontact_control_frames": 77,
+        "in_cone_frames": 39,
+        "precontact_cone_fraction": 0.5064935064935064,
+        "precontact_vertical_out_fraction": 0.44155844155844154,
+        "precontact_delivered_visible_fraction": 0.5194805194805194
+      },
+      "vision_fraction": 0.7217948717948718,
+      "first_release_class": "weak",
+      "weak": true,
+      "wide": false,
+      "no_forward_ray": true,
+      "all_fields_exact": true,
+      "n_grader_fields": 23
+    },
+    {
+      "first_sampled_in_goal_s": 17.740000000000002,
+      "seconds_from_entry_to_end": 0.98,
+      "in_goal_control_samples": 50,
+      "episode": 34,
+      "seed": 20261137,
+      "heading": 60.0,
+      "site": [
+        -1.0,
+        0.0
+      ],
+      "goal": true,
+      "terminal": "goal",
+      "foot": true,
+      "first_touch_s": 1.71,
+      "foot_bouts": 1,
+      "first_release": {
+        "speed_m_s": 1.3561481814532137,
+        "error_angle_deg": -4.008574402803595,
+        "projected_goal_y_m": -0.5525282569559475,
+        "aimed_inside": true,
+        "quarter_second_ray": {
+          "speed_m_s": 0.49298905392233233,
+          "error_angle_deg": -3.265087217639064,
+          "projected_goal_y_m": -0.44148190921683095,
+          "aimed_inside": true
+        },
+        "release_z_m": 0.11073788083160943,
+        "contact_height_above_ball_center_m": -0.03940173318816597,
+        "ball_at_touch_xy": [
+          -0.9764293927724423,
+          -0.02819536348494773
+        ],
+        "knee_overlap": false,
+        "first_s": 1.71,
+        "last_s": 1.744,
+        "foot": "right",
+        "robot_heading_error_deg": 18.64101230580848,
+        "foot_heading_error_deg": -15.460526804458086,
+        "preimpact_foot_velocity_error_deg": -9.889434715595565,
+        "foot_speed_m_s": 1.6449477098563958,
+        "foot_contact_local_xy_m": [
+          0.14029012248187364,
+          0.006928882554237806
+        ],
+        "robot_ball_distance_m": 0.2720157729584139,
+        "release_robot_ball_distance_m": 0.314146853303837
+      },
+      "first_crossing_y": -0.4419154911984799,
+      "camera": {
+        "precontact_control_frames": 86,
+        "in_cone_frames": 0,
+        "precontact_cone_fraction": 0.0,
+        "precontact_vertical_out_fraction": 1.0,
+        "precontact_delivered_visible_fraction": 0.046511627906976744
+      },
+      "vision_fraction": 0.5202991452991453,
+      "first_release_class": "inside",
+      "weak": false,
+      "wide": false,
+      "no_forward_ray": false,
+      "all_fields_exact": true,
+      "n_grader_fields": 23
+    },
+    {
+      "first_sampled_in_goal_s": null,
+      "seconds_from_entry_to_end": null,
+      "in_goal_control_samples": 0,
+      "episode": 35,
+      "seed": 20261138,
+      "heading": 60.0,
+      "site": [
+        1.0,
+        1.0
+      ],
+      "goal": false,
+      "terminal": "evaluation_horizon",
+      "foot": false,
+      "first_touch_s": null,
+      "foot_bouts": 0,
+      "first_release": null,
+      "first_crossing_y": null,
+      "camera": {
+        "precontact_control_frames": 3000,
+        "in_cone_frames": 0,
+        "precontact_cone_fraction": 0.0,
+        "precontact_vertical_out_fraction": 1.0,
+        "precontact_delivered_visible_fraction": 0.0013333333333333333
+      },
+      "vision_fraction": 0.0013333333333333333,
+      "first_release_class": "no foot",
+      "weak": false,
+      "wide": false,
+      "no_forward_ray": false,
+      "all_fields_exact": true,
+      "n_grader_fields": 23
+    }
+  ],
+  "all": {
+    "n": 12,
+    "goals": 3,
+    "contacts": 9,
+    "terminal_causes": {
+      "out": 4,
+      "goal": 3,
+      "evaluation_horizon": 3,
+      "fall": 2
+    },
+    "missing_contact": 3,
+    "no_contact_and_never_physically_in_view": 3,
+    "all_initial_release_classes": {
+      "inside": 4,
+      "weak": 4,
+      "no foot": 3,
+      "wide": 1
+    },
+    "weak_including_weak_and_wide": 4,
+    "wide_including_weak_and_wide": 2,
+    "weak_and_wide": 1,
+    "first_release_speeds_m_s": [
+      3.8657,
+      6.3685,
+      0.1914,
+      0.1576,
+      6.8904,
+      4.2079,
+      0.5137,
+      0.0819,
+      1.3561
+    ]
+  },
+  "misses": {
+    "n": 9,
+    "goals": 0,
+    "contacts": 6,
+    "terminal_causes": {
+      "out": 4,
+      "evaluation_horizon": 3,
+      "fall": 2
+    },
+    "missing_contact": 3,
+    "no_contact_and_never_physically_in_view": 3,
+    "all_initial_release_classes": {
+      "inside": 2,
+      "weak": 3,
+      "no foot": 3,
+      "wide": 1
+    },
+    "weak_including_weak_and_wide": 3,
+    "wide_including_weak_and_wide": 1,
+    "weak_and_wide": 0,
+    "first_release_speeds_m_s": [
+      3.8657,
+      0.1914,
+      6.8904,
+      4.2079,
+      0.5137,
+      0.0819
+    ]
+  },
+  "heading": {
+    "-60": {
+      "all": {
+        "n": 4,
+        "goals": 1,
+        "contacts": 4,
+        "terminal_causes": {
+          "out": 2,
+          "goal": 1,
+          "fall": 1
+        },
+        "missing_contact": 0,
+        "no_contact_and_never_physically_in_view": 0,
+        "all_initial_release_classes": {
+          "inside": 3,
+          "wide": 1
+        },
+        "weak_including_weak_and_wide": 0,
+        "wide_including_weak_and_wide": 1,
+        "weak_and_wide": 0,
+        "first_release_speeds_m_s": [
+          3.8657,
+          6.3685,
+          6.8904,
+          4.2079
+        ]
+      },
+      "misses": {
+        "n": 3,
+        "goals": 0,
+        "contacts": 3,
+        "terminal_causes": {
+          "out": 2,
+          "fall": 1
+        },
+        "missing_contact": 0,
+        "no_contact_and_never_physically_in_view": 0,
+        "all_initial_release_classes": {
+          "inside": 2,
+          "wide": 1
+        },
+        "weak_including_weak_and_wide": 0,
+        "wide_including_weak_and_wide": 1,
+        "weak_and_wide": 0,
+        "first_release_speeds_m_s": [
+          3.8657,
+          6.8904,
+          4.2079
+        ]
+      }
+    },
+    "0": {
+      "all": {
+        "n": 4,
+        "goals": 1,
+        "contacts": 4,
+        "terminal_causes": {
+          "out": 2,
+          "goal": 1,
+          "fall": 1
+        },
+        "missing_contact": 0,
+        "no_contact_and_never_physically_in_view": 0,
+        "all_initial_release_classes": {
+          "weak": 4
+        },
+        "weak_including_weak_and_wide": 4,
+        "wide_including_weak_and_wide": 1,
+        "weak_and_wide": 1,
+        "first_release_speeds_m_s": [
+          0.1914,
+          0.1576,
+          0.5137,
+          0.0819
+        ]
+      },
+      "misses": {
+        "n": 3,
+        "goals": 0,
+        "contacts": 3,
+        "terminal_causes": {
+          "out": 2,
+          "fall": 1
+        },
+        "missing_contact": 0,
+        "no_contact_and_never_physically_in_view": 0,
+        "all_initial_release_classes": {
+          "weak": 3
+        },
+        "weak_including_weak_and_wide": 3,
+        "wide_including_weak_and_wide": 0,
+        "weak_and_wide": 0,
+        "first_release_speeds_m_s": [
+          0.1914,
+          0.5137,
+          0.0819
+        ]
+      }
+    },
+    "60": {
+      "all": {
+        "n": 4,
+        "goals": 1,
+        "contacts": 1,
+        "terminal_causes": {
+          "evaluation_horizon": 3,
+          "goal": 1
+        },
+        "missing_contact": 3,
+        "no_contact_and_never_physically_in_view": 3,
+        "all_initial_release_classes": {
+          "no foot": 3,
+          "inside": 1
+        },
+        "weak_including_weak_and_wide": 0,
+        "wide_including_weak_and_wide": 0,
+        "weak_and_wide": 0,
+        "first_release_speeds_m_s": [
+          1.3561
+        ]
+      },
+      "misses": {
+        "n": 3,
+        "goals": 0,
+        "contacts": 0,
+        "terminal_causes": {
+          "evaluation_horizon": 3
+        },
+        "missing_contact": 3,
+        "no_contact_and_never_physically_in_view": 3,
+        "all_initial_release_classes": {
+          "no foot": 3
+        },
+        "weak_including_weak_and_wide": 0,
+        "wide_including_weak_and_wide": 0,
+        "weak_and_wide": 0,
+        "first_release_speeds_m_s": []
+      }
+    }
+  }
+}

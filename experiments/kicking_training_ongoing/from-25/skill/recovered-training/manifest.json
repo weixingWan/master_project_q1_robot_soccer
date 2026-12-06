@@ -1,0 +1,69 @@
+{
+  "training_goals": [
+    {
+      "seed": 4930210,
+      "layout": 7,
+      "actor": "camera-denoise",
+      "trajectory": "camera-denoise-4930210.npz",
+      "metadata": "camera-denoise-4930210.json",
+      "bytes": 874070
+    },
+    {
+      "seed": 4930001,
+      "layout": 6,
+      "actor": "sight-brake",
+      "trajectory": "sight-brake-4930001.npz",
+      "metadata": "sight-brake-4930001.json",
+      "bytes": 749756
+    },
+    {
+      "seed": 4930090,
+      "layout": 9,
+      "actor": "sight-brake",
+      "trajectory": "sight-brake-4930090.npz",
+      "metadata": "sight-brake-4930090.json",
+      "bytes": 3920401
+    },
+    {
+      "seed": 4930271,
+      "layout": 9,
+      "actor": "sight-brake",
+      "trajectory": "sight-brake-4930271.npz",
+      "metadata": "sight-brake-4930271.json",
+      "bytes": 3055746
+    },
+    {
+      "seed": 4930090,
+      "layout": 9,
+      "actor": "sight-release",
+      "trajectory": "sight-release-4930090.npz",
+      "metadata": "sight-release-4930090.json",
+      "bytes": 1423862
+    },
+    {
+      "seed": 4930001,
+      "layout": 6,
+      "actor": "slow-release",
+      "trajectory": "slow-release-4930001.npz",
+      "metadata": "slow-release-4930001.json",
+      "bytes": 827934
+    },
+    {
+      "seed": 4930090,
+      "layout": 9,
+      "actor": "slow-release",
+      "trajectory": "slow-release-4930090.npz",
+      "metadata": "slow-release-4930090.json",
+      "bytes": 666691
+    },
+    {
+      "seed": 4930240,
+      "layout": 8,
+      "actor": "slow-release",
+      "trajectory": "slow-release-4930240.npz",
+      "metadata": "slow-release-4930240.json",
+      "bytes": 803188
+    }
+  ],
+  "unique_recovered_starts": 5
+}

@@ -1,0 +1,102 @@
+{
+  "paired_training_episodes": 24,
+  "surplus_units": [
+    508,
+    90,
+    827,
+    763,
+    179,
+    224,
+    743,
+    27,
+    613,
+    472,
+    374,
+    894,
+    765,
+    263,
+    740,
+    398
+  ],
+  "calibration_episodes": 129,
+  "compression_action_rmse": 5.3963261094764815e-06,
+  "gate_coefficients": [
+    0.1424686461687088,
+    0.05190899968147278
+  ],
+  "gate_intercept": -1.3275637882474967,
+  "launch_examples": [
+    {
+      "seed": 4930001,
+      "extra_reward": 1.0,
+      "desired_slow_share": 0.9,
+      "fit_slow_share": 0.7065726043880913
+    },
+    {
+      "seed": 4930030,
+      "extra_reward": 0.0,
+      "desired_slow_share": 0.4,
+      "fit_slow_share": 0.6030471699275572
+    },
+    {
+      "seed": 4930060,
+      "extra_reward": 0.12,
+      "desired_slow_share": 0.7,
+      "fit_slow_share": 0.7919944819526443
+    },
+    {
+      "seed": 4930090,
+      "extra_reward": 1.0,
+      "desired_slow_share": 0.9,
+      "fit_slow_share": 0.6823106723749363
+    },
+    {
+      "seed": 4930121,
+      "extra_reward": -0.12,
+      "desired_slow_share": 0.2,
+      "fit_slow_share": 0.3597905641155845
+    },
+    {
+      "seed": 4930150,
+      "extra_reward": 0.0,
+      "desired_slow_share": 0.4,
+      "fit_slow_share": 0.34154087308634207
+    },
+    {
+      "seed": 4930181,
+      "extra_reward": 0.0,
+      "desired_slow_share": 0.4,
+      "fit_slow_share": 0.7214508709178333
+    },
+    {
+      "seed": 4930210,
+      "extra_reward": -0.16,
+      "desired_slow_share": 0.2,
+      "fit_slow_share": 0.6390487084605088
+    },
+    {
+      "seed": 4930240,
+      "extra_reward": 1.0,
+      "desired_slow_share": 0.9,
+      "fit_slow_share": 0.7816268961596762
+    },
+    {
+      "seed": 4930271,
+      "extra_reward": -0.28,
+      "desired_slow_share": 0.2,
+      "fit_slow_share": 0.6943187008593367
+    },
+    {
+      "seed": 4930300,
+      "extra_reward": 0.0,
+      "desired_slow_share": 0.4,
+      "fit_slow_share": 0.412583132350319
+    },
+    {
+      "seed": 4930330,
+      "extra_reward": 0.0,
+      "desired_slow_share": 0.4,
+      "fit_slow_share": 0.4000022011746162
+    }
+  ]
+}

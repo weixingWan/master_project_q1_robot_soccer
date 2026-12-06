@@ -1,0 +1,111 @@
+{
+  "fit_seeds": 367,
+  "heldout_seeds": 147,
+  "training_windows": 4920,
+  "holdout_windows": 2064,
+  "parameters": [
+    0.0,
+    16.0,
+    5.0,
+    0.68,
+    1.34
+  ],
+  "strength": 0.7109174025466686,
+  "clock_compression_rmse": 1.0784982271513989e-05,
+  "training_weighted_mse": 0.0612249561300752,
+  "visibility_zero": {
+    "frames": 2772,
+    "mean_slow_share": 0.0,
+    "max_slow_share": 0.0
+  },
+  "visibility_one": {
+    "frames": 685,
+    "mean_slow_share": -4.330187763912363e-09,
+    "max_slow_share": 1.6949591952197807e-07
+  },
+  "heldout": {
+    "0.4": {
+      "-60": {
+        "frames": 132,
+        "mean_slow_share": 0.2343919277191162,
+        "max_slow_share": 0.6986781358718872
+      },
+      "0": {
+        "frames": 372,
+        "mean_slow_share": 0.20492582023143768,
+        "max_slow_share": 0.7078168392181396
+      },
+      "60": {
+        "frames": 156,
+        "mean_slow_share": 0.0,
+        "max_slow_share": 0.0
+      }
+    },
+    "0.8": {
+      "-60": {
+        "frames": 552,
+        "mean_slow_share": 0.4851592183113098,
+        "max_slow_share": 0.7108583450317383
+      },
+      "0": {
+        "frames": 60,
+        "mean_slow_share": 0.3769168555736542,
+        "max_slow_share": 0.7106929421424866
+      },
+      "60": {
+        "frames": 312,
+        "mean_slow_share": 0.0,
+        "max_slow_share": 0.0
+      }
+    },
+    "1.5": {
+      "-60": {
+        "frames": 60,
+        "mean_slow_share": 0.03997097536921501,
+        "max_slow_share": 0.38405463099479675
+      },
+      "0": {
+        "frames": 12,
+        "mean_slow_share": 7.062329832052683e-09,
+        "max_slow_share": 8.474795976098903e-08
+      },
+      "60": {
+        "frames": 36,
+        "mean_slow_share": 0.059635963290929794,
+        "max_slow_share": 0.6626283526420593
+      }
+    },
+    "3.0": {
+      "-60": {
+        "frames": 252,
+        "mean_slow_share": 8.743836765745527e-09,
+        "max_slow_share": 3.3899183904395613e-07
+      },
+      "0": {
+        "frames": 36,
+        "mean_slow_share": 1.4124659664105366e-08,
+        "max_slow_share": 3.3899183904395613e-07
+      },
+      "60": {
+        "frames": 84,
+        "mean_slow_share": 5.0445212451677435e-09,
+        "max_slow_share": 8.474795976098903e-08
+      }
+    }
+  },
+  "extra_lags": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "gate_source": "Delayed camera forward, lateral and visibility. Target from paired native heading-conditioned outcomes.",
+  "validation_panels": {
+    "range-focus": 9716000,
+    "range-all": 9718000
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "n": 12,
+  "goals": 1,
+  "contacts": 12,
+  "effective": 11,
+  "falls": 2,
+  "outs": 8,
+  "timeouts": 1,
+  "score": 4.583333333333333,
+  "by_distance": {
+    "0.8": {
+      "n": 12,
+      "goals": 1,
+      "contacts": 12,
+      "effective": 11,
+      "falls": 2,
+      "outs": 8,
+      "timeouts": 1,
+      "score": 4.583333333333333
+    }
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "training": {
+    "frozen": {
+      "n": 48,
+      "goals": 22,
+      "contacts": 44,
+      "effective": 42,
+      "falls": 6,
+      "outs": 12,
+      "timeouts": 8,
+      "score": 8.541666666666666,
+      "by_distance": {
+        "0.4": {
+          "n": 12,
+          "goals": 9,
+          "contacts": 11,
+          "effective": 11,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 2,
+          "score": 11.875
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 0,
+          "contacts": 10,
+          "effective": 9,
+          "falls": 1,
+          "outs": 6,
+          "timeouts": 5,
+          "score": 3.0208333333333335
+        },
+        "1.5": {
+          "n": 12,
+          "goals": 10,
+          "contacts": 11,
+          "effective": 11,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 1,
+          "score": 12.8125
+        },
+        "3.0": {
+          "n": 12,
+          "goals": 3,
+          "contacts": 12,
+          "effective": 11,
+          "falls": 5,
+          "outs": 4,
+          "timeouts": 0,
+          "score": 6.458333333333333
+        }
+      }
+    },
+    "heading-part": {
+      "n": 48,
+      "goals": 26,
+      "contacts": 42,
+      "effective": 38,
+      "falls": 6,
+      "outs": 11,
+      "timeouts": 5,
+      "score": 9.270833333333334,
+      "by_distance": {
+        "0.4": {
+          "n": 12,
+          "goals": 6,
+          "contacts": 11,
+          "effective": 11,
+          "falls": 0,
+          "outs": 5,
+          "timeouts": 1,
+          "score": 9.0625
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 3,
+          "contacts": 8,
+          "effective": 5,
+          "falls": 3,
+          "outs": 2,
+          "timeouts": 4,
+          "score": 5.0
+        },
+        "1.5": {
+          "n": 12,
+          "goals": 9,
+          "contacts": 11,
+          "effective": 10,
+          "falls": 3,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 11.770833333333334
+        },
+        "3.0": {
+          "n": 12,
+          "goals": 8,
+          "contacts": 12,
+          "effective": 12,
+          "falls": 0,
+          "outs": 4,
+          "timeouts": 0,
+          "score": 11.25
+        }
+      }
+    },
+    "heading-mid": {
+      "n": 48,
+      "goals": 27,
+      "contacts": 41,
+      "effective": 37,
+      "falls": 9,
+      "outs": 7,
+      "timeouts": 5,
+      "score": 9.427083333333334,
+      "by_distance": {
+        "0.4": {
+          "n": 12,
+          "goals": 5,
+          "contacts": 8,
+          "effective": 8,
+          "falls": 1,
+          "outs": 3,
+          "timeouts": 3,
+          "score": 7.1875
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 6,
+          "contacts": 9,
+          "effective": 7,
+          "falls": 3,
+          "outs": 1,
+          "timeouts": 2,
+          "score": 8.229166666666666
+        },
+        "1.5": {
+          "n": 12,
+          "goals": 9,
+          "contacts": 12,
+          "effective": 11,
+          "falls": 2,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 12.083333333333334
+        },
+        "3.0": {
+          "n": 12,
+          "goals": 7,
+          "contacts": 12,
+          "effective": 11,
+          "falls": 3,
+          "outs": 2,
+          "timeouts": 0,
+          "score": 10.208333333333334
+        }
+      }
+    },
+    "heading-full": {
+      "n": 48,
+      "goals": 21,
+      "contacts": 43,
+      "effective": 38,
+      "falls": 8,
+      "outs": 16,
+      "timeouts": 3,
+      "score": 8.151041666666666,
+      "by_distance": {
+        "0.4": {
+          "n": 12,
+          "goals": 5,
+          "contacts": 10,
+          "effective": 10,
+          "falls": 0,
+          "outs": 5,
+          "timeouts": 2,
+          "score": 7.8125
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 4,
+          "contacts": 11,
+          "effective": 8,
+          "falls": 2,
+          "outs": 5,
+          "timeouts": 1,
+          "score": 6.875
+        },
+        "1.5": {
+          "n": 12,
+          "goals": 6,
+          "contacts": 11,
+          "effective": 11,
+          "falls": 2,
+          "outs": 4,
+          "timeouts": 0,
+          "score": 9.0625
+        },
+        "3.0": {
+          "n": 12,
+          "goals": 6,
+          "contacts": 11,
+          "effective": 9,
+          "falls": 4,
+          "outs": 2,
+          "timeouts": 0,
+          "score": 8.854166666666666
+        }
+      }
+    },
+    "range-part": {
+      "n": 48,
+      "goals": 23,
+      "contacts": 44,
+      "effective": 41,
+      "falls": 17,
+      "outs": 6,
+      "timeouts": 2,
+      "score": 8.75,
+      "by_distance": {
+        "0.4": {
+          "n": 12,
+          "goals": 7,
+          "contacts": 11,
+          "effective": 11,
+          "falls": 2,
+          "outs": 2,
+          "timeouts": 1,
+          "score": 10.0
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 3,
+          "contacts": 9,
+          "effective": 7,
+          "falls": 5,
+          "outs": 3,
+          "timeouts": 1,
+          "score": 5.416666666666667
+        },
+        "1.5": {
+          "n": 12,
+          "goals": 8,
+          "contacts": 12,
+          "effective": 11,
+          "falls": 4,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 11.145833333333334
+        },
+        "3.0": {
+          "n": 12,
+          "goals": 5,
+          "contacts": 12,
+          "effective": 12,
+          "falls": 6,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 8.4375
+        }
+      }
+    },
+    "range-full": {
+      "n": 48,
+      "goals": 30,
+      "contacts": 46,
+      "effective": 44,
+      "falls": 6,
+      "outs": 10,
+      "timeouts": 2,
+      "score": 10.572916666666666,
+      "by_distance": {
+        "0.4": {
+          "n": 12,
+          "goals": 7,
+          "contacts": 12,
+          "effective": 12,
+          "falls": 2,
+          "outs": 3,
+          "timeouts": 0,
+          "score": 10.3125
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 7,
+          "contacts": 10,
+          "effective": 10,
+          "falls": 0,
+          "outs": 3,
+          "timeouts": 2,
+          "score": 9.6875
+        },
+        "1.5": {
+          "n": 12,
+          "goals": 9,
+          "contacts": 12,
+          "effective": 11,
+          "falls": 1,
+          "outs": 2,
+          "timeouts": 0,
+          "score": 12.083333333333334
+        },
+        "3.0": {
+          "n": 12,
+          "goals": 7,
+          "contacts": 12,
+          "effective": 11,
+          "falls": 3,
+          "outs": 2,
+          "timeouts": 0,
+          "score": 10.208333333333334
+        }
+      }
+    },
+    "range-plus": {
+      "n": 48,
+      "goals": 24,
+      "contacts": 44,
+      "effective": 42,
+      "falls": 10,
+      "outs": 11,
+      "timeouts": 3,
+      "score": 9.010416666666666,
+      "by_distance": {
+        "0.4": {
+          "n": 12,
+          "goals": 7,
+          "contacts": 10,
+          "effective": 10,
+          "falls": 1,
+          "outs": 2,
+          "timeouts": 2,
+          "score": 9.6875
+        },
+        "0.8": {
+          "n": 12,
+          "goals": 5,
+          "contacts": 10,
+          "effective": 10,
+          "falls": 1,
+          "outs": 5,
+          "timeouts": 1,
+          "score": 7.8125
+        },
+        "1.5": {
+          "n": 12,
+          "goals": 9,
+          "contacts": 12,
+          "effective": 11,
+          "falls": 2,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 12.083333333333334
+        },
+        "3.0": {
+          "n": 12,
+          "goals": 3,
+          "contacts": 12,
+          "effective": 11,
+          "falls": 6,
+          "outs": 3,
+          "timeouts": 0,
+          "score": 6.458333333333333
+        }
+      }
+    }
+  },
+  "selected": "range-full"
+}

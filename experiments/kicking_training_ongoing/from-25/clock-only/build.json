@@ -1,0 +1,128 @@
+{
+  "source": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "source_file": "/home/wan/Downloads/robotkicking/linux-kicking-training/logs/kicking-full-goal-20261206/course-submission/actor.pt",
+  "clock_inputs": [
+    248,
+    144,
+    793,
+    340,
+    433,
+    619,
+    937
+  ],
+  "clock_output": 41,
+  "sensor_coefficients": [
+    0.1424686461687088,
+    0.05190899968147278
+  ],
+  "sensor_intercept": -0.42756378824749663,
+  "sole_clock_inputs_verified": true,
+  "audit_trajectories": 33,
+  "audited_windows": 3135,
+  "candidates": {
+    "weak": {
+      "sha256": "a562e98b3064ce27381c3ba4cb75e4762783083d0ff7b898caae5e3873aa8672",
+      "lags": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28
+      ],
+      "amplitude": 0.35,
+      "audit": {
+        "saturated_windows": 1960,
+        "saturated_action_max_abs": 2.384185791015625e-07,
+        "saturated_action_rms": 3.615808807921894e-08,
+        "late_fraction_saturated": 0.9730639457702637,
+        "active_launch_clock_rms": 0.06769700348377228
+      },
+      "changed_parameters": {
+        "encoder.0.weight": 12,
+        "encoder.0.bias": 6,
+        "encoder.2.weight": 6,
+        "encoder.2.bias": 1
+      }
+    },
+    "strong": {
+      "sha256": "6cc25e2c0b73b5d63155c94b643e0c348eafabcb796e66f16d25da68018c4037",
+      "lags": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28
+      ],
+      "amplitude": 0.72,
+      "audit": {
+        "saturated_windows": 1967,
+        "saturated_action_max_abs": 2.384185791015625e-07,
+        "saturated_action_rms": 3.61551961702844e-08,
+        "late_fraction_saturated": 0.9744107723236084,
+        "active_launch_clock_rms": 0.12134162336587906
+      },
+      "changed_parameters": {
+        "encoder.0.weight": 12,
+        "encoder.0.bias": 6,
+        "encoder.2.weight": 6,
+        "encoder.2.bias": 1
+      }
+    },
+    "stretch-weak": {
+      "sha256": "3e87ca0f6bdb04ebe5377f142e65e8dc74673b0ce8c4ec902aba962f5255bcaf",
+      "lags": [
+        4,
+        8,
+        12,
+        16,
+        27,
+        32,
+        38
+      ],
+      "amplitude": 0.35,
+      "audit": {
+        "saturated_windows": 1668,
+        "saturated_action_max_abs": 2.384185791015625e-07,
+        "saturated_action_rms": 3.618226784851686e-08,
+        "late_fraction_saturated": 0.9696969985961914,
+        "active_launch_clock_rms": 0.18112175166606903
+      },
+      "changed_parameters": {
+        "encoder.0.weight": 18,
+        "encoder.0.bias": 6,
+        "encoder.2.weight": 6,
+        "encoder.2.bias": 1
+      }
+    },
+    "stretch-strong": {
+      "sha256": "f7cb281bbf9d135ffdd16eb1904577b5d9f70bbf4de6a0c802166b6f91667ac1",
+      "lags": [
+        4,
+        8,
+        12,
+        16,
+        27,
+        32,
+        38
+      ],
+      "amplitude": 0.72,
+      "audit": {
+        "saturated_windows": 1668,
+        "saturated_action_max_abs": 2.384185791015625e-07,
+        "saturated_action_rms": 3.617346067130711e-08,
+        "late_fraction_saturated": 0.9717171788215637,
+        "active_launch_clock_rms": 0.2421247363090515
+      },
+      "changed_parameters": {
+        "encoder.0.weight": 18,
+        "encoder.0.bias": 6,
+        "encoder.2.weight": 6,
+        "encoder.2.bias": 1
+      }
+    }
+  }
+}

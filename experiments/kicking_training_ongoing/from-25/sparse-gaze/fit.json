@@ -1,0 +1,65 @@
+{
+  "source": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "features": [
+    8,
+    9,
+    10,
+    70,
+    135
+  ],
+  "starts": 81,
+  "validation_starts": [
+    3670007,
+    3670010,
+    3670014,
+    3670052,
+    3670057,
+    3680003,
+    3680021,
+    6886002,
+    6886019,
+    6886021,
+    6887001,
+    6887019,
+    6887058,
+    11499510,
+    11530012,
+    11530210,
+    11530511
+  ],
+  "goal_trajectories": 149,
+  "samples": 15411,
+  "active_targets": 743,
+  "positive_targets": 86,
+  "selected_epoch": 800,
+  "fitted_waist_amplitude": 0.6611629724502563,
+  "offline_validation": {
+    "active": 0.21075211465358734,
+    "off": 0.059522513300180435,
+    "early": 0.011268255300819874,
+    "all": 0.0820300355553627
+  },
+  "heldout_active_target_rms": 0.5052766799926758,
+  "lanes": [
+    [
+      214,
+      226
+    ],
+    87,
+    113
+  ],
+  "models": {
+    "soft": {
+      "sha256": "e858365cba268b074ad20f23b704b382eef7faaa59378ac3ac75441bca2650d7",
+      "heldout_active_error": 0.25726988911628723,
+      "heldout_inactive_error": 0.041060950607061386,
+      "other_action_rms": 0.0009413351071998477
+    },
+    "full": {
+      "sha256": "df4bc49f670a94bf3ad0e0a59560fba106a904f944cd962ab70e86add26f17ca",
+      "heldout_active_error": 0.21063962578773499,
+      "heldout_inactive_error": 0.05956624820828438,
+      "other_action_rms": 0.0009413351071998477
+    }
+  }
+}

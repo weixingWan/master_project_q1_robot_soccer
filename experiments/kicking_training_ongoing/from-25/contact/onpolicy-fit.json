@@ -1,0 +1,77 @@
+{
+  "source_sha256": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "prior_gaze_sha256": "eb259134eed3109c02b48f5a47b59a6abcf0a72d9a2eba208c7cae93e0d06200",
+  "actor_sha256": "4e878a7d6dc1dded94c1879e8748bdfc5ae1f3781b325d6252502794e106e39e",
+  "new_scoring_trajectories": 12,
+  "historical_scoring_trajectories": 78,
+  "distinct_new_starts": 12,
+  "total_fit_frames": 8536,
+  "total_holdout_frames": 2631,
+  "holdout_seeds": [
+    3670009,
+    3670013,
+    3670019,
+    3670021,
+    3670057,
+    3670060,
+    3670086,
+    6884015,
+    11499206,
+    11500122,
+    11500508
+  ],
+  "alphas": {
+    "1.0": {
+      "weighted": 0.09250515209717904,
+      "on_policy": 0.08466416822848756,
+      "history": 0.1031551057319661,
+      "active": 0.22748349814314256,
+      "startup": 0.04956984666161708
+    },
+    "10.0": {
+      "weighted": 0.0900968811600224,
+      "on_policy": 0.0825226762111122,
+      "history": 0.10039238941942713,
+      "active": 0.22518319759202973,
+      "startup": 0.047644459008522946
+    },
+    "100.0": {
+      "weighted": 0.09000107634519479,
+      "on_policy": 0.08304302986843519,
+      "history": 0.09953023230978228,
+      "active": 0.21805039200889575,
+      "startup": 0.0469158198242344
+    },
+    "500.0": {
+      "weighted": 0.09124758315280872,
+      "on_policy": 0.08561488916777335,
+      "history": 0.09909813170416827,
+      "active": 0.2157610650908833,
+      "startup": 0.04433134388310451
+    }
+  },
+  "chosen_alpha": 100.0,
+  "prior_right": {
+    "weighted": 0.09132771406685569,
+    "on_policy": 0.08952772007385498,
+    "history": 0.09396307465839746,
+    "active": 0.2575894880326323,
+    "startup": 0.03868623268444273
+  },
+  "frozen_action": {
+    "weighted": 0.1094734688014475,
+    "on_policy": 0.10677674498245329,
+    "history": 0.11339837311435269,
+    "active": 0.4382854234135647,
+    "startup": 0.0
+  },
+  "chosen": {
+    "weighted": 0.09000107634519479,
+    "on_policy": 0.08304302986843519,
+    "history": 0.09953023230978228,
+    "active": 0.21805039200889575,
+    "startup": 0.0469158198242344
+  },
+  "same_other_parameters": true,
+  "same_other_output_rows": true
+}

@@ -1,0 +1,122 @@
+{
+  "all": {
+    "frozen": {
+      "n": 24,
+      "goals": 12,
+      "contacts": 21,
+      "effective": 20,
+      "falls": 2,
+      "outs": 8,
+      "timeouts": 2,
+      "score": 8.854166666666666
+    },
+    "gaze": {
+      "n": 24,
+      "goals": 15,
+      "contacts": 23,
+      "effective": 21,
+      "falls": 4,
+      "outs": 4,
+      "timeouts": 1,
+      "score": 10.520833333333334
+    },
+    "gained_goals": 7,
+    "lost_goals": 4
+  },
+  "distance-0": {
+    "frozen": {
+      "n": 6,
+      "goals": 4,
+      "contacts": 6,
+      "effective": 6,
+      "falls": 0,
+      "outs": 2,
+      "timeouts": 0,
+      "score": 11.25
+    },
+    "gaze": {
+      "n": 6,
+      "goals": 3,
+      "contacts": 5,
+      "effective": 5,
+      "falls": 0,
+      "outs": 2,
+      "timeouts": 1,
+      "score": 8.75
+    },
+    "gained_goals": 0,
+    "lost_goals": 1
+  },
+  "distance-1": {
+    "frozen": {
+      "n": 6,
+      "goals": 3,
+      "contacts": 4,
+      "effective": 4,
+      "falls": 0,
+      "outs": 1,
+      "timeouts": 2,
+      "score": 8.125
+    },
+    "gaze": {
+      "n": 6,
+      "goals": 4,
+      "contacts": 6,
+      "effective": 5,
+      "falls": 0,
+      "outs": 2,
+      "timeouts": 0,
+      "score": 11.041666666666666
+    },
+    "gained_goals": 2,
+    "lost_goals": 1
+  },
+  "distance-2": {
+    "frozen": {
+      "n": 6,
+      "goals": 2,
+      "contacts": 6,
+      "effective": 6,
+      "falls": 0,
+      "outs": 4,
+      "timeouts": 0,
+      "score": 7.5
+    },
+    "gaze": {
+      "n": 6,
+      "goals": 5,
+      "contacts": 6,
+      "effective": 6,
+      "falls": 1,
+      "outs": 0,
+      "timeouts": 0,
+      "score": 13.125
+    },
+    "gained_goals": 3,
+    "lost_goals": 0
+  },
+  "distance-3": {
+    "frozen": {
+      "n": 6,
+      "goals": 3,
+      "contacts": 5,
+      "effective": 4,
+      "falls": 2,
+      "outs": 1,
+      "timeouts": 0,
+      "score": 8.541666666666666
+    },
+    "gaze": {
+      "n": 6,
+      "goals": 3,
+      "contacts": 6,
+      "effective": 5,
+      "falls": 3,
+      "outs": 0,
+      "timeouts": 0,
+      "score": 9.166666666666666
+    },
+    "gained_goals": 2,
+    "lost_goals": 2
+  }
+}

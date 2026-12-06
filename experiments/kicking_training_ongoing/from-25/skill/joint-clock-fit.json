@@ -1,0 +1,50 @@
+{
+  "parent": "adaptive-release.pt",
+  "initial_baseline": "25/40",
+  "corrected_lanes": [
+    248,
+    144,
+    793,
+    340,
+    433,
+    619,
+    937,
+    508,
+    90,
+    827,
+    763,
+    179,
+    224,
+    743,
+    27,
+    613,
+    472,
+    374,
+    894,
+    765,
+    263,
+    740,
+    398
+  ],
+  "teacher_hash_training_goals": 370,
+  "holdout": {
+    "corrective_training": {
+      "episodes": 8,
+      "mature_frames": 3712,
+      "all_reset_zero": true,
+      "nonreset_signed_command_min": -0.022557517084198543,
+      "gravity_mature_classified_reset": 0,
+      "joint_mature_classified_reset": 0
+    },
+    "incumbent_traces": {
+      "episodes": 48,
+      "mature_frames": 54274,
+      "all_reset_zero": true,
+      "nonreset_signed_command_min": -0.020795935061657063,
+      "gravity_mature_classified_reset": 8,
+      "joint_mature_classified_reset": 0
+    }
+  },
+  "selection": "One matched 24-layout hash-training panel. Advance if 0.8 m scores increase, total goals do not decrease and falls rise by at most two.",
+  "panel_start": 4940000
+}

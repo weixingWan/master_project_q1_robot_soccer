@@ -1,0 +1,98 @@
+{
+  "train": {
+    "parent": {
+      "n": 6,
+      "goals": 1,
+      "falls": 2,
+      "contact": 4,
+      "effective": 3,
+      "score": 4.166666666666667
+    },
+    "toe-left": {
+      "n": 6,
+      "goals": 2,
+      "falls": 1,
+      "contact": 5,
+      "effective": 4,
+      "score": 6.666666666666667
+    },
+    "toe-right": {
+      "n": 6,
+      "goals": 0,
+      "falls": 1,
+      "contact": 3,
+      "effective": 2,
+      "score": 1.6666666666666667
+    },
+    "toe-both": {
+      "n": 6,
+      "goals": 1,
+      "falls": 2,
+      "contact": 4,
+      "effective": 3,
+      "score": 4.166666666666667
+    },
+    "toe-lateral": {
+      "n": 6,
+      "goals": 1,
+      "falls": 0,
+      "contact": 4,
+      "effective": 4,
+      "score": 4.375
+    },
+    "toe-height": {
+      "n": 6,
+      "goals": 2,
+      "falls": 0,
+      "contact": 5,
+      "effective": 4,
+      "score": 6.666666666666667
+    }
+  },
+  "train2": {
+    "parent": {
+      "n": 12,
+      "goals": 3,
+      "falls": 0,
+      "contact": 9,
+      "effective": 9,
+      "score": 5.625
+    },
+    "toe-height": {
+      "n": 12,
+      "goals": 2,
+      "falls": 0,
+      "contact": 9,
+      "effective": 9,
+      "score": 4.6875
+    },
+    "toe-left": {
+      "n": 12,
+      "goals": 2,
+      "falls": 3,
+      "contact": 10,
+      "effective": 7,
+      "score": 4.6875
+    }
+  },
+  "frozen": "toe-height",
+  "focus": {
+    "parent": {
+      "n": 12,
+      "goals": 4,
+      "falls": 1,
+      "contact": 9,
+      "effective": 8,
+      "score": 6.458333333333333
+    },
+    "toe-height": {
+      "n": 12,
+      "goals": 2,
+      "falls": 2,
+      "contact": 10,
+      "effective": 9,
+      "score": 4.895833333333333
+    }
+  },
+  "status": "Focused holdout insufficient"
+}

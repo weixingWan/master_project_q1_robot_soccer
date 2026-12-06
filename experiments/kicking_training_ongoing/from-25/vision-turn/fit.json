@@ -1,0 +1,14 @@
+{
+  "episodes": 217,
+  "independent_seeds": 15,
+  "train_frames": 22618,
+  "test_frames": 1889,
+  "heldout_target_rms": [
+    0.4934540092945099,
+    0.24584567546844482
+  ],
+  "heldout_fit_rmse": [
+    0.32585448026657104,
+    0.1818084418773651
+  ]
+}

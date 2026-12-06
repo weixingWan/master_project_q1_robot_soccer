@@ -1,0 +1,19 @@
+{
+  "scanned_starts": 30,
+  "rescued_training_starts": [
+    13600000,
+    13600201,
+    13600300,
+    13600800,
+    13600901,
+    13601200,
+    13601400,
+    13601501
+  ],
+  "positive_frames": 248,
+  "anchor_frames": 5500,
+  "target_rmse": 0.06244395673274994,
+  "fit_rmse": 0.03216429427266121,
+  "leave_one_rescue_out_rmse": 0.04349693679250777,
+  "off_phase_output_rmse": 0.008440352976322174
+}

@@ -1,0 +1,48 @@
+{
+  "parent": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "parameters": {
+    "frozen": [
+      0,
+      1,
+      0
+    ],
+    "anticipate": [
+      0,
+      1,
+      0.14
+    ],
+    "lag": [
+      0,
+      1,
+      -0.14
+    ],
+    "turn-in": [
+      0,
+      1.55,
+      0
+    ],
+    "turn-out": [
+      0,
+      0.6,
+      0
+    ],
+    "aim-left": [
+      9.0,
+      1,
+      0
+    ],
+    "aim-right": [
+      -9.0,
+      1,
+      0
+    ],
+    "mirror": [
+      0,
+      1,
+      0
+    ]
+  },
+  "training": "12 hash-train 0.8 m starts per proposal",
+  "validation": "Up to three highest training-goal proposals evaluated on 30 independent starts across all distances.",
+  "choice": "More 0.8 m goals than incumbent, at least as many total goals and at most one extra fall on validation. Resort by focus goals then total goals, falls."
+}

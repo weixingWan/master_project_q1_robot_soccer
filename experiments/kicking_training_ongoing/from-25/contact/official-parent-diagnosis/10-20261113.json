@@ -1,0 +1,64 @@
+{
+  "task": "kicking",
+  "case_id": "nominal-base",
+  "seed": 20261113,
+  "initial_conditions": {
+    "base_case": {
+      "distance": 0.8,
+      "heading_degrees": 60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ]
+    },
+    "position_offset_xy_m": [
+      0.018436750740681847,
+      0.04188229892506492
+    ],
+    "yaw_offset_deg": -2.892615562857672,
+    "robot_xy": [
+      -1.7815522354861466,
+      0.046080145488646425
+    ],
+    "ball_xy": [
+      -0.9815632492593181,
+      0.04188229892506492
+    ]
+  },
+  "success": false,
+  "verified_success": false,
+  "effective_kick": false,
+  "reached_ball": true,
+  "goal": false,
+  "fall": false,
+  "timeout": true,
+  "out_of_bounds": false,
+  "terminal_cause": "evaluation_horizon",
+  "failure_reason": "evaluation_horizon",
+  "first_touch_s": null,
+  "completion_time_s": null,
+  "initial_distance_to_goal_m": 7.981673134681112,
+  "max_goal_progress_m": 1.9048598889120951,
+  "post_touch_progress_m": 0.0,
+  "progress": 0.0,
+  "steps": 30000,
+  "layout": 10,
+  "foot_body_ids": [
+    7,
+    13
+  ],
+  "body_names": {
+    "11": "right_knee_link"
+  },
+  "ball_delay": 5,
+  "camera": {
+    "precontact_control_frames": 3000,
+    "in_cone_frames": 0,
+    "precontact_cone_fraction": 0.0,
+    "precontact_vertical_out_fraction": 0.3303333333333333,
+    "precontact_delivered_visible_fraction": 0.010666666666666666
+  },
+  "episode": 10,
+  "matched_all_archived_grader_fields": true,
+  "matched_field_count": 23
+}
