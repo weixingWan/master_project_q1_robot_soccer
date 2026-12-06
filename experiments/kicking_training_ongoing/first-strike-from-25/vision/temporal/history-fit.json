@@ -1,0 +1,21 @@
+{
+  "active_latent_target_rms": 0.22882409393787384,
+  "active_latent_error": 0.214865043759346,
+  "native_correction_rms": 0.019963517785072327,
+  "models": {
+    "history-soft": {
+      "sha256": "81ea414008e075fc1f38de693defa4a3b351a7ff21e39bfae313288bc77d6c4f",
+      "active_action_rms": 0.001072412240318954,
+      "off_action_rms": 0.00018506564083509147,
+      "goal_rms": 0.0075861369259655476,
+      "active_motor_imitation_rmse": 0.007325385231524706
+    },
+    "history-full": {
+      "sha256": "b53881a4748e242ab1ba02a4286d8331741eb8a02838e6fe5c1d4d31672a6a23",
+      "active_action_rms": 0.002315192250534892,
+      "off_action_rms": 0.00039683328941464424,
+      "goal_rms": 0.016370084136724472,
+      "active_motor_imitation_rmse": 0.015807759016752243
+    }
+  }
+}

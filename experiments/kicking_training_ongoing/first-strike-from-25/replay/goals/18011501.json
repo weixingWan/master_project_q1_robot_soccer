@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "nq": 36,
+  "nv": 34,
+  "substeps": 10,
+  "physics_dt": 0.002,
+  "control_dt": 0.02,
+  "steps": 334,
+  "duration_s": 6.679999999999486,
+  "first_touch_s": 3.2539999999998632,
+  "post_touch_max_progress_m": 5.285150571268176,
+  "ball_goal_net_progress_m": 4.92480699669137,
+  "ball_delay_steps": 7,
+  "spawn_group": 0,
+  "termination": "goal",
+  "task_success": true,
+  "verified_success": true,
+  "policy_imitation_eligible": true,
+  "contact": true,
+  "effective_kick": true,
+  "recovered_after_touch": true,
+  "timeout": false,
+  "failure": false,
+  "terminated": true,
+  "truncated": false,
+  "split": "train",
+  "seed": 18011501,
+  "base_case_index": 15,
+  "starting_terminal": "fall",
+  "preserved_starting_first_strike": false,
+  "first_strike": true,
+  "source_checkpoint": "combined/brace-aim.pt",
+  "source_sha256": "7db73e5e5bc37ed8ccc92efb3515bd5174fdd448ad255532e92fbef50c521269",
+  "instructor_episode": {
+    "task": "kicking",
+    "case_id": "private",
+    "seed": 18011501,
+    "initial_conditions": {
+      "base_case": {
+        "distance": 1.5,
+        "heading_degrees": 0.0,
+        "ball_xy": [
+          1.0,
+          1.0
+        ]
+      },
+      "position_offset_xy_m": [
+        0.03290419614309423,
+        0.010742500927006153
+      ],
+      "yaw_offset_deg": 0.29921629784101267,
+      "robot_xy": [
+        -0.44602934511642167,
+        1.2612531404966407
+      ],
+      "ball_xy": [
+        1.0329041961430943,
+        1.0107425009270061
+      ]
+    },
+    "success": true,
+    "verified_success": true,
+    "effective_kick": true,
+    "reached_ball": true,
+    "goal": true,
+    "fall": false,
+    "timeout": false,
+    "out_of_bounds": false,
+    "terminal_cause": "goal",
+    "failure_reason": null,
+    "first_touch_s": 3.254,
+    "completion_time_s": 6.68,
+    "initial_distance_to_goal_m": 6.052093252386886,
+    "max_goal_progress_m": 5.33279492284081,
+    "post_touch_progress_m": 5.285169334022649,
+    "progress": 1.0,
+    "steps": 3340
+  },
+  "source_panel": "runs/screen",
+  "teacher_sha256": "66faa8a2e8c9f4064477d5cb422bb14265996343e462ee4424a648de6ce9d65e"
+}

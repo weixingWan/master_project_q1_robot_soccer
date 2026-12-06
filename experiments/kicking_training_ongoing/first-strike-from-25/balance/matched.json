@@ -1,0 +1,1650 @@
+{
+  "select": {
+    "pre-release-damp": {
+      "parent": {
+        "all": {
+          "n": 12,
+          "goals": 5,
+          "first": 5,
+          "first030": 5,
+          "contact": 11,
+          "falls": 3,
+          "post_falls": 3,
+          "sighted": 10,
+          "on_target": 6,
+          "angle_median": 8.11042436144478,
+          "score": 7.916666666666667
+        },
+        "close_right": {
+          "n": 2,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 2,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 2,
+          "on_target": 1,
+          "angle_median": 7.639647043892954,
+          "score": 9.375
+        },
+        "near": {
+          "n": 3,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 3,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 3,
+          "on_target": 1,
+          "angle_median": 9.48230843340862,
+          "score": 7.5
+        },
+        "other": {
+          "n": 10,
+          "goals": 4,
+          "first": 4,
+          "first030": 4,
+          "contact": 9,
+          "falls": 2,
+          "post_falls": 2,
+          "sighted": 8,
+          "on_target": 5,
+          "angle_median": 8.581201678996605,
+          "score": 7.625
+        }
+      },
+      "candidate": {
+        "all": {
+          "n": 12,
+          "goals": 7,
+          "first": 7,
+          "first030": 7,
+          "contact": 10,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 10,
+          "on_target": 7,
+          "angle_median": 6.794532436940175,
+          "score": 9.6875
+        },
+        "close_right": {
+          "n": 2,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 2,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 2,
+          "on_target": 1,
+          "angle_median": 11.46186567062751,
+          "score": 9.375
+        },
+        "near": {
+          "n": 3,
+          "goals": 2,
+          "first": 2,
+          "first030": 2,
+          "contact": 3,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 3,
+          "on_target": 2,
+          "angle_median": 7.692249386662474,
+          "score": 11.25
+        },
+        "other": {
+          "n": 10,
+          "goals": 6,
+          "first": 6,
+          "first030": 6,
+          "contact": 8,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 8,
+          "on_target": 6,
+          "angle_median": 6.126214985529133,
+          "score": 9.75
+        }
+      },
+      "rescues": 4,
+      "losses": 2,
+      "pairs": [
+        {
+          "seed": 18120000,
+          "layout": 2,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120101,
+          "layout": 14,
+          "parent": "fall",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120200,
+          "layout": 10,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120300,
+          "layout": 11,
+          "parent": "fall",
+          "candidate": "out",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18120402,
+          "layout": 0,
+          "parent": "evaluation_horizon",
+          "candidate": "out",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18120500,
+          "layout": 13,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120600,
+          "layout": 15,
+          "parent": "goal",
+          "candidate": "evaluation_horizon",
+          "parent_first": true,
+          "candidate_first": false,
+          "parent_on_target": true,
+          "candidate_on_target": null
+        },
+        {
+          "seed": 18120700,
+          "layout": 17,
+          "parent": "fall",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120800,
+          "layout": 5,
+          "parent": "evaluation_horizon",
+          "candidate": "evaluation_horizon",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": null,
+          "candidate_on_target": null
+        },
+        {
+          "seed": 18120900,
+          "layout": 6,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18121001,
+          "layout": 18,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18121101,
+          "layout": 22,
+          "parent": "goal",
+          "candidate": "out",
+          "parent_first": true,
+          "candidate_first": false,
+          "parent_on_target": true,
+          "candidate_on_target": false
+        }
+      ]
+    },
+    "pre-reused": {
+      "parent": {
+        "all": {
+          "n": 12,
+          "goals": 5,
+          "first": 5,
+          "first030": 5,
+          "contact": 11,
+          "falls": 3,
+          "post_falls": 3,
+          "sighted": 10,
+          "on_target": 6,
+          "angle_median": 8.11042436144478,
+          "score": 7.916666666666667
+        },
+        "close_right": {
+          "n": 2,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 2,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 2,
+          "on_target": 1,
+          "angle_median": 7.639647043892954,
+          "score": 9.375
+        },
+        "near": {
+          "n": 3,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 3,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 3,
+          "on_target": 1,
+          "angle_median": 9.48230843340862,
+          "score": 7.5
+        },
+        "other": {
+          "n": 10,
+          "goals": 4,
+          "first": 4,
+          "first030": 4,
+          "contact": 9,
+          "falls": 2,
+          "post_falls": 2,
+          "sighted": 8,
+          "on_target": 5,
+          "angle_median": 8.581201678996605,
+          "score": 7.625
+        }
+      },
+      "candidate": {
+        "all": {
+          "n": 12,
+          "goals": 8,
+          "first": 6,
+          "first030": 6,
+          "contact": 10,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 10,
+          "on_target": 7,
+          "angle_median": 6.48227857030216,
+          "score": 10.625
+        },
+        "close_right": {
+          "n": 2,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 2,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 2,
+          "on_target": 2,
+          "angle_median": 6.860630384579896,
+          "score": 9.375
+        },
+        "near": {
+          "n": 3,
+          "goals": 2,
+          "first": 2,
+          "first030": 2,
+          "contact": 3,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 3,
+          "on_target": 3,
+          "angle_median": 4.812467277646835,
+          "score": 11.25
+        },
+        "other": {
+          "n": 10,
+          "goals": 7,
+          "first": 5,
+          "first030": 5,
+          "contact": 8,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 8,
+          "on_target": 5,
+          "angle_median": 6.281750568508613,
+          "score": 10.875
+        }
+      },
+      "rescues": 4,
+      "losses": 1,
+      "pairs": [
+        {
+          "seed": 18120000,
+          "layout": 2,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120101,
+          "layout": 14,
+          "parent": "fall",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120200,
+          "layout": 10,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120300,
+          "layout": 11,
+          "parent": "fall",
+          "candidate": "out",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120402,
+          "layout": 0,
+          "parent": "evaluation_horizon",
+          "candidate": "evaluation_horizon",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": null
+        },
+        {
+          "seed": 18120500,
+          "layout": 13,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18120600,
+          "layout": 15,
+          "parent": "goal",
+          "candidate": "out",
+          "parent_first": true,
+          "candidate_first": false,
+          "parent_on_target": true,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18120700,
+          "layout": 17,
+          "parent": "fall",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120800,
+          "layout": 5,
+          "parent": "evaluation_horizon",
+          "candidate": "evaluation_horizon",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": null,
+          "candidate_on_target": null
+        },
+        {
+          "seed": 18120900,
+          "layout": 6,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18121001,
+          "layout": 18,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18121101,
+          "layout": 22,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": false
+        }
+      ]
+    },
+    "release-damp": {
+      "parent": {
+        "all": {
+          "n": 12,
+          "goals": 5,
+          "first": 5,
+          "first030": 5,
+          "contact": 11,
+          "falls": 3,
+          "post_falls": 3,
+          "sighted": 10,
+          "on_target": 6,
+          "angle_median": 8.11042436144478,
+          "score": 7.916666666666667
+        },
+        "close_right": {
+          "n": 2,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 2,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 2,
+          "on_target": 1,
+          "angle_median": 7.639647043892954,
+          "score": 9.375
+        },
+        "near": {
+          "n": 3,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 3,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 3,
+          "on_target": 1,
+          "angle_median": 9.48230843340862,
+          "score": 7.5
+        },
+        "other": {
+          "n": 10,
+          "goals": 4,
+          "first": 4,
+          "first030": 4,
+          "contact": 9,
+          "falls": 2,
+          "post_falls": 2,
+          "sighted": 8,
+          "on_target": 5,
+          "angle_median": 8.581201678996605,
+          "score": 7.625
+        }
+      },
+      "candidate": {
+        "all": {
+          "n": 12,
+          "goals": 6,
+          "first": 5,
+          "first030": 5,
+          "contact": 11,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 10,
+          "on_target": 6,
+          "angle_median": 8.41441574089318,
+          "score": 8.854166666666666
+        },
+        "close_right": {
+          "n": 2,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 2,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 2,
+          "on_target": 1,
+          "angle_median": 21.884569445769618,
+          "score": 9.375
+        },
+        "near": {
+          "n": 3,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 3,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 3,
+          "on_target": 1,
+          "angle_median": 10.03408371759779,
+          "score": 7.5
+        },
+        "other": {
+          "n": 10,
+          "goals": 5,
+          "first": 4,
+          "first030": 4,
+          "contact": 9,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 8,
+          "on_target": 5,
+          "angle_median": 7.873384093072069,
+          "score": 8.75
+        }
+      },
+      "rescues": 3,
+      "losses": 2,
+      "pairs": [
+        {
+          "seed": 18120000,
+          "layout": 2,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120101,
+          "layout": 14,
+          "parent": "fall",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120200,
+          "layout": 10,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120300,
+          "layout": 11,
+          "parent": "fall",
+          "candidate": "out",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18120402,
+          "layout": 0,
+          "parent": "evaluation_horizon",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": false,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18120500,
+          "layout": 13,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120600,
+          "layout": 15,
+          "parent": "goal",
+          "candidate": "fall",
+          "parent_first": true,
+          "candidate_first": false,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120700,
+          "layout": 17,
+          "parent": "fall",
+          "candidate": "out",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18120800,
+          "layout": 5,
+          "parent": "evaluation_horizon",
+          "candidate": "evaluation_horizon",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": null,
+          "candidate_on_target": null
+        },
+        {
+          "seed": 18120900,
+          "layout": 6,
+          "parent": "out",
+          "candidate": "out",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18121001,
+          "layout": 18,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18121101,
+          "layout": 22,
+          "parent": "goal",
+          "candidate": "out",
+          "parent_first": true,
+          "candidate_first": false,
+          "parent_on_target": true,
+          "candidate_on_target": false
+        }
+      ]
+    },
+    "reused": {
+      "parent": {
+        "all": {
+          "n": 12,
+          "goals": 5,
+          "first": 5,
+          "first030": 5,
+          "contact": 11,
+          "falls": 3,
+          "post_falls": 3,
+          "sighted": 10,
+          "on_target": 6,
+          "angle_median": 8.11042436144478,
+          "score": 7.916666666666667
+        },
+        "close_right": {
+          "n": 2,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 2,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 2,
+          "on_target": 1,
+          "angle_median": 7.639647043892954,
+          "score": 9.375
+        },
+        "near": {
+          "n": 3,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 3,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 3,
+          "on_target": 1,
+          "angle_median": 9.48230843340862,
+          "score": 7.5
+        },
+        "other": {
+          "n": 10,
+          "goals": 4,
+          "first": 4,
+          "first030": 4,
+          "contact": 9,
+          "falls": 2,
+          "post_falls": 2,
+          "sighted": 8,
+          "on_target": 5,
+          "angle_median": 8.581201678996605,
+          "score": 7.625
+        }
+      },
+      "candidate": {
+        "all": {
+          "n": 12,
+          "goals": 9,
+          "first": 6,
+          "first030": 8,
+          "contact": 10,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 10,
+          "on_target": 7,
+          "angle_median": 4.611089554788464,
+          "score": 11.5625
+        },
+        "close_right": {
+          "n": 2,
+          "goals": 2,
+          "first": 1,
+          "first030": 2,
+          "contact": 2,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 2,
+          "on_target": 2,
+          "angle_median": 0.2600622912045098,
+          "score": 15.0
+        },
+        "near": {
+          "n": 3,
+          "goals": 3,
+          "first": 2,
+          "first030": 3,
+          "contact": 3,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 3,
+          "on_target": 3,
+          "angle_median": 0.4024680427349566,
+          "score": 15.0
+        },
+        "other": {
+          "n": 10,
+          "goals": 7,
+          "first": 5,
+          "first030": 6,
+          "contact": 8,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 8,
+          "on_target": 5,
+          "angle_median": 5.478538716251114,
+          "score": 10.875
+        }
+      },
+      "rescues": 4,
+      "losses": 0,
+      "pairs": [
+        {
+          "seed": 18120000,
+          "layout": 2,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120101,
+          "layout": 14,
+          "parent": "fall",
+          "candidate": "fall",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": true,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18120200,
+          "layout": 10,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120300,
+          "layout": 11,
+          "parent": "fall",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120402,
+          "layout": 0,
+          "parent": "evaluation_horizon",
+          "candidate": "evaluation_horizon",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": null
+        },
+        {
+          "seed": 18120500,
+          "layout": 13,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18120600,
+          "layout": 15,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": false,
+          "parent_on_target": true,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18120700,
+          "layout": 17,
+          "parent": "fall",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18120800,
+          "layout": 5,
+          "parent": "evaluation_horizon",
+          "candidate": "evaluation_horizon",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": null,
+          "candidate_on_target": null
+        },
+        {
+          "seed": 18120900,
+          "layout": 6,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18121001,
+          "layout": 18,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18121101,
+          "layout": 22,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        }
+      ]
+    }
+  },
+  "all-layout": {
+    "pre-release-damp": {
+      "parent": {
+        "all": {
+          "n": 24,
+          "goals": 13,
+          "first": 12,
+          "first030": 13,
+          "contact": 21,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 21,
+          "on_target": 14,
+          "angle_median": 8.397188757236808,
+          "score": 9.375
+        },
+        "close_right": {
+          "n": 2,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 2,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 2,
+          "on_target": 1,
+          "angle_median": 7.302522486451719,
+          "score": 9.375
+        },
+        "near": {
+          "n": 6,
+          "goals": 3,
+          "first": 3,
+          "first030": 3,
+          "contact": 6,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 6,
+          "on_target": 4,
+          "angle_median": 7.252450571515633,
+          "score": 9.375
+        },
+        "other": {
+          "n": 22,
+          "goals": 12,
+          "first": 11,
+          "first030": 12,
+          "contact": 19,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 19,
+          "on_target": 13,
+          "angle_median": 8.397188757236808,
+          "score": 9.375
+        }
+      },
+      "candidate": {
+        "all": {
+          "n": 24,
+          "goals": 13,
+          "first": 12,
+          "first030": 13,
+          "contact": 21,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 21,
+          "on_target": 14,
+          "angle_median": 7.663165721316216,
+          "score": 9.322916666666666
+        },
+        "close_right": {
+          "n": 2,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 2,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 2,
+          "on_target": 2,
+          "angle_median": 4.8944490350875185,
+          "score": 9.375
+        },
+        "near": {
+          "n": 6,
+          "goals": 4,
+          "first": 4,
+          "first030": 4,
+          "contact": 6,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 6,
+          "on_target": 4,
+          "angle_median": 7.663165721316216,
+          "score": 11.25
+        },
+        "other": {
+          "n": 22,
+          "goals": 12,
+          "first": 11,
+          "first030": 12,
+          "contact": 19,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 19,
+          "on_target": 12,
+          "angle_median": 7.955887918247447,
+          "score": 9.318181818181818
+        }
+      },
+      "rescues": 4,
+      "losses": 4,
+      "pairs": [
+        {
+          "seed": 18130000,
+          "layout": 0,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18130101,
+          "layout": 1,
+          "parent": "evaluation_horizon",
+          "candidate": "evaluation_horizon",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": null,
+          "candidate_on_target": null
+        },
+        {
+          "seed": 18130200,
+          "layout": 2,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18130300,
+          "layout": 3,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18130400,
+          "layout": 4,
+          "parent": "evaluation_horizon",
+          "candidate": "evaluation_horizon",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": null,
+          "candidate_on_target": null
+        },
+        {
+          "seed": 18130500,
+          "layout": 5,
+          "parent": "evaluation_horizon",
+          "candidate": "evaluation_horizon",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": null,
+          "candidate_on_target": null
+        },
+        {
+          "seed": 18130601,
+          "layout": 6,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18130700,
+          "layout": 7,
+          "parent": "out",
+          "candidate": "out",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18130800,
+          "layout": 8,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18130900,
+          "layout": 9,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18131000,
+          "layout": 10,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18131101,
+          "layout": 11,
+          "parent": "out",
+          "candidate": "out",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18131201,
+          "layout": 12,
+          "parent": "goal",
+          "candidate": "fall",
+          "parent_first": true,
+          "candidate_first": false,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18131301,
+          "layout": 13,
+          "parent": "goal",
+          "candidate": "out",
+          "parent_first": true,
+          "candidate_first": false,
+          "parent_on_target": true,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18131401,
+          "layout": 14,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18131500,
+          "layout": 15,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18131600,
+          "layout": 16,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18131700,
+          "layout": 17,
+          "parent": "goal",
+          "candidate": "out",
+          "parent_first": true,
+          "candidate_first": false,
+          "parent_on_target": true,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18131801,
+          "layout": 18,
+          "parent": "goal",
+          "candidate": "out",
+          "parent_first": true,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18131900,
+          "layout": 19,
+          "parent": "out",
+          "candidate": "out",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18132000,
+          "layout": 20,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18132100,
+          "layout": 21,
+          "parent": "out",
+          "candidate": "out",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18132200,
+          "layout": 22,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18132300,
+          "layout": 23,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        }
+      ]
+    },
+    "reused": {
+      "parent": {
+        "all": {
+          "n": 24,
+          "goals": 13,
+          "first": 12,
+          "first030": 13,
+          "contact": 21,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 21,
+          "on_target": 14,
+          "angle_median": 8.397188757236808,
+          "score": 9.375
+        },
+        "close_right": {
+          "n": 2,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 2,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 2,
+          "on_target": 1,
+          "angle_median": 7.302522486451719,
+          "score": 9.375
+        },
+        "near": {
+          "n": 6,
+          "goals": 3,
+          "first": 3,
+          "first030": 3,
+          "contact": 6,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 6,
+          "on_target": 4,
+          "angle_median": 7.252450571515633,
+          "score": 9.375
+        },
+        "other": {
+          "n": 22,
+          "goals": 12,
+          "first": 11,
+          "first030": 12,
+          "contact": 19,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 19,
+          "on_target": 13,
+          "angle_median": 8.397188757236808,
+          "score": 9.375
+        }
+      },
+      "candidate": {
+        "all": {
+          "n": 24,
+          "goals": 18,
+          "first": 15,
+          "first030": 16,
+          "contact": 22,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 21,
+          "on_target": 15,
+          "angle_median": 5.96534225422263,
+          "score": 11.875
+        },
+        "close_right": {
+          "n": 2,
+          "goals": 2,
+          "first": 2,
+          "first030": 2,
+          "contact": 2,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 2,
+          "on_target": 2,
+          "angle_median": 4.332126722801566,
+          "score": 15.0
+        },
+        "near": {
+          "n": 6,
+          "goals": 3,
+          "first": 3,
+          "first030": 3,
+          "contact": 6,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 6,
+          "on_target": 3,
+          "angle_median": 19.20771574349473,
+          "score": 9.375
+        },
+        "other": {
+          "n": 22,
+          "goals": 16,
+          "first": 13,
+          "first030": 14,
+          "contact": 20,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 19,
+          "on_target": 13,
+          "angle_median": 5.96534225422263,
+          "score": 11.590909090909092
+        }
+      },
+      "rescues": 6,
+      "losses": 1,
+      "pairs": [
+        {
+          "seed": 18130000,
+          "layout": 0,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": false,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18130101,
+          "layout": 1,
+          "parent": "evaluation_horizon",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": null,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18130200,
+          "layout": 2,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18130300,
+          "layout": 3,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18130400,
+          "layout": 4,
+          "parent": "evaluation_horizon",
+          "candidate": "evaluation_horizon",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": null,
+          "candidate_on_target": null
+        },
+        {
+          "seed": 18130500,
+          "layout": 5,
+          "parent": "evaluation_horizon",
+          "candidate": "evaluation_horizon",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": null,
+          "candidate_on_target": null
+        },
+        {
+          "seed": 18130601,
+          "layout": 6,
+          "parent": "out",
+          "candidate": "out",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": true,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18130700,
+          "layout": 7,
+          "parent": "out",
+          "candidate": "out",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18130800,
+          "layout": 8,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18130900,
+          "layout": 9,
+          "parent": "goal",
+          "candidate": "out",
+          "parent_first": true,
+          "candidate_first": false,
+          "parent_on_target": true,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18131000,
+          "layout": 10,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18131101,
+          "layout": 11,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18131201,
+          "layout": 12,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18131301,
+          "layout": 13,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": false,
+          "parent_on_target": true,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18131401,
+          "layout": 14,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18131500,
+          "layout": 15,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18131600,
+          "layout": 16,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18131700,
+          "layout": 17,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": false,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18131801,
+          "layout": 18,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18131900,
+          "layout": 19,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18132000,
+          "layout": 20,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": true,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18132100,
+          "layout": 21,
+          "parent": "out",
+          "candidate": "out",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": false
+        },
+        {
+          "seed": 18132200,
+          "layout": 22,
+          "parent": "out",
+          "candidate": "goal",
+          "parent_first": false,
+          "candidate_first": false,
+          "parent_on_target": false,
+          "candidate_on_target": true
+        },
+        {
+          "seed": 18132300,
+          "layout": 23,
+          "parent": "goal",
+          "candidate": "goal",
+          "parent_first": true,
+          "candidate_first": true,
+          "parent_on_target": true,
+          "candidate_on_target": true
+        }
+      ]
+    }
+  }
+}

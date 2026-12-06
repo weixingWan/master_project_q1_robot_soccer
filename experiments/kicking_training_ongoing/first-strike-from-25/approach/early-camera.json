@@ -1,0 +1,64 @@
+[
+  {
+    "layout": 4,
+    "seed": 18200400,
+    "distance_m": 0.4,
+    "distinct_sensor_deliveries_first_1_1s": 0,
+    "native_terminal": "evaluation_horizon",
+    "first_touch_s": null,
+    "mean_sensed_ball_range_m": null,
+    "original_first_strike": true,
+    "original_first_touch_s": 1.08
+  },
+  {
+    "layout": 5,
+    "seed": 18200503,
+    "distance_m": 0.4,
+    "distinct_sensor_deliveries_first_1_1s": 0,
+    "native_terminal": "out",
+    "first_touch_s": 1.536,
+    "mean_sensed_ball_range_m": null,
+    "original_first_strike": true,
+    "original_first_touch_s": 1.078
+  },
+  {
+    "layout": 10,
+    "seed": 18201000,
+    "distance_m": 0.8,
+    "distinct_sensor_deliveries_first_1_1s": 7,
+    "native_terminal": "goal",
+    "first_touch_s": 2.2920000000000003,
+    "mean_sensed_ball_range_m": 0.6906486749649048
+  },
+  {
+    "layout": 11,
+    "seed": 18201100,
+    "distance_m": 0.8,
+    "distinct_sensor_deliveries_first_1_1s": 7,
+    "native_terminal": "fall",
+    "first_touch_s": null,
+    "mean_sensed_ball_range_m": 0.6678463816642761
+  },
+  {
+    "layout": 4,
+    "seed": 18202801,
+    "distance_m": 0.4,
+    "distinct_sensor_deliveries_first_1_1s": 0,
+    "native_terminal": "evaluation_horizon",
+    "first_touch_s": null,
+    "mean_sensed_ball_range_m": null,
+    "original_first_strike": false,
+    "original_first_touch_s": 1.172
+  },
+  {
+    "layout": 5,
+    "seed": 18202900,
+    "distance_m": 0.4,
+    "distinct_sensor_deliveries_first_1_1s": 0,
+    "native_terminal": "evaluation_horizon",
+    "first_touch_s": null,
+    "mean_sensed_ball_range_m": null,
+    "original_first_strike": true,
+    "original_first_touch_s": 1.078
+  }
+]

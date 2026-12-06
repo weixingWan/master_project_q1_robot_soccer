@@ -1,0 +1,665 @@
+{
+  "matched": {
+    "left-ankle": {
+      "n": 8,
+      "goals": 2,
+      "first": 1,
+      "median_signed": -30.91
+    },
+    "left": {
+      "n": 8,
+      "goals": 1,
+      "first": 0,
+      "median_signed": -35.42
+    },
+    "right-ankle": {
+      "n": 8,
+      "goals": 5,
+      "first": 4,
+      "median_signed": -11.79
+    },
+    "right": {
+      "n": 8,
+      "goals": 3,
+      "first": 3,
+      "median_signed": -18.93
+    }
+  },
+  "panels": {
+    "local-train": {
+      "targeted": {
+        "all": {
+          "parent": {
+            "n": 32,
+            "goals": 15,
+            "first": 15,
+            "falls": 4,
+            "outs": 12,
+            "signed_release_median_deg": -0.03,
+            "absolute_release_median_deg": 8.31
+          },
+          "candidate": {
+            "n": 32,
+            "goals": 21,
+            "first": 19,
+            "falls": 6,
+            "outs": 5,
+            "signed_release_median_deg": 2.34,
+            "absolute_release_median_deg": 8.86
+          },
+          "rescued": [
+            18350000,
+            18350201,
+            18350300,
+            18350800,
+            18351300,
+            18351801,
+            18352400,
+            18352800
+          ],
+          "lost": [
+            18351100,
+            18351500
+          ]
+        },
+        "target": {
+          "parent": {
+            "n": 16,
+            "goals": 5,
+            "first": 5,
+            "falls": 2,
+            "outs": 8,
+            "signed_release_median_deg": -14.22,
+            "absolute_release_median_deg": 14.22
+          },
+          "candidate": {
+            "n": 16,
+            "goals": 11,
+            "first": 11,
+            "falls": 2,
+            "outs": 3,
+            "signed_release_median_deg": 0.97,
+            "absolute_release_median_deg": 5.13
+          },
+          "rescued": [
+            18350000,
+            18350201,
+            18350800,
+            18351801,
+            18352400,
+            18352800
+          ],
+          "lost": []
+        },
+        "controls": {
+          "parent": {
+            "n": 16,
+            "goals": 10,
+            "first": 10,
+            "falls": 2,
+            "outs": 4,
+            "signed_release_median_deg": 2.11,
+            "absolute_release_median_deg": 3.43
+          },
+          "candidate": {
+            "n": 16,
+            "goals": 10,
+            "first": 8,
+            "falls": 4,
+            "outs": 2,
+            "signed_release_median_deg": 7.48,
+            "absolute_release_median_deg": 10.55
+          },
+          "rescued": [
+            18350300,
+            18351300
+          ],
+          "lost": [
+            18351100,
+            18351500
+          ]
+        },
+        "near_positive": {
+          "parent": {
+            "n": 4,
+            "goals": 2,
+            "first": 2,
+            "falls": 0,
+            "outs": 2,
+            "signed_release_median_deg": 5.21,
+            "absolute_release_median_deg": 5.21
+          },
+          "candidate": {
+            "n": 4,
+            "goals": 3,
+            "first": 3,
+            "falls": 1,
+            "outs": 0,
+            "signed_release_median_deg": 8.84,
+            "absolute_release_median_deg": 8.84
+          },
+          "rescued": [
+            18351300
+          ],
+          "lost": []
+        },
+        "1.5m": {
+          "parent": {
+            "n": 4,
+            "goals": 3,
+            "first": 3,
+            "falls": 0,
+            "outs": 1,
+            "signed_release_median_deg": 3.38,
+            "absolute_release_median_deg": 4.15
+          },
+          "candidate": {
+            "n": 4,
+            "goals": 2,
+            "first": 2,
+            "falls": 1,
+            "outs": 1,
+            "signed_release_median_deg": 2.71,
+            "absolute_release_median_deg": 18.37
+          },
+          "rescued": [],
+          "lost": [
+            18351100
+          ]
+        },
+        "3m": {
+          "parent": {
+            "n": 5,
+            "goals": 4,
+            "first": 4,
+            "falls": 1,
+            "outs": 0,
+            "signed_release_median_deg": 1.31,
+            "absolute_release_median_deg": 3.43
+          },
+          "candidate": {
+            "n": 5,
+            "goals": 4,
+            "first": 2,
+            "falls": 1,
+            "outs": 0,
+            "signed_release_median_deg": 8.51,
+            "absolute_release_median_deg": 19.87
+          },
+          "rescued": [
+            18350300
+          ],
+          "lost": [
+            18351500
+          ]
+        }
+      },
+      "targeted-tight": {
+        "all": {
+          "parent": {
+            "n": 16,
+            "goals": 6,
+            "first": 6,
+            "falls": 2,
+            "outs": 7,
+            "signed_release_median_deg": -1.43,
+            "absolute_release_median_deg": 8.34
+          },
+          "candidate": {
+            "n": 16,
+            "goals": 7,
+            "first": 7,
+            "falls": 3,
+            "outs": 5,
+            "signed_release_median_deg": 2.55,
+            "absolute_release_median_deg": 4.04
+          },
+          "rescued": [
+            18350703,
+            18350800,
+            18351300
+          ],
+          "lost": [
+            18351100,
+            18351500
+          ]
+        },
+        "target": {
+          "parent": {
+            "n": 8,
+            "goals": 1,
+            "first": 1,
+            "falls": 1,
+            "outs": 5,
+            "signed_release_median_deg": -16.91,
+            "absolute_release_median_deg": 16.91
+          },
+          "candidate": {
+            "n": 8,
+            "goals": 2,
+            "first": 2,
+            "falls": 1,
+            "outs": 4,
+            "signed_release_median_deg": -4.44,
+            "absolute_release_median_deg": 4.44
+          },
+          "rescued": [
+            18350800
+          ],
+          "lost": []
+        },
+        "controls": {
+          "parent": {
+            "n": 8,
+            "goals": 5,
+            "first": 5,
+            "falls": 1,
+            "outs": 2,
+            "signed_release_median_deg": 3.49,
+            "absolute_release_median_deg": 6.59
+          },
+          "candidate": {
+            "n": 8,
+            "goals": 5,
+            "first": 5,
+            "falls": 2,
+            "outs": 1,
+            "signed_release_median_deg": 3.65,
+            "absolute_release_median_deg": 3.65
+          },
+          "rescued": [
+            18350703,
+            18351300
+          ],
+          "lost": [
+            18351100,
+            18351500
+          ]
+        },
+        "near_positive": {
+          "parent": {
+            "n": 3,
+            "goals": 1,
+            "first": 1,
+            "falls": 0,
+            "outs": 2,
+            "signed_release_median_deg": 8.31,
+            "absolute_release_median_deg": 8.31
+          },
+          "candidate": {
+            "n": 3,
+            "goals": 3,
+            "first": 3,
+            "falls": 0,
+            "outs": 0,
+            "signed_release_median_deg": 9.43,
+            "absolute_release_median_deg": 9.43
+          },
+          "rescued": [
+            18350703,
+            18351300
+          ],
+          "lost": []
+        },
+        "1.5m": {
+          "parent": {
+            "n": 2,
+            "goals": 2,
+            "first": 2,
+            "falls": 0,
+            "outs": 0,
+            "signed_release_median_deg": 3.38,
+            "absolute_release_median_deg": 3.38
+          },
+          "candidate": {
+            "n": 2,
+            "goals": 1,
+            "first": 1,
+            "falls": 1,
+            "outs": 0,
+            "signed_release_median_deg": 11.1,
+            "absolute_release_median_deg": 11.1
+          },
+          "rescued": [],
+          "lost": [
+            18351100
+          ]
+        },
+        "3m": {
+          "parent": {
+            "n": 3,
+            "goals": 2,
+            "first": 2,
+            "falls": 1,
+            "outs": 0,
+            "signed_release_median_deg": 0.08,
+            "absolute_release_median_deg": 8.37
+          },
+          "candidate": {
+            "n": 3,
+            "goals": 1,
+            "first": 1,
+            "falls": 1,
+            "outs": 1,
+            "signed_release_median_deg": 3.51,
+            "absolute_release_median_deg": 3.51
+          },
+          "rescued": [],
+          "lost": [
+            18351500
+          ]
+        }
+      },
+      "targeted-control": {
+        "all": {
+          "parent": {
+            "n": 16,
+            "goals": 6,
+            "first": 6,
+            "falls": 2,
+            "outs": 7,
+            "signed_release_median_deg": -1.43,
+            "absolute_release_median_deg": 8.34
+          },
+          "candidate": {
+            "n": 16,
+            "goals": 5,
+            "first": 4,
+            "falls": 3,
+            "outs": 7,
+            "signed_release_median_deg": 1.61,
+            "absolute_release_median_deg": 12.63
+          },
+          "rescued": [
+            18350800,
+            18351300
+          ],
+          "lost": [
+            18351100,
+            18351200,
+            18351500
+          ]
+        },
+        "target": {
+          "parent": {
+            "n": 8,
+            "goals": 1,
+            "first": 1,
+            "falls": 1,
+            "outs": 5,
+            "signed_release_median_deg": -16.91,
+            "absolute_release_median_deg": 16.91
+          },
+          "candidate": {
+            "n": 8,
+            "goals": 1,
+            "first": 0,
+            "falls": 2,
+            "outs": 4,
+            "signed_release_median_deg": -16.34,
+            "absolute_release_median_deg": 22.25
+          },
+          "rescued": [
+            18350800
+          ],
+          "lost": [
+            18351200
+          ]
+        },
+        "controls": {
+          "parent": {
+            "n": 8,
+            "goals": 5,
+            "first": 5,
+            "falls": 1,
+            "outs": 2,
+            "signed_release_median_deg": 3.49,
+            "absolute_release_median_deg": 6.59
+          },
+          "candidate": {
+            "n": 8,
+            "goals": 4,
+            "first": 4,
+            "falls": 1,
+            "outs": 3,
+            "signed_release_median_deg": 7.38,
+            "absolute_release_median_deg": 7.38
+          },
+          "rescued": [
+            18351300
+          ],
+          "lost": [
+            18351100,
+            18351500
+          ]
+        },
+        "near_positive": {
+          "parent": {
+            "n": 3,
+            "goals": 1,
+            "first": 1,
+            "falls": 0,
+            "outs": 2,
+            "signed_release_median_deg": 8.31,
+            "absolute_release_median_deg": 8.31
+          },
+          "candidate": {
+            "n": 3,
+            "goals": 2,
+            "first": 2,
+            "falls": 0,
+            "outs": 1,
+            "signed_release_median_deg": 7.38,
+            "absolute_release_median_deg": 7.38
+          },
+          "rescued": [
+            18351300
+          ],
+          "lost": []
+        },
+        "1.5m": {
+          "parent": {
+            "n": 2,
+            "goals": 2,
+            "first": 2,
+            "falls": 0,
+            "outs": 0,
+            "signed_release_median_deg": 3.38,
+            "absolute_release_median_deg": 3.38
+          },
+          "candidate": {
+            "n": 2,
+            "goals": 1,
+            "first": 1,
+            "falls": 0,
+            "outs": 1,
+            "signed_release_median_deg": 7.95,
+            "absolute_release_median_deg": 7.95
+          },
+          "rescued": [],
+          "lost": [
+            18351100
+          ]
+        },
+        "3m": {
+          "parent": {
+            "n": 3,
+            "goals": 2,
+            "first": 2,
+            "falls": 1,
+            "outs": 0,
+            "signed_release_median_deg": 0.08,
+            "absolute_release_median_deg": 8.37
+          },
+          "candidate": {
+            "n": 3,
+            "goals": 1,
+            "first": 1,
+            "falls": 1,
+            "outs": 1,
+            "signed_release_median_deg": 9.19,
+            "absolute_release_median_deg": 10.0
+          },
+          "rescued": [],
+          "lost": [
+            18351500
+          ]
+        }
+      }
+    },
+    "local-confirm": {
+      "targeted": {
+        "all": {
+          "parent": {
+            "n": 28,
+            "goals": 14,
+            "first": 13,
+            "falls": 3,
+            "outs": 9,
+            "signed_release_median_deg": -1.36,
+            "absolute_release_median_deg": 7.32
+          },
+          "candidate": {
+            "n": 28,
+            "goals": 15,
+            "first": 13,
+            "falls": 5,
+            "outs": 7,
+            "signed_release_median_deg": 0.6,
+            "absolute_release_median_deg": 8.56
+          },
+          "rescued": [
+            18360201,
+            18360400,
+            18360600
+          ],
+          "lost": [
+            18360700,
+            18361700
+          ]
+        },
+        "target": {
+          "parent": {
+            "n": 14,
+            "goals": 5,
+            "first": 4,
+            "falls": 1,
+            "outs": 7,
+            "signed_release_median_deg": -16.66,
+            "absolute_release_median_deg": 16.66
+          },
+          "candidate": {
+            "n": 14,
+            "goals": 8,
+            "first": 6,
+            "falls": 2,
+            "outs": 4,
+            "signed_release_median_deg": -7.47,
+            "absolute_release_median_deg": 13.97
+          },
+          "rescued": [
+            18360201,
+            18360400,
+            18360600
+          ],
+          "lost": []
+        },
+        "controls": {
+          "parent": {
+            "n": 14,
+            "goals": 9,
+            "first": 9,
+            "falls": 2,
+            "outs": 2,
+            "signed_release_median_deg": 2.67,
+            "absolute_release_median_deg": 5.96
+          },
+          "candidate": {
+            "n": 14,
+            "goals": 7,
+            "first": 7,
+            "falls": 3,
+            "outs": 3,
+            "signed_release_median_deg": 1.68,
+            "absolute_release_median_deg": 6.78
+          },
+          "rescued": [],
+          "lost": [
+            18360700,
+            18361700
+          ]
+        },
+        "near_positive": {
+          "parent": {
+            "n": 4,
+            "goals": 2,
+            "first": 2,
+            "falls": 1,
+            "outs": 1,
+            "signed_release_median_deg": 12.46,
+            "absolute_release_median_deg": 12.46
+          },
+          "candidate": {
+            "n": 4,
+            "goals": 1,
+            "first": 1,
+            "falls": 1,
+            "outs": 1,
+            "signed_release_median_deg": 1.14,
+            "absolute_release_median_deg": 6.29
+          },
+          "rescued": [],
+          "lost": [
+            18360700
+          ]
+        },
+        "1.5m": {
+          "parent": {
+            "n": 4,
+            "goals": 4,
+            "first": 4,
+            "falls": 0,
+            "outs": 0,
+            "signed_release_median_deg": 2.38,
+            "absolute_release_median_deg": 2.38
+          },
+          "candidate": {
+            "n": 4,
+            "goals": 3,
+            "first": 3,
+            "falls": 0,
+            "outs": 1,
+            "signed_release_median_deg": 4.37,
+            "absolute_release_median_deg": 9.61
+          },
+          "rescued": [],
+          "lost": [
+            18361700
+          ]
+        },
+        "3m": {
+          "parent": {
+            "n": 4,
+            "goals": 2,
+            "first": 2,
+            "falls": 1,
+            "outs": 1,
+            "signed_release_median_deg": -3.01,
+            "absolute_release_median_deg": 3.18
+          },
+          "candidate": {
+            "n": 4,
+            "goals": 2,
+            "first": 2,
+            "falls": 1,
+            "outs": 1,
+            "signed_release_median_deg": -4.33,
+            "absolute_release_median_deg": 7.37
+          },
+          "rescued": [],
+          "lost": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "parent": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79",
+  "input_trajectories": 367,
+  "clean_scoring_trajectories": 266,
+  "unique_seeds": 266,
+  "held_seeds": 45,
+  "frames": 15530,
+  "skipped_nonclean": 101,
+  "zero_active_rms": 0.12259196490049362,
+  "by_layout": [
+    28,
+    21,
+    28,
+    28,
+    1,
+    17,
+    26,
+    24,
+    0,
+    0,
+    7,
+    12,
+    9,
+    0,
+    2,
+    0,
+    0,
+    0,
+    28,
+    28,
+    1,
+    1,
+    4,
+    1
+  ],
+  "candidates": {
+    "posture-soft": {
+      "regularization": 20.0,
+      "held_action_rmse": 0.04982595145702362,
+      "held_off_phase_drift": 0.0244761910289526,
+      "factor": 0.45,
+      "sha256": "7f50d212f6a87aa350e165bafba594a1c3b1e85b26bfbb29e853988cf0c2385e"
+    },
+    "posture-full": {
+      "regularization": 20.0,
+      "held_action_rmse": 0.04982595145702362,
+      "held_off_phase_drift": 0.0244761910289526,
+      "factor": 1.0,
+      "sha256": "313ef7cc345412193246722ddb143dc7401afd30cbfbee3271d72d5d3724e4a9"
+    },
+    "counter-swing-soft": {
+      "regularization": 2500.0,
+      "held_action_rmse": 0.11627021431922913,
+      "held_off_phase_drift": 0.009586038999259472,
+      "factor": 0.45,
+      "sha256": "6f8c1e86fb25cb72871e5f854db222a7f0454c3cf2761c6388e92aed117961ba"
+    },
+    "counter-swing-full": {
+      "regularization": 2500.0,
+      "held_action_rmse": 0.11627021431922913,
+      "held_off_phase_drift": 0.009586038999259472,
+      "factor": 1.0,
+      "sha256": "98cb0741126743455e26b4c646b5cb12d4fe4b059843ca8fd0b4ed7e21a4b8d1"
+    }
+  }
+}

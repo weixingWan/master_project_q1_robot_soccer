@@ -1,0 +1,16 @@
+{
+  "sha256": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79",
+  "counts": {
+    "n": 40,
+    "goals": 25,
+    "first": 25,
+    "first030": 25,
+    "contact": 34,
+    "falls": 4,
+    "post_falls": 2,
+    "sighted": 37,
+    "on_target": 26,
+    "angle_median": 3.68385304147599,
+    "score": 10.21875
+  }
+}

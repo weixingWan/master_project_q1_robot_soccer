@@ -1,0 +1,1318 @@
+{
+  "episodes": 217,
+  "labels": [
+    {
+      "seed": 3762507,
+      "layout": 3,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3764563,
+      "layout": 3,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3769827,
+      "layout": 3,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3763427,
+      "layout": 3,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3758563,
+      "layout": 3,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3759547,
+      "layout": 3,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3763347,
+      "layout": 3,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3760747,
+      "layout": 3,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3750667,
+      "layout": 3,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3771443,
+      "layout": 3,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3771019,
+      "layout": 19,
+      "side": 1,
+      "first": 252
+    },
+    {
+      "seed": 3756219,
+      "layout": 19,
+      "side": 1,
+      "first": 259
+    },
+    {
+      "seed": 3766779,
+      "layout": 19,
+      "side": 0,
+      "first": 236
+    },
+    {
+      "seed": 3765979,
+      "layout": 19,
+      "side": 1,
+      "first": 246
+    },
+    {
+      "seed": 3760299,
+      "layout": 19,
+      "side": 1,
+      "first": 233
+    },
+    {
+      "seed": 3757739,
+      "layout": 19,
+      "side": 1,
+      "first": 254
+    },
+    {
+      "seed": 3752459,
+      "layout": 19,
+      "side": 1,
+      "first": 257
+    },
+    {
+      "seed": 3764779,
+      "layout": 19,
+      "side": 1,
+      "first": 236
+    },
+    {
+      "seed": 3770859,
+      "layout": 19,
+      "side": 1,
+      "first": 237
+    },
+    {
+      "seed": 3766499,
+      "layout": 19,
+      "side": 1,
+      "first": 246
+    },
+    {
+      "seed": 3756664,
+      "layout": 0,
+      "side": 0,
+      "first": 36
+    },
+    {
+      "seed": 3769320,
+      "layout": 0,
+      "side": 0,
+      "first": 1381
+    },
+    {
+      "seed": 3753240,
+      "layout": 0,
+      "side": 1,
+      "first": 2173
+    },
+    {
+      "seed": 3773184,
+      "layout": 0,
+      "side": 0,
+      "first": 1092
+    },
+    {
+      "seed": 3752904,
+      "layout": 0,
+      "side": 1,
+      "first": 1396
+    },
+    {
+      "seed": 3753480,
+      "layout": 0,
+      "side": 0,
+      "first": 1549
+    },
+    {
+      "seed": 3768200,
+      "layout": 0,
+      "side": 0,
+      "first": 1214
+    },
+    {
+      "seed": 3773344,
+      "layout": 0,
+      "side": 1,
+      "first": 2599
+    },
+    {
+      "seed": 3763560,
+      "layout": 0,
+      "side": 1,
+      "first": 1045
+    },
+    {
+      "seed": 3759640,
+      "layout": 0,
+      "side": 1,
+      "first": 1154
+    },
+    {
+      "seed": 3763466,
+      "layout": 2,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3772202,
+      "layout": 2,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3767282,
+      "layout": 2,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3766842,
+      "layout": 2,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3757882,
+      "layout": 2,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3766906,
+      "layout": 2,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3755802,
+      "layout": 2,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3766826,
+      "layout": 2,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3766402,
+      "layout": 2,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3772442,
+      "layout": 2,
+      "side": 1,
+      "first": 32
+    },
+    {
+      "seed": 3767830,
+      "layout": 6,
+      "side": 1,
+      "first": 2440
+    },
+    {
+      "seed": 3758350,
+      "layout": 6,
+      "side": 1,
+      "first": 1044
+    },
+    {
+      "seed": 3750406,
+      "layout": 6,
+      "side": 1,
+      "first": 1544
+    },
+    {
+      "seed": 3761006,
+      "layout": 6,
+      "side": 1,
+      "first": 1763
+    },
+    {
+      "seed": 3758910,
+      "layout": 6,
+      "side": 1,
+      "first": 1230
+    },
+    {
+      "seed": 3771950,
+      "layout": 6,
+      "side": 0,
+      "first": 1848
+    },
+    {
+      "seed": 3772606,
+      "layout": 6,
+      "side": 1,
+      "first": 1124
+    },
+    {
+      "seed": 3756566,
+      "layout": 6,
+      "side": 1,
+      "first": 1093
+    },
+    {
+      "seed": 3751286,
+      "layout": 6,
+      "side": 0,
+      "first": 470
+    },
+    {
+      "seed": 3760710,
+      "layout": 6,
+      "side": 0,
+      "first": 2496
+    },
+    {
+      "seed": 3753630,
+      "layout": 6,
+      "side": 1,
+      "first": 1320
+    },
+    {
+      "seed": 3752430,
+      "layout": 6,
+      "side": 1,
+      "first": 865
+    },
+    {
+      "seed": 3760846,
+      "layout": 6,
+      "side": 1,
+      "first": 2381
+    },
+    {
+      "seed": 3751350,
+      "layout": 6,
+      "side": 1,
+      "first": 1416
+    },
+    {
+      "seed": 3756166,
+      "layout": 6,
+      "side": 1,
+      "first": 2074
+    },
+    {
+      "seed": 3759590,
+      "layout": 6,
+      "side": 0,
+      "first": 1204
+    },
+    {
+      "seed": 3752070,
+      "layout": 6,
+      "side": 1,
+      "first": 2100
+    },
+    {
+      "seed": 3751070,
+      "layout": 6,
+      "side": 0,
+      "first": 1858
+    },
+    {
+      "seed": 3752806,
+      "layout": 6,
+      "side": 1,
+      "first": 1206
+    },
+    {
+      "seed": 3773110,
+      "layout": 6,
+      "side": 1,
+      "first": 1029
+    },
+    {
+      "seed": 3772526,
+      "layout": 6,
+      "side": 0,
+      "first": 1374
+    },
+    {
+      "seed": 3763926,
+      "layout": 6,
+      "side": 1,
+      "first": 2014
+    },
+    {
+      "seed": 3766404,
+      "layout": 4,
+      "side": 1,
+      "first": 66
+    },
+    {
+      "seed": 3768084,
+      "layout": 4,
+      "side": 1,
+      "first": 74
+    },
+    {
+      "seed": 3766324,
+      "layout": 4,
+      "side": 1,
+      "first": 83
+    },
+    {
+      "seed": 3765428,
+      "layout": 4,
+      "side": 1,
+      "first": 83
+    },
+    {
+      "seed": 3759548,
+      "layout": 4,
+      "side": 1,
+      "first": 78
+    },
+    {
+      "seed": 3765788,
+      "layout": 4,
+      "side": 1,
+      "first": 79
+    },
+    {
+      "seed": 3755924,
+      "layout": 4,
+      "side": 1,
+      "first": 95
+    },
+    {
+      "seed": 3765548,
+      "layout": 4,
+      "side": 1,
+      "first": 78
+    },
+    {
+      "seed": 3766228,
+      "layout": 4,
+      "side": 1,
+      "first": 81
+    },
+    {
+      "seed": 3770548,
+      "layout": 4,
+      "side": 1,
+      "first": 91
+    },
+    {
+      "seed": 3760591,
+      "layout": 7,
+      "side": 0,
+      "first": 1472
+    },
+    {
+      "seed": 3756711,
+      "layout": 7,
+      "side": 1,
+      "first": 2567
+    },
+    {
+      "seed": 3762527,
+      "layout": 7,
+      "side": 1,
+      "first": 2334
+    },
+    {
+      "seed": 3767567,
+      "layout": 7,
+      "side": 0,
+      "first": 2176
+    },
+    {
+      "seed": 3766447,
+      "layout": 7,
+      "side": 1,
+      "first": 1287
+    },
+    {
+      "seed": 3760311,
+      "layout": 7,
+      "side": 1,
+      "first": 2187
+    },
+    {
+      "seed": 3760031,
+      "layout": 7,
+      "side": 1,
+      "first": 1912
+    },
+    {
+      "seed": 3771191,
+      "layout": 7,
+      "side": 0,
+      "first": 1067
+    },
+    {
+      "seed": 3760927,
+      "layout": 7,
+      "side": 0,
+      "first": 2372
+    },
+    {
+      "seed": 3762647,
+      "layout": 7,
+      "side": 1,
+      "first": 1113
+    },
+    {
+      "seed": 3768071,
+      "layout": 7,
+      "side": 1,
+      "first": 1570
+    },
+    {
+      "seed": 3759431,
+      "layout": 7,
+      "side": 1,
+      "first": 1096
+    },
+    {
+      "seed": 3757271,
+      "layout": 7,
+      "side": 0,
+      "first": 1270
+    },
+    {
+      "seed": 3755887,
+      "layout": 7,
+      "side": 0,
+      "first": 1292
+    },
+    {
+      "seed": 3773887,
+      "layout": 7,
+      "side": 0,
+      "first": 2690
+    },
+    {
+      "seed": 3756367,
+      "layout": 7,
+      "side": 0,
+      "first": 1066
+    },
+    {
+      "seed": 3770607,
+      "layout": 7,
+      "side": 1,
+      "first": 1166
+    },
+    {
+      "seed": 3757727,
+      "layout": 7,
+      "side": 0,
+      "first": 445
+    },
+    {
+      "seed": 3750087,
+      "layout": 7,
+      "side": 0,
+      "first": 2647
+    },
+    {
+      "seed": 3771167,
+      "layout": 7,
+      "side": 1,
+      "first": 1382
+    },
+    {
+      "seed": 3771407,
+      "layout": 7,
+      "side": 1,
+      "first": 1458
+    },
+    {
+      "seed": 3763791,
+      "layout": 7,
+      "side": 1,
+      "first": 1372
+    },
+    {
+      "seed": 3766378,
+      "layout": 18,
+      "side": 1,
+      "first": 205
+    },
+    {
+      "seed": 3769258,
+      "layout": 18,
+      "side": 1,
+      "first": 195
+    },
+    {
+      "seed": 3759898,
+      "layout": 18,
+      "side": 1,
+      "first": 236
+    },
+    {
+      "seed": 3768818,
+      "layout": 18,
+      "side": 1,
+      "first": 244
+    },
+    {
+      "seed": 3765138,
+      "layout": 18,
+      "side": 1,
+      "first": 231
+    },
+    {
+      "seed": 3765458,
+      "layout": 18,
+      "side": 1,
+      "first": 203
+    },
+    {
+      "seed": 3766698,
+      "layout": 18,
+      "side": 1,
+      "first": 188
+    },
+    {
+      "seed": 3755618,
+      "layout": 18,
+      "side": 0,
+      "first": 206
+    },
+    {
+      "seed": 3757898,
+      "layout": 18,
+      "side": 1,
+      "first": 269
+    },
+    {
+      "seed": 3764298,
+      "layout": 18,
+      "side": 1,
+      "first": 196
+    },
+    {
+      "seed": 3770161,
+      "layout": 1,
+      "side": 1,
+      "first": 1563
+    },
+    {
+      "seed": 3753881,
+      "layout": 1,
+      "side": 0,
+      "first": 1200
+    },
+    {
+      "seed": 3759905,
+      "layout": 1,
+      "side": 0,
+      "first": 37
+    },
+    {
+      "seed": 3764921,
+      "layout": 1,
+      "side": 0,
+      "first": 36
+    },
+    {
+      "seed": 3752745,
+      "layout": 1,
+      "side": 0,
+      "first": 36
+    },
+    {
+      "seed": 3750521,
+      "layout": 1,
+      "side": 0,
+      "first": 2550
+    },
+    {
+      "seed": 3763225,
+      "layout": 1,
+      "side": 0,
+      "first": 37
+    },
+    {
+      "seed": 3757361,
+      "layout": 1,
+      "side": 1,
+      "first": 2604
+    },
+    {
+      "seed": 3764121,
+      "layout": 1,
+      "side": 0,
+      "first": 1321
+    },
+    {
+      "seed": 3761465,
+      "layout": 1,
+      "side": 0,
+      "first": 36
+    },
+    {
+      "seed": 3758485,
+      "layout": 5,
+      "side": 1,
+      "first": 1782
+    },
+    {
+      "seed": 3766525,
+      "layout": 5,
+      "side": 0,
+      "first": 1712
+    },
+    {
+      "seed": 3760389,
+      "layout": 5,
+      "side": 1,
+      "first": 396
+    },
+    {
+      "seed": 3755989,
+      "layout": 5,
+      "side": 1,
+      "first": 1622
+    },
+    {
+      "seed": 3754269,
+      "layout": 5,
+      "side": 1,
+      "first": 2120
+    },
+    {
+      "seed": 3759085,
+      "layout": 5,
+      "side": 1,
+      "first": 2458
+    },
+    {
+      "seed": 3766285,
+      "layout": 5,
+      "side": 0,
+      "first": 2089
+    },
+    {
+      "seed": 3751125,
+      "layout": 5,
+      "side": 0,
+      "first": 2252
+    },
+    {
+      "seed": 3769109,
+      "layout": 5,
+      "side": 1,
+      "first": 2385
+    },
+    {
+      "seed": 3763685,
+      "layout": 5,
+      "side": 0,
+      "first": 2210
+    },
+    {
+      "seed": 3771530,
+      "layout": 10,
+      "side": 1,
+      "first": 812
+    },
+    {
+      "seed": 3763034,
+      "layout": 10,
+      "side": 1,
+      "first": 477
+    },
+    {
+      "seed": 3773914,
+      "layout": 10,
+      "side": 1,
+      "first": 2290
+    },
+    {
+      "seed": 3773674,
+      "layout": 10,
+      "side": 1,
+      "first": 430
+    },
+    {
+      "seed": 3763674,
+      "layout": 10,
+      "side": 1,
+      "first": 413
+    },
+    {
+      "seed": 3757250,
+      "layout": 10,
+      "side": 1,
+      "first": 2884
+    },
+    {
+      "seed": 3768650,
+      "layout": 10,
+      "side": 1,
+      "first": 538
+    },
+    {
+      "seed": 3761930,
+      "layout": 10,
+      "side": 1,
+      "first": 419
+    },
+    {
+      "seed": 3763290,
+      "layout": 10,
+      "side": 1,
+      "first": 1173
+    },
+    {
+      "seed": 3763330,
+      "layout": 10,
+      "side": 1,
+      "first": 622
+    },
+    {
+      "seed": 3760954,
+      "layout": 10,
+      "side": 1,
+      "first": 1310
+    },
+    {
+      "seed": 3759770,
+      "layout": 10,
+      "side": 0,
+      "first": 255
+    },
+    {
+      "seed": 3756050,
+      "layout": 10,
+      "side": 0,
+      "first": 512
+    },
+    {
+      "seed": 3773090,
+      "layout": 10,
+      "side": 0,
+      "first": 2663
+    },
+    {
+      "seed": 3751394,
+      "layout": 10,
+      "side": 1,
+      "first": 368
+    },
+    {
+      "seed": 3768130,
+      "layout": 10,
+      "side": 0,
+      "first": 594
+    },
+    {
+      "seed": 3759594,
+      "layout": 10,
+      "side": 1,
+      "first": 393
+    },
+    {
+      "seed": 3764050,
+      "layout": 10,
+      "side": 0,
+      "first": 636
+    },
+    {
+      "seed": 3761410,
+      "layout": 10,
+      "side": 1,
+      "first": 463
+    },
+    {
+      "seed": 3758610,
+      "layout": 10,
+      "side": 1,
+      "first": 413
+    },
+    {
+      "seed": 3752570,
+      "layout": 10,
+      "side": 1,
+      "first": 1766
+    },
+    {
+      "seed": 3758490,
+      "layout": 10,
+      "side": 0,
+      "first": 587
+    },
+    {
+      "seed": 3753275,
+      "layout": 11,
+      "side": 1,
+      "first": 467
+    },
+    {
+      "seed": 3757051,
+      "layout": 11,
+      "side": 1,
+      "first": 473
+    },
+    {
+      "seed": 3753715,
+      "layout": 11,
+      "side": 1,
+      "first": 1148
+    },
+    {
+      "seed": 3755451,
+      "layout": 11,
+      "side": 1,
+      "first": 308
+    },
+    {
+      "seed": 3756171,
+      "layout": 11,
+      "side": 1,
+      "first": 731
+    },
+    {
+      "seed": 3769795,
+      "layout": 11,
+      "side": 1,
+      "first": 495
+    },
+    {
+      "seed": 3754235,
+      "layout": 11,
+      "side": 1,
+      "first": 2118
+    },
+    {
+      "seed": 3769635,
+      "layout": 11,
+      "side": 1,
+      "first": 811
+    },
+    {
+      "seed": 3767115,
+      "layout": 11,
+      "side": 1,
+      "first": 545
+    },
+    {
+      "seed": 3772595,
+      "layout": 11,
+      "side": 1,
+      "first": 428
+    },
+    {
+      "seed": 3763395,
+      "layout": 11,
+      "side": 1,
+      "first": 2352
+    },
+    {
+      "seed": 3771555,
+      "layout": 11,
+      "side": 1,
+      "first": 432
+    },
+    {
+      "seed": 3761971,
+      "layout": 11,
+      "side": 1,
+      "first": 627
+    },
+    {
+      "seed": 3772795,
+      "layout": 11,
+      "side": 1,
+      "first": 1074
+    },
+    {
+      "seed": 3770355,
+      "layout": 11,
+      "side": 1,
+      "first": 422
+    },
+    {
+      "seed": 3762755,
+      "layout": 11,
+      "side": 1,
+      "first": 664
+    },
+    {
+      "seed": 3762795,
+      "layout": 11,
+      "side": 1,
+      "first": 618
+    },
+    {
+      "seed": 3762091,
+      "layout": 11,
+      "side": 1,
+      "first": 461
+    },
+    {
+      "seed": 3772651,
+      "layout": 11,
+      "side": 1,
+      "first": 2323
+    },
+    {
+      "seed": 3771275,
+      "layout": 11,
+      "side": 0,
+      "first": 1901
+    },
+    {
+      "seed": 3767011,
+      "layout": 11,
+      "side": 1,
+      "first": 2292
+    },
+    {
+      "seed": 3754555,
+      "layout": 11,
+      "side": 1,
+      "first": 1019
+    },
+    {
+      "seed": 3760916,
+      "layout": 12,
+      "side": 0,
+      "first": 2412
+    },
+    {
+      "seed": 3751692,
+      "layout": 12,
+      "side": 0,
+      "first": 2328
+    },
+    {
+      "seed": 3772476,
+      "layout": 12,
+      "side": 0,
+      "first": 1487
+    },
+    {
+      "seed": 3764156,
+      "layout": 12,
+      "side": 0,
+      "first": 2321
+    },
+    {
+      "seed": 3756172,
+      "layout": 12,
+      "side": 0,
+      "first": 671
+    },
+    {
+      "seed": 3763332,
+      "layout": 12,
+      "side": 0,
+      "first": 628
+    },
+    {
+      "seed": 3756636,
+      "layout": 12,
+      "side": 1,
+      "first": 470
+    },
+    {
+      "seed": 3758516,
+      "layout": 12,
+      "side": 1,
+      "first": 1846
+    },
+    {
+      "seed": 3760572,
+      "layout": 12,
+      "side": 1,
+      "first": 1764
+    },
+    {
+      "seed": 3760132,
+      "layout": 12,
+      "side": 0,
+      "first": 872
+    },
+    {
+      "seed": 3752272,
+      "layout": 8,
+      "side": 0,
+      "first": 49
+    },
+    {
+      "seed": 3757888,
+      "layout": 8,
+      "side": 0,
+      "first": 48
+    },
+    {
+      "seed": 3765552,
+      "layout": 8,
+      "side": 0,
+      "first": 48
+    },
+    {
+      "seed": 3771312,
+      "layout": 8,
+      "side": 0,
+      "first": 48
+    },
+    {
+      "seed": 3752032,
+      "layout": 8,
+      "side": 0,
+      "first": 49
+    },
+    {
+      "seed": 3758512,
+      "layout": 8,
+      "side": 0,
+      "first": 47
+    },
+    {
+      "seed": 3773822,
+      "layout": 22,
+      "side": 1,
+      "first": 257
+    },
+    {
+      "seed": 3752302,
+      "layout": 22,
+      "side": 0,
+      "first": 233
+    },
+    {
+      "seed": 3773702,
+      "layout": 22,
+      "side": 0,
+      "first": 237
+    },
+    {
+      "seed": 3771742,
+      "layout": 22,
+      "side": 1,
+      "first": 231
+    },
+    {
+      "seed": 3752983,
+      "layout": 23,
+      "side": 1,
+      "first": 263
+    },
+    {
+      "seed": 3753540,
+      "layout": 20,
+      "side": 1,
+      "first": 219
+    },
+    {
+      "seed": 3770929,
+      "layout": 9,
+      "side": 0,
+      "first": 49
+    },
+    {
+      "seed": 3770113,
+      "layout": 9,
+      "side": 0,
+      "first": 51
+    },
+    {
+      "seed": 3754889,
+      "layout": 9,
+      "side": 0,
+      "first": 47
+    },
+    {
+      "seed": 3764633,
+      "layout": 9,
+      "side": 0,
+      "first": 49
+    },
+    {
+      "seed": 3757581,
+      "layout": 21,
+      "side": 1,
+      "first": 236
+    },
+    {
+      "seed": 3762614,
+      "layout": 14,
+      "side": 0,
+      "first": 2457
+    },
+    {
+      "seed": 3762998,
+      "layout": 14,
+      "side": 1,
+      "first": 611
+    },
+    {
+      "seed": 18300001,
+      "layout": 10,
+      "side": 1,
+      "first": 113
+    },
+    {
+      "seed": 18300100,
+      "layout": 11,
+      "side": 1,
+      "first": 109
+    },
+    {
+      "seed": 18300200,
+      "layout": 6,
+      "side": 0,
+      "first": 97
+    },
+    {
+      "seed": 18300300,
+      "layout": 13,
+      "side": 0,
+      "first": 145
+    },
+    {
+      "seed": 18300400,
+      "layout": 23,
+      "side": 1,
+      "first": 226
+    },
+    {
+      "seed": 18300500,
+      "layout": 0,
+      "side": 0,
+      "first": 78
+    },
+    {
+      "seed": 18300600,
+      "layout": 22,
+      "side": 1,
+      "first": 210
+    },
+    {
+      "seed": 18300700,
+      "layout": 8,
+      "side": 1,
+      "first": 106
+    },
+    {
+      "seed": 18300800,
+      "layout": 2,
+      "side": 1,
+      "first": 56
+    },
+    {
+      "seed": 18300903,
+      "layout": 17,
+      "side": 0,
+      "first": 156
+    },
+    {
+      "seed": 18301001,
+      "layout": 5,
+      "side": null,
+      "first": -1
+    },
+    {
+      "seed": 18301101,
+      "layout": 20,
+      "side": 0,
+      "first": 222
+    },
+    {
+      "seed": 18310001,
+      "layout": 1,
+      "side": 0,
+      "first": 68
+    },
+    {
+      "seed": 18310100,
+      "layout": 3,
+      "side": 1,
+      "first": 57
+    },
+    {
+      "seed": 18310200,
+      "layout": 4,
+      "side": null,
+      "first": -1
+    },
+    {
+      "seed": 18310300,
+      "layout": 7,
+      "side": null,
+      "first": -1
+    },
+    {
+      "seed": 18310400,
+      "layout": 9,
+      "side": 1,
+      "first": 103
+    },
+    {
+      "seed": 18310500,
+      "layout": 12,
+      "side": 0,
+      "first": 147
+    },
+    {
+      "seed": 18310600,
+      "layout": 14,
+      "side": 1,
+      "first": 163
+    },
+    {
+      "seed": 18310700,
+      "layout": 15,
+      "side": 0,
+      "first": 162
+    }
+  ],
+  "examples": 18796,
+  "first_side_counts": {
+    "1": 144,
+    "0": 70,
+    "None": 3
+  },
+  "active_holdout": 270,
+  "inactive_holdout": 2127,
+  "holdout_active_pred": 0.3451162874698639,
+  "holdout_off_pred": 0.06852081418037415,
+  "median_on_wave": 0.3558608889579773
+}

@@ -1,0 +1,52 @@
+{
+  "parent": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79",
+  "sources": [
+    {
+      "path": "vision/temporal/history-soft.pt",
+      "sha256": "81ea414008e075fc1f38de693defa4a3b351a7ff21e39bfae313288bc77d6c4f",
+      "gain": 1.0,
+      "changes": {
+        "encoder.0.weight": [
+          126400,
+          0
+        ],
+        "encoder.0.bias": [
+          32,
+          0
+        ],
+        "encoder.2.weight": [
+          116239,
+          0
+        ],
+        "encoder.2.bias": [
+          121,
+          0
+        ],
+        "encoder.4.weight": [
+          3682,
+          0
+        ],
+        "encoder.4.bias": [
+          64,
+          0
+        ]
+      }
+    },
+    {
+      "path": "arms/posture-full.pt",
+      "sha256": "313ef7cc345412193246722ddb143dc7401afd30cbfbee3271d72d5d3724e4a9",
+      "gain": 0.5,
+      "changes": {
+        "decoder.6.weight": [
+          1024,
+          0
+        ],
+        "decoder.6.bias": [
+          8,
+          0
+        ]
+      }
+    }
+  ],
+  "sha256": "9029aa0132435985df6272e0e8f8829eed6c71f422d4039676b9993a82bf160c"
+}

@@ -1,0 +1,1337 @@
+{
+  "search": {
+    "paired-placement": {
+      "n": 16,
+      "goals": 8,
+      "first": 7,
+      "first030": 7,
+      "contact": 11,
+      "falls": 1,
+      "post_falls": 1,
+      "sighted": 14,
+      "on_target": 7,
+      "angle_median": 6.9179197026698445,
+      "score": 8.203125,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 3,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 4,
+          "on_target": 2,
+          "angle_median": 8.175450968078357,
+          "score": 3.75
+        },
+        "0.8": {
+          "n": 3,
+          "goals": 2,
+          "first": 2,
+          "first030": 2,
+          "contact": 3,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 3,
+          "on_target": 3,
+          "angle_median": 5.165106279163859,
+          "score": 11.25
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 5,
+          "first": 4,
+          "first030": 4,
+          "contact": 5,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 6,
+          "on_target": 2,
+          "angle_median": 12.252104772277404,
+          "score": 12.5
+        },
+        "3.0": {
+          "n": 1,
+          "goals": 0,
+          "first": 0,
+          "first030": 0,
+          "contact": 0,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 1,
+          "on_target": 0,
+          "angle_median": null,
+          "score": 0.0
+        }
+      },
+      "paired_first_rescues": 2,
+      "paired_first_losses": 5,
+      "close_right": {
+        "n": 2,
+        "first": 2,
+        "goals": 2,
+        "contact": 2,
+        "falls": 0
+      },
+      "right_by_distance": {
+        "0.4": {
+          "n": 2,
+          "first": 0,
+          "goals": 0,
+          "contact": 0,
+          "falls": 0
+        },
+        "0.8": {
+          "n": 2,
+          "first": 2,
+          "goals": 2,
+          "contact": 2,
+          "falls": 0
+        },
+        "1.5": {
+          "n": 2,
+          "first": 1,
+          "goals": 2,
+          "contact": 2,
+          "falls": 0
+        }
+      }
+    },
+    "swing-line": {
+      "n": 16,
+      "goals": 9,
+      "first": 9,
+      "first030": 9,
+      "contact": 13,
+      "falls": 1,
+      "post_falls": 1,
+      "sighted": 14,
+      "on_target": 10,
+      "angle_median": 5.959533478387647,
+      "score": 9.296875,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 2,
+          "first": 2,
+          "first030": 2,
+          "contact": 3,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 4,
+          "on_target": 2,
+          "angle_median": 3.3929403527517032,
+          "score": 5.625
+        },
+        "0.8": {
+          "n": 3,
+          "goals": 2,
+          "first": 2,
+          "first030": 2,
+          "contact": 3,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 3,
+          "on_target": 3,
+          "angle_median": 5.959533478387647,
+          "score": 11.25
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 5,
+          "first": 5,
+          "first030": 5,
+          "contact": 6,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 6,
+          "on_target": 5,
+          "angle_median": 6.318091015443103,
+          "score": 13.125
+        },
+        "3.0": {
+          "n": 1,
+          "goals": 0,
+          "first": 0,
+          "first030": 0,
+          "contact": 1,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 1,
+          "on_target": 0,
+          "angle_median": 17.006212776956893,
+          "score": 2.5
+        }
+      },
+      "paired_first_rescues": 2,
+      "paired_first_losses": 3,
+      "close_right": {
+        "n": 2,
+        "first": 1,
+        "goals": 1,
+        "contact": 2,
+        "falls": 0
+      },
+      "right_by_distance": {
+        "0.4": {
+          "n": 2,
+          "first": 0,
+          "goals": 0,
+          "contact": 0,
+          "falls": 0
+        },
+        "0.8": {
+          "n": 2,
+          "first": 1,
+          "goals": 1,
+          "contact": 2,
+          "falls": 0
+        },
+        "1.5": {
+          "n": 2,
+          "first": 2,
+          "goals": 2,
+          "contact": 2,
+          "falls": 0
+        }
+      }
+    },
+    "swing-drive": {
+      "n": 16,
+      "goals": 10,
+      "first": 9,
+      "first030": 10,
+      "contact": 13,
+      "falls": 1,
+      "post_falls": 0,
+      "sighted": 14,
+      "on_target": 11,
+      "angle_median": 3.952833541429632,
+      "score": 10.078125,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 3,
+          "first": 2,
+          "first030": 3,
+          "contact": 3,
+          "falls": 1,
+          "post_falls": 0,
+          "sighted": 4,
+          "on_target": 3,
+          "angle_median": 3.2038617276170474,
+          "score": 7.5
+        },
+        "0.8": {
+          "n": 3,
+          "goals": 2,
+          "first": 2,
+          "first030": 2,
+          "contact": 3,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 3,
+          "on_target": 2,
+          "angle_median": 7.4485928123111975,
+          "score": 11.25
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 4,
+          "first": 4,
+          "first030": 4,
+          "contact": 6,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 6,
+          "on_target": 5,
+          "angle_median": 3.665177499002848,
+          "score": 11.25
+        },
+        "3.0": {
+          "n": 1,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 1,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 1,
+          "on_target": 1,
+          "angle_median": 5.304582203559665,
+          "score": 15.0
+        }
+      },
+      "paired_first_rescues": 2,
+      "paired_first_losses": 3,
+      "close_right": {
+        "n": 2,
+        "first": 1,
+        "goals": 1,
+        "contact": 2,
+        "falls": 0
+      },
+      "right_by_distance": {
+        "0.4": {
+          "n": 2,
+          "first": 0,
+          "goals": 0,
+          "contact": 0,
+          "falls": 1
+        },
+        "0.8": {
+          "n": 2,
+          "first": 1,
+          "goals": 1,
+          "contact": 2,
+          "falls": 0
+        },
+        "1.5": {
+          "n": 2,
+          "first": 1,
+          "goals": 1,
+          "contact": 2,
+          "falls": 0
+        }
+      }
+    },
+    "surface-step": {
+      "n": 16,
+      "goals": 10,
+      "first": 9,
+      "first030": 9,
+      "contact": 15,
+      "falls": 2,
+      "post_falls": 2,
+      "sighted": 14,
+      "on_target": 10,
+      "angle_median": 7.567081580112359,
+      "score": 10.546875,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 3,
+          "first": 3,
+          "first030": 3,
+          "contact": 5,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 4,
+          "on_target": 3,
+          "angle_median": 10.416867029643228,
+          "score": 8.75
+        },
+        "0.8": {
+          "n": 3,
+          "goals": 2,
+          "first": 2,
+          "first030": 2,
+          "contact": 3,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 3,
+          "on_target": 2,
+          "angle_median": 9.47888196946102,
+          "score": 11.25
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 5,
+          "first": 4,
+          "first030": 4,
+          "contact": 6,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 6,
+          "on_target": 4,
+          "angle_median": 7.546959935719768,
+          "score": 13.125
+        },
+        "3.0": {
+          "n": 1,
+          "goals": 0,
+          "first": 0,
+          "first030": 0,
+          "contact": 1,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 1,
+          "on_target": 1,
+          "angle_median": 4.586478866066051,
+          "score": 3.75
+        }
+      },
+      "paired_first_rescues": 2,
+      "paired_first_losses": 3,
+      "close_right": {
+        "n": 2,
+        "first": 1,
+        "goals": 1,
+        "contact": 2,
+        "falls": 0
+      },
+      "right_by_distance": {
+        "0.4": {
+          "n": 2,
+          "first": 0,
+          "goals": 0,
+          "contact": 1,
+          "falls": 0
+        },
+        "0.8": {
+          "n": 2,
+          "first": 1,
+          "goals": 1,
+          "contact": 2,
+          "falls": 0
+        },
+        "1.5": {
+          "n": 2,
+          "first": 2,
+          "goals": 2,
+          "contact": 2,
+          "falls": 0
+        }
+      }
+    },
+    "paired-line": {
+      "n": 16,
+      "goals": 8,
+      "first": 8,
+      "first030": 8,
+      "contact": 15,
+      "falls": 4,
+      "post_falls": 4,
+      "sighted": 13,
+      "on_target": 10,
+      "angle_median": 6.7053350455469,
+      "score": 8.984375,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 2,
+          "first": 2,
+          "first030": 2,
+          "contact": 5,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 3,
+          "on_target": 3,
+          "angle_median": 11.888226086496386,
+          "score": 6.875
+        },
+        "0.8": {
+          "n": 3,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 3,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 3,
+          "on_target": 2,
+          "angle_median": 6.773019258180796,
+          "score": 7.083333333333333
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 5,
+          "first": 5,
+          "first030": 5,
+          "contact": 6,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 6,
+          "on_target": 5,
+          "angle_median": 3.837421614889303,
+          "score": 12.916666666666666
+        },
+        "3.0": {
+          "n": 1,
+          "goals": 0,
+          "first": 0,
+          "first030": 0,
+          "contact": 1,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 1,
+          "on_target": 0,
+          "angle_median": 12.372864679226748,
+          "score": 3.75
+        }
+      },
+      "paired_first_rescues": 1,
+      "paired_first_losses": 3,
+      "close_right": {
+        "n": 2,
+        "first": 0,
+        "goals": 0,
+        "contact": 2,
+        "falls": 1
+      },
+      "right_by_distance": {
+        "0.4": {
+          "n": 2,
+          "first": 0,
+          "goals": 0,
+          "contact": 1,
+          "falls": 1
+        },
+        "0.8": {
+          "n": 2,
+          "first": 0,
+          "goals": 0,
+          "contact": 2,
+          "falls": 1
+        },
+        "1.5": {
+          "n": 2,
+          "first": 2,
+          "goals": 2,
+          "contact": 2,
+          "falls": 0
+        }
+      }
+    },
+    "swing-phase": {
+      "n": 16,
+      "goals": 8,
+      "first": 8,
+      "first030": 8,
+      "contact": 13,
+      "falls": 2,
+      "post_falls": 2,
+      "sighted": 14,
+      "on_target": 9,
+      "angle_median": 4.310524888098375,
+      "score": 8.671875,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 2,
+          "first": 2,
+          "first030": 2,
+          "contact": 3,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 4,
+          "on_target": 2,
+          "angle_median": 7.023261512041017,
+          "score": 5.625
+        },
+        "0.8": {
+          "n": 3,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 3,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 3,
+          "on_target": 2,
+          "angle_median": 2.176506326520179,
+          "score": 7.5
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 4,
+          "first": 4,
+          "first030": 4,
+          "contact": 6,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 6,
+          "on_target": 4,
+          "angle_median": 3.4791041739603905,
+          "score": 11.25
+        },
+        "3.0": {
+          "n": 1,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 1,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 1,
+          "on_target": 1,
+          "angle_median": 0.6340362868824378,
+          "score": 15.0
+        }
+      },
+      "paired_first_rescues": 3,
+      "paired_first_losses": 5,
+      "close_right": {
+        "n": 2,
+        "first": 1,
+        "goals": 1,
+        "contact": 2,
+        "falls": 0
+      },
+      "right_by_distance": {
+        "0.4": {
+          "n": 2,
+          "first": 0,
+          "goals": 0,
+          "contact": 0,
+          "falls": 0
+        },
+        "0.8": {
+          "n": 2,
+          "first": 1,
+          "goals": 1,
+          "contact": 2,
+          "falls": 0
+        },
+        "1.5": {
+          "n": 2,
+          "first": 1,
+          "goals": 1,
+          "contact": 2,
+          "falls": 0
+        }
+      }
+    },
+    "incumbent": {
+      "n": 16,
+      "goals": 10,
+      "first": 10,
+      "first030": 10,
+      "contact": 13,
+      "falls": 2,
+      "post_falls": 2,
+      "sighted": 14,
+      "on_target": 12,
+      "angle_median": 6.322559564404292,
+      "score": 10.0,
+      "by_distance": {
+        "0.4": {
+          "n": 6,
+          "goals": 3,
+          "first": 3,
+          "first030": 3,
+          "contact": 4,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 4,
+          "on_target": 4,
+          "angle_median": 2.838499355309369,
+          "score": 8.125
+        },
+        "0.8": {
+          "n": 3,
+          "goals": 3,
+          "first": 3,
+          "first030": 3,
+          "contact": 3,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 3,
+          "on_target": 3,
+          "angle_median": 7.8440664300157525,
+          "score": 15.0
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 4,
+          "first": 4,
+          "first030": 4,
+          "contact": 6,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 6,
+          "on_target": 5,
+          "angle_median": 6.978691202456611,
+          "score": 11.041666666666666
+        },
+        "3.0": {
+          "n": 1,
+          "goals": 0,
+          "first": 0,
+          "first030": 0,
+          "contact": 0,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 1,
+          "on_target": 0,
+          "angle_median": null,
+          "score": 0.0
+        }
+      },
+      "paired_first_rescues": 0,
+      "paired_first_losses": 0,
+      "close_right": {
+        "n": 2,
+        "first": 2,
+        "goals": 2,
+        "contact": 2,
+        "falls": 0
+      },
+      "right_by_distance": {
+        "0.4": {
+          "n": 2,
+          "first": 0,
+          "goals": 0,
+          "contact": 0,
+          "falls": 0
+        },
+        "0.8": {
+          "n": 2,
+          "first": 2,
+          "goals": 2,
+          "contact": 2,
+          "falls": 0
+        },
+        "1.5": {
+          "n": 2,
+          "first": 2,
+          "goals": 2,
+          "contact": 2,
+          "falls": 0
+        }
+      }
+    }
+  },
+  "fresh": {
+    "swing-drive": {
+      "n": 32,
+      "goals": 15,
+      "first": 12,
+      "first030": 13,
+      "contact": 27,
+      "falls": 8,
+      "post_falls": 6,
+      "sighted": 27,
+      "on_target": 19,
+      "angle_median": 7.01454264632405,
+      "score": 8.359375,
+      "by_distance": {
+        "0.4": {
+          "n": 9,
+          "goals": 4,
+          "first": 4,
+          "first030": 4,
+          "contact": 5,
+          "falls": 2,
+          "post_falls": 1,
+          "sighted": 4,
+          "on_target": 5,
+          "angle_median": 3.321480664213431,
+          "score": 7.083333333333333
+        },
+        "0.8": {
+          "n": 8,
+          "goals": 3,
+          "first": 2,
+          "first030": 3,
+          "contact": 7,
+          "falls": 2,
+          "post_falls": 1,
+          "sighted": 8,
+          "on_target": 4,
+          "angle_median": 11.20929123673997,
+          "score": 7.5
+        },
+        "1.5": {
+          "n": 9,
+          "goals": 5,
+          "first": 4,
+          "first030": 4,
+          "contact": 9,
+          "falls": 2,
+          "post_falls": 2,
+          "sighted": 9,
+          "on_target": 6,
+          "angle_median": 7.408131271814917,
+          "score": 9.86111111111111
+        },
+        "3.0": {
+          "n": 6,
+          "goals": 3,
+          "first": 2,
+          "first030": 2,
+          "contact": 6,
+          "falls": 2,
+          "post_falls": 2,
+          "sighted": 6,
+          "on_target": 4,
+          "angle_median": 8.165934868961195,
+          "score": 9.166666666666666
+        }
+      },
+      "paired_first_rescues": 2,
+      "paired_first_losses": 10,
+      "close_right": {
+        "n": 4,
+        "first": 2,
+        "goals": 3,
+        "contact": 4,
+        "falls": 0
+      },
+      "right_by_distance": {
+        "0.4": {
+          "n": 3,
+          "first": 0,
+          "goals": 0,
+          "contact": 0,
+          "falls": 1
+        },
+        "0.8": {
+          "n": 4,
+          "first": 2,
+          "goals": 3,
+          "contact": 4,
+          "falls": 0
+        },
+        "1.5": {
+          "n": 3,
+          "first": 0,
+          "goals": 0,
+          "contact": 3,
+          "falls": 1
+        },
+        "3.0": {
+          "n": 2,
+          "first": 1,
+          "goals": 1,
+          "contact": 2,
+          "falls": 1
+        }
+      }
+    },
+    "surface-step": {
+      "n": 32,
+      "goals": 9,
+      "first": 8,
+      "first030": 9,
+      "contact": 28,
+      "falls": 13,
+      "post_falls": 10,
+      "sighted": 29,
+      "on_target": 17,
+      "angle_median": 7.855833155106304,
+      "score": 6.328125,
+      "by_distance": {
+        "0.4": {
+          "n": 9,
+          "goals": 2,
+          "first": 2,
+          "first030": 2,
+          "contact": 5,
+          "falls": 5,
+          "post_falls": 2,
+          "sighted": 6,
+          "on_target": 4,
+          "angle_median": 5.814602644247648,
+          "score": 4.583333333333333
+        },
+        "0.8": {
+          "n": 8,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 8,
+          "falls": 3,
+          "post_falls": 3,
+          "sighted": 8,
+          "on_target": 3,
+          "angle_median": 15.031365414441195,
+          "score": 5.15625
+        },
+        "1.5": {
+          "n": 9,
+          "goals": 3,
+          "first": 3,
+          "first030": 3,
+          "contact": 9,
+          "falls": 4,
+          "post_falls": 4,
+          "sighted": 9,
+          "on_target": 7,
+          "angle_median": 4.4082263302006055,
+          "score": 7.222222222222222
+        },
+        "3.0": {
+          "n": 6,
+          "goals": 3,
+          "first": 2,
+          "first030": 3,
+          "contact": 6,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 6,
+          "on_target": 3,
+          "angle_median": 11.076330059686063,
+          "score": 9.166666666666666
+        }
+      },
+      "paired_first_rescues": 2,
+      "paired_first_losses": 14,
+      "close_right": {
+        "n": 4,
+        "first": 1,
+        "goals": 1,
+        "contact": 4,
+        "falls": 0
+      },
+      "right_by_distance": {
+        "0.4": {
+          "n": 3,
+          "first": 0,
+          "goals": 0,
+          "contact": 0,
+          "falls": 3
+        },
+        "0.8": {
+          "n": 4,
+          "first": 1,
+          "goals": 1,
+          "contact": 4,
+          "falls": 0
+        },
+        "1.5": {
+          "n": 3,
+          "first": 0,
+          "goals": 0,
+          "contact": 3,
+          "falls": 1
+        },
+        "3.0": {
+          "n": 2,
+          "first": 2,
+          "goals": 2,
+          "contact": 2,
+          "falls": 0
+        }
+      }
+    },
+    "incumbent": {
+      "n": 32,
+      "goals": 22,
+      "first": 20,
+      "first030": 20,
+      "contact": 29,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 28,
+      "on_target": 20,
+      "angle_median": 5.6859417800882275,
+      "score": 11.1328125,
+      "by_distance": {
+        "0.4": {
+          "n": 9,
+          "goals": 5,
+          "first": 5,
+          "first030": 5,
+          "contact": 6,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 5,
+          "on_target": 5,
+          "angle_median": 5.330745588142177,
+          "score": 8.75
+        },
+        "0.8": {
+          "n": 8,
+          "goals": 5,
+          "first": 5,
+          "first030": 5,
+          "contact": 8,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 8,
+          "on_target": 6,
+          "angle_median": 3.4287473000143125,
+          "score": 10.78125
+        },
+        "1.5": {
+          "n": 9,
+          "goals": 8,
+          "first": 7,
+          "first030": 7,
+          "contact": 9,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 9,
+          "on_target": 7,
+          "angle_median": 4.212291167369247,
+          "score": 13.75
+        },
+        "3.0": {
+          "n": 6,
+          "goals": 4,
+          "first": 3,
+          "first030": 3,
+          "contact": 6,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 6,
+          "on_target": 2,
+          "angle_median": 11.465779605353724,
+          "score": 11.25
+        }
+      },
+      "paired_first_rescues": 0,
+      "paired_first_losses": 0,
+      "close_right": {
+        "n": 4,
+        "first": 3,
+        "goals": 3,
+        "contact": 4,
+        "falls": 0
+      },
+      "right_by_distance": {
+        "0.4": {
+          "n": 3,
+          "first": 0,
+          "goals": 0,
+          "contact": 0,
+          "falls": 0
+        },
+        "0.8": {
+          "n": 4,
+          "first": 3,
+          "goals": 3,
+          "contact": 4,
+          "falls": 0
+        },
+        "1.5": {
+          "n": 3,
+          "first": 2,
+          "goals": 3,
+          "contact": 3,
+          "falls": 0
+        },
+        "3.0": {
+          "n": 2,
+          "first": 1,
+          "goals": 1,
+          "contact": 2,
+          "falls": 0
+        }
+      }
+    }
+  },
+  "handback": {
+    "handback-full": {
+      "n": 24,
+      "goals": 15,
+      "first": 15,
+      "first030": 15,
+      "contact": 19,
+      "falls": 3,
+      "post_falls": 0,
+      "sighted": 20,
+      "on_target": 15,
+      "angle_median": 6.234313226816871,
+      "score": 10.0,
+      "by_distance": {
+        "0.4": {
+          "n": 8,
+          "goals": 2,
+          "first": 2,
+          "first030": 2,
+          "contact": 3,
+          "falls": 3,
+          "post_falls": 0,
+          "sighted": 4,
+          "on_target": 2,
+          "angle_median": 7.442737055137854,
+          "score": 4.21875
+        },
+        "0.8": {
+          "n": 6,
+          "goals": 5,
+          "first": 5,
+          "first030": 5,
+          "contact": 6,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 6,
+          "on_target": 5,
+          "angle_median": 7.30222617102795,
+          "score": 13.125
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 5,
+          "first": 5,
+          "first030": 5,
+          "contact": 6,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 6,
+          "on_target": 6,
+          "angle_median": 2.262263342031263,
+          "score": 13.125
+        },
+        "3.0": {
+          "n": 4,
+          "goals": 3,
+          "first": 3,
+          "first030": 3,
+          "contact": 4,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 4,
+          "on_target": 2,
+          "angle_median": 7.161096312253766,
+          "score": 12.1875
+        }
+      },
+      "paired_first_rescues": 2,
+      "paired_first_losses": 1,
+      "close_right": {
+        "n": 4,
+        "first": 3,
+        "goals": 3,
+        "contact": 4,
+        "falls": 0
+      },
+      "right_by_distance": {
+        "0.4": {
+          "n": 4,
+          "first": 0,
+          "goals": 0,
+          "contact": 0,
+          "falls": 3
+        },
+        "0.8": {
+          "n": 4,
+          "first": 3,
+          "goals": 3,
+          "contact": 4,
+          "falls": 0
+        },
+        "1.5": {
+          "n": 2,
+          "first": 2,
+          "goals": 2,
+          "contact": 2,
+          "falls": 0
+        },
+        "3.0": {
+          "n": 4,
+          "first": 3,
+          "goals": 3,
+          "contact": 4,
+          "falls": 0
+        }
+      }
+    },
+    "handback-gentle": {
+      "n": 24,
+      "goals": 14,
+      "first": 14,
+      "first030": 14,
+      "contact": 19,
+      "falls": 2,
+      "post_falls": 2,
+      "sighted": 20,
+      "on_target": 15,
+      "angle_median": 7.448266801295035,
+      "score": 9.53125,
+      "by_distance": {
+        "0.4": {
+          "n": 8,
+          "goals": 1,
+          "first": 1,
+          "first030": 1,
+          "contact": 3,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 4,
+          "on_target": 2,
+          "angle_median": 7.448266801295035,
+          "score": 2.8125
+        },
+        "0.8": {
+          "n": 6,
+          "goals": 5,
+          "first": 5,
+          "first030": 5,
+          "contact": 6,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 6,
+          "on_target": 5,
+          "angle_median": 8.23273231980642,
+          "score": 13.125
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 5,
+          "first": 5,
+          "first030": 5,
+          "contact": 6,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 6,
+          "on_target": 6,
+          "angle_median": 3.102198701554514,
+          "score": 13.125
+        },
+        "3.0": {
+          "n": 4,
+          "goals": 3,
+          "first": 3,
+          "first030": 3,
+          "contact": 4,
+          "falls": 1,
+          "post_falls": 1,
+          "sighted": 4,
+          "on_target": 2,
+          "angle_median": 9.816971724134719,
+          "score": 12.1875
+        }
+      },
+      "paired_first_rescues": 2,
+      "paired_first_losses": 2,
+      "close_right": {
+        "n": 4,
+        "first": 3,
+        "goals": 3,
+        "contact": 4,
+        "falls": 0
+      },
+      "right_by_distance": {
+        "0.4": {
+          "n": 4,
+          "first": 0,
+          "goals": 0,
+          "contact": 0,
+          "falls": 0
+        },
+        "0.8": {
+          "n": 4,
+          "first": 3,
+          "goals": 3,
+          "contact": 4,
+          "falls": 0
+        },
+        "1.5": {
+          "n": 2,
+          "first": 2,
+          "goals": 2,
+          "contact": 2,
+          "falls": 0
+        },
+        "3.0": {
+          "n": 4,
+          "first": 3,
+          "goals": 3,
+          "contact": 4,
+          "falls": 1
+        }
+      }
+    },
+    "incumbent": {
+      "n": 24,
+      "goals": 15,
+      "first": 14,
+      "first030": 15,
+      "contact": 19,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 20,
+      "on_target": 17,
+      "angle_median": 7.4218557934817015,
+      "score": 10.0,
+      "by_distance": {
+        "0.4": {
+          "n": 8,
+          "goals": 2,
+          "first": 2,
+          "first030": 2,
+          "contact": 3,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 4,
+          "on_target": 2,
+          "angle_median": 7.4218557934817015,
+          "score": 4.21875
+        },
+        "0.8": {
+          "n": 6,
+          "goals": 4,
+          "first": 4,
+          "first030": 4,
+          "contact": 6,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 6,
+          "on_target": 5,
+          "angle_median": 8.181197132804044,
+          "score": 11.25
+        },
+        "1.5": {
+          "n": 6,
+          "goals": 5,
+          "first": 5,
+          "first030": 5,
+          "contact": 6,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 6,
+          "on_target": 6,
+          "angle_median": 3.0842363530461485,
+          "score": 13.125
+        },
+        "3.0": {
+          "n": 4,
+          "goals": 4,
+          "first": 3,
+          "first030": 4,
+          "contact": 4,
+          "falls": 0,
+          "post_falls": 0,
+          "sighted": 4,
+          "on_target": 4,
+          "angle_median": 5.690211088532829,
+          "score": 15.0
+        }
+      },
+      "paired_first_rescues": 0,
+      "paired_first_losses": 0,
+      "close_right": {
+        "n": 4,
+        "first": 2,
+        "goals": 2,
+        "contact": 4,
+        "falls": 0
+      },
+      "right_by_distance": {
+        "0.4": {
+          "n": 4,
+          "first": 0,
+          "goals": 0,
+          "contact": 0,
+          "falls": 0
+        },
+        "0.8": {
+          "n": 4,
+          "first": 2,
+          "goals": 2,
+          "contact": 4,
+          "falls": 0
+        },
+        "1.5": {
+          "n": 2,
+          "first": 2,
+          "goals": 2,
+          "contact": 2,
+          "falls": 0
+        },
+        "3.0": {
+          "n": 4,
+          "first": 3,
+          "goals": 4,
+          "contact": 4,
+          "falls": 0
+        }
+      }
+    }
+  }
+}

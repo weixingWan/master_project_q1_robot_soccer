@@ -1,0 +1,10 @@
+{
+  "held_active_y_rms": 0.2661326825618744,
+  "held_input_approx_rmse": 0.262816846370697,
+  "held_active_current_error_m": 0.3872498571872711,
+  "withheld_gate_drift_m": 0.014337847009301186,
+  "models": {
+    "folded-soft": "a5460dcc21e6bc468e0335be937b0472e85349f0e546877a3559f87630cc7b95",
+    "folded-full": "f49fc6fcec1523a1662d0011bfc22e38748620b5ff11cbd587c48c55b65831c0"
+  }
+}

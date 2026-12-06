@@ -1,0 +1,31 @@
+{
+  "best": "pre-release-damp",
+  "scores": {
+    "pre-reused": {
+      "n": 12,
+      "goals": 8,
+      "first": 6,
+      "first030": 6,
+      "contact": 10,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 10,
+      "on_target": 7,
+      "angle_median": 6.48227857030216,
+      "score": 10.625
+    },
+    "pre-release-damp": {
+      "n": 12,
+      "goals": 7,
+      "first": 7,
+      "first030": 7,
+      "contact": 10,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 10,
+      "on_target": 7,
+      "angle_median": 6.794532436940175,
+      "score": 9.6875
+    }
+  }
+}

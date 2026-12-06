@@ -1,0 +1,226 @@
+{
+  "usable": false,
+  "model_sha": null,
+  "starts": 124,
+  "signed_wide_seeds": [
+    18200700,
+    18350000,
+    18350201,
+    18350600,
+    18350800,
+    18351400,
+    18351801,
+    18352400,
+    18352600,
+    18360201,
+    18360600,
+    18360800,
+    18361200,
+    18362002
+  ],
+  "holdout": {
+    "wide": {
+      "n": 14,
+      "active": 1
+    },
+    "already_scoring_target": {
+      "n": 12,
+      "active": 1
+    },
+    "near_right": {
+      "n": 13,
+      "active": 1
+    },
+    "far": {
+      "n": 49,
+      "active": 1
+    },
+    "all_controls": {
+      "n": 99,
+      "active": 10
+    }
+  },
+  "threshold_sensitivity": {
+    "0.7": {
+      "wide": {
+        "n": 14,
+        "active": 11
+      },
+      "already_scoring_target": {
+        "n": 12,
+        "active": 6
+      },
+      "near_right": {
+        "n": 13,
+        "active": 2
+      },
+      "far": {
+        "n": 49,
+        "active": 6
+      },
+      "all_controls": {
+        "n": 99,
+        "active": 30
+      }
+    },
+    "0.75": {
+      "wide": {
+        "n": 14,
+        "active": 8
+      },
+      "already_scoring_target": {
+        "n": 12,
+        "active": 5
+      },
+      "near_right": {
+        "n": 13,
+        "active": 1
+      },
+      "far": {
+        "n": 49,
+        "active": 5
+      },
+      "all_controls": {
+        "n": 99,
+        "active": 25
+      }
+    },
+    "0.8": {
+      "wide": {
+        "n": 14,
+        "active": 5
+      },
+      "already_scoring_target": {
+        "n": 12,
+        "active": 4
+      },
+      "near_right": {
+        "n": 13,
+        "active": 1
+      },
+      "far": {
+        "n": 49,
+        "active": 4
+      },
+      "all_controls": {
+        "n": 99,
+        "active": 20
+      }
+    },
+    "0.85": {
+      "wide": {
+        "n": 14,
+        "active": 5
+      },
+      "already_scoring_target": {
+        "n": 12,
+        "active": 1
+      },
+      "near_right": {
+        "n": 13,
+        "active": 1
+      },
+      "far": {
+        "n": 49,
+        "active": 2
+      },
+      "all_controls": {
+        "n": 99,
+        "active": 15
+      }
+    },
+    "0.9": {
+      "wide": {
+        "n": 14,
+        "active": 1
+      },
+      "already_scoring_target": {
+        "n": 12,
+        "active": 1
+      },
+      "near_right": {
+        "n": 13,
+        "active": 1
+      },
+      "far": {
+        "n": 49,
+        "active": 1
+      },
+      "all_controls": {
+        "n": 99,
+        "active": 10
+      }
+    },
+    "0.95": {
+      "wide": {
+        "n": 14,
+        "active": 0
+      },
+      "already_scoring_target": {
+        "n": 12,
+        "active": 1
+      },
+      "near_right": {
+        "n": 13,
+        "active": 0
+      },
+      "far": {
+        "n": 49,
+        "active": 0
+      },
+      "all_controls": {
+        "n": 99,
+        "active": 5
+      }
+    },
+    "0.98": {
+      "wide": {
+        "n": 14,
+        "active": 0
+      },
+      "already_scoring_target": {
+        "n": 12,
+        "active": 0
+      },
+      "near_right": {
+        "n": 13,
+        "active": 0
+      },
+      "far": {
+        "n": 49,
+        "active": 0
+      },
+      "all_controls": {
+        "n": 99,
+        "active": 2
+      }
+    }
+  },
+  "training": {
+    "wide": {
+      "n": 14,
+      "active": 2
+    },
+    "already_scoring_target": {
+      "n": 12,
+      "active": 1
+    },
+    "near_right": {
+      "n": 13,
+      "active": 0
+    },
+    "far": {
+      "n": 49,
+      "active": 0
+    },
+    "all_controls": {
+      "n": 99,
+      "active": 10
+    }
+  },
+  "threshold": -1.5577267638298153,
+  "fit_threshold": -1.5312625650869367,
+  "hip_yaw_reconstruction_error_rad": 0.025328705087304115,
+  "motor_gain": 0.8,
+  "method": "Whole-start four-fold cue calibration. Mine top-scoring support-stride and off-phase control frames. Threshold at 90th percentile of per-episode protected peak, throughput with 80% of matched motor gain. All holdback for native verification uses new seeds."
+}

@@ -1,0 +1,461 @@
+{
+  "rescues": 3,
+  "losses": 1,
+  "episodes": [
+    {
+      "seed": 18475000,
+      "layout": 0,
+      "parent": "goal",
+      "candidate": "goal",
+      "parent_first": true,
+      "candidate_first": true,
+      "parent_release": {
+        "speed": 1.1113432846033366,
+        "error_deg": 8.48803585422478,
+        "projected_y": 1.1812479494545016,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 1.1532519715242455,
+        "error_deg": 6.783704327744716,
+        "projected_y": 0.9423362922588816,
+        "on_target": true
+      }
+    },
+    {
+      "seed": 18475101,
+      "layout": 1,
+      "parent": "evaluation_horizon",
+      "candidate": "evaluation_horizon",
+      "parent_first": false,
+      "candidate_first": false,
+      "parent_release": {},
+      "candidate_release": {}
+    },
+    {
+      "seed": 18475201,
+      "layout": 2,
+      "parent": "out",
+      "candidate": "goal",
+      "parent_first": false,
+      "candidate_first": true,
+      "parent_release": {
+        "speed": 6.034082234076284,
+        "error_deg": 8.274241299284535,
+        "projected_y": -1.126843172680805,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 6.159462912154751,
+        "error_deg": 7.203714907992317,
+        "projected_y": -0.9788196684982953,
+        "on_target": true
+      }
+    },
+    {
+      "seed": 18475300,
+      "layout": 3,
+      "parent": "goal",
+      "candidate": "goal",
+      "parent_first": true,
+      "candidate_first": true,
+      "parent_release": {
+        "speed": 6.997891987667013,
+        "error_deg": 6.329189348526813,
+        "projected_y": -0.6611504733930935,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 6.823691987255589,
+        "error_deg": 6.116342034188614,
+        "projected_y": -0.6384805818624038,
+        "on_target": true
+      }
+    },
+    {
+      "seed": 18475400,
+      "layout": 4,
+      "parent": "fall",
+      "candidate": "out",
+      "parent_first": false,
+      "candidate_first": false,
+      "parent_release": {
+        "speed": 0.5339148316253848,
+        "error_deg": 50.68379888367947,
+        "projected_y": -9.703978941430101,
+        "on_target": false
+      },
+      "candidate_release": {}
+    },
+    {
+      "seed": 18475500,
+      "layout": 5,
+      "parent": "evaluation_horizon",
+      "candidate": "evaluation_horizon",
+      "parent_first": false,
+      "candidate_first": false,
+      "parent_release": {},
+      "candidate_release": {}
+    },
+    {
+      "seed": 18475600,
+      "layout": 6,
+      "parent": "out",
+      "candidate": "out",
+      "parent_first": false,
+      "candidate_first": false,
+      "parent_release": {
+        "speed": 4.642741348353082,
+        "error_deg": 2.160889955115459,
+        "projected_y": 0.2928944136583729,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 5.926417006746353,
+        "error_deg": 12.150170231173032,
+        "projected_y": 1.6465799982954534,
+        "on_target": false
+      }
+    },
+    {
+      "seed": 18475702,
+      "layout": 7,
+      "parent": "goal",
+      "candidate": "goal",
+      "parent_first": true,
+      "candidate_first": true,
+      "parent_release": {
+        "speed": 7.089101030829849,
+        "error_deg": 0.710521118387133,
+        "projected_y": 0.07209088205764647,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 7.398268705234798,
+        "error_deg": 1.8513068450449297,
+        "projected_y": 0.1858439998278485,
+        "on_target": true
+      }
+    },
+    {
+      "seed": 18475800,
+      "layout": 8,
+      "parent": "goal",
+      "candidate": "goal",
+      "parent_first": true,
+      "candidate_first": true,
+      "parent_release": {
+        "speed": 6.804659416811725,
+        "error_deg": 2.3823973672386707,
+        "projected_y": -0.3194879082187587,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 6.1325513350214145,
+        "error_deg": 3.130475692647062,
+        "projected_y": -0.4195491845352738,
+        "on_target": true
+      }
+    },
+    {
+      "seed": 18475901,
+      "layout": 9,
+      "parent": "goal",
+      "candidate": "goal",
+      "parent_first": true,
+      "candidate_first": true,
+      "parent_release": {
+        "speed": 6.433522246414209,
+        "error_deg": 8.15242309386439,
+        "projected_y": -0.8622712614539365,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 6.265672813121333,
+        "error_deg": 8.01217796911545,
+        "projected_y": -0.8561558259885321,
+        "on_target": true
+      }
+    },
+    {
+      "seed": 18476000,
+      "layout": 10,
+      "parent": "out",
+      "candidate": "out",
+      "parent_first": false,
+      "candidate_first": false,
+      "parent_release": {
+        "speed": 5.706965404052021,
+        "error_deg": 24.324074008473783,
+        "projected_y": -3.4335711299227016,
+        "on_target": false
+      },
+      "candidate_release": {
+        "speed": 0.2484341284621686,
+        "error_deg": 27.791716764917386,
+        "projected_y": 4.20285399432018,
+        "on_target": false
+      }
+    },
+    {
+      "seed": 18476102,
+      "layout": 11,
+      "parent": "fall",
+      "candidate": "fall",
+      "parent_first": false,
+      "candidate_first": false,
+      "parent_release": {
+        "speed": 2.4538806700119453,
+        "error_deg": 0.3381935514137243,
+        "projected_y": 0.035685716213974095,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 1.9698371406309394,
+        "error_deg": 6.819400304948509,
+        "projected_y": 0.709442556924976,
+        "on_target": true
+      }
+    },
+    {
+      "seed": 18476200,
+      "layout": 12,
+      "parent": "out",
+      "candidate": "goal",
+      "parent_first": false,
+      "candidate_first": true,
+      "parent_release": {
+        "speed": 5.1893750405202415,
+        "error_deg": 2.7855851633670747,
+        "projected_y": 0.381725202444532,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 5.6989678862650255,
+        "error_deg": 5.802917141192482,
+        "projected_y": -0.7974644364611411,
+        "on_target": true
+      }
+    },
+    {
+      "seed": 18476301,
+      "layout": 13,
+      "parent": "goal",
+      "candidate": "goal",
+      "parent_first": true,
+      "candidate_first": false,
+      "parent_release": {
+        "speed": 4.235628918934292,
+        "error_deg": 21.189655969470078,
+        "projected_y": 2.096962481642744,
+        "on_target": false
+      },
+      "candidate_release": {
+        "speed": 0.8781996162685622,
+        "error_deg": 12.878391083774737,
+        "projected_y": -1.4557170337932113,
+        "on_target": false
+      }
+    },
+    {
+      "seed": 18476400,
+      "layout": 14,
+      "parent": "out",
+      "candidate": "out",
+      "parent_first": false,
+      "candidate_first": false,
+      "parent_release": {
+        "speed": 4.013770250482446,
+        "error_deg": 7.0248615545995605,
+        "projected_y": 0.9664623172189718,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 5.476586015922138,
+        "error_deg": 1.9660642366200756,
+        "projected_y": 0.2676625339770784,
+        "on_target": true
+      }
+    },
+    {
+      "seed": 18476500,
+      "layout": 15,
+      "parent": "out",
+      "candidate": "fall",
+      "parent_first": false,
+      "candidate_first": false,
+      "parent_release": {
+        "speed": 0.6394870240264954,
+        "error_deg": 85.64044512882495,
+        "projected_y": null,
+        "on_target": false
+      },
+      "candidate_release": {
+        "speed": 1.6504992676877248,
+        "error_deg": 10.367801824204438,
+        "projected_y": -1.1426537783304977,
+        "on_target": true
+      }
+    },
+    {
+      "seed": 18476600,
+      "layout": 16,
+      "parent": "out",
+      "candidate": "goal",
+      "parent_first": false,
+      "candidate_first": true,
+      "parent_release": {
+        "speed": 2.8554582912774102,
+        "error_deg": 6.7534914202893335,
+        "projected_y": -0.9296438615037335,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 5.51308854196624,
+        "error_deg": 4.87260558844728,
+        "projected_y": -0.6599276856979728,
+        "on_target": true
+      }
+    },
+    {
+      "seed": 18476700,
+      "layout": 17,
+      "parent": "goal",
+      "candidate": "goal",
+      "parent_first": true,
+      "candidate_first": true,
+      "parent_release": {
+        "speed": 6.552196736186587,
+        "error_deg": 1.6756857049622227,
+        "projected_y": -0.16914886084876224,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 6.668736567678711,
+        "error_deg": 3.831412284149867,
+        "projected_y": -0.38970113620302915,
+        "on_target": true
+      }
+    },
+    {
+      "seed": 18476801,
+      "layout": 18,
+      "parent": "fall",
+      "candidate": "out",
+      "parent_first": false,
+      "candidate_first": false,
+      "parent_release": {
+        "speed": 0.21390798720991946,
+        "error_deg": 81.79532605941151,
+        "projected_y": null,
+        "on_target": false
+      },
+      "candidate_release": {
+        "speed": 0.5362716216245452,
+        "error_deg": 27.400951227818823,
+        "projected_y": -4.0971193107751445,
+        "on_target": false
+      }
+    },
+    {
+      "seed": 18476900,
+      "layout": 19,
+      "parent": "goal",
+      "candidate": "goal",
+      "parent_first": true,
+      "candidate_first": false,
+      "parent_release": {
+        "speed": 6.009414880098675,
+        "error_deg": 1.0993897188820676,
+        "projected_y": 0.11054271084985245,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 0.11066581631582859,
+        "error_deg": null,
+        "projected_y": null,
+        "on_target": false
+      }
+    },
+    {
+      "seed": 18477000,
+      "layout": 20,
+      "parent": "goal",
+      "candidate": "out",
+      "parent_first": true,
+      "candidate_first": false,
+      "parent_release": {
+        "speed": 3.3180277816122112,
+        "error_deg": 5.22598711033547,
+        "projected_y": 0.704154711589611,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 4.016307079871234,
+        "error_deg": 4.475898890866588,
+        "projected_y": 0.6025063110054978,
+        "on_target": true
+      }
+    },
+    {
+      "seed": 18477100,
+      "layout": 21,
+      "parent": "goal",
+      "candidate": "goal",
+      "parent_first": true,
+      "candidate_first": true,
+      "parent_release": {
+        "speed": 3.625617306903379,
+        "error_deg": 1.739555364960967,
+        "projected_y": -0.18218134577200173,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 6.140552543813701,
+        "error_deg": 0.9327399552319443,
+        "projected_y": 0.09660207951373256,
+        "on_target": true
+      }
+    },
+    {
+      "seed": 18477200,
+      "layout": 22,
+      "parent": "out",
+      "candidate": "fall",
+      "parent_first": false,
+      "candidate_first": false,
+      "parent_release": {
+        "speed": 1.8836573559589769,
+        "error_deg": 18.978829320757004,
+        "projected_y": -2.703382910414197,
+        "on_target": false
+      },
+      "candidate_release": {
+        "speed": 2.153105690765213,
+        "error_deg": 11.445565444025805,
+        "projected_y": -1.5985397999880526,
+        "on_target": false
+      }
+    },
+    {
+      "seed": 18477301,
+      "layout": 23,
+      "parent": "goal",
+      "candidate": "goal",
+      "parent_first": true,
+      "candidate_first": true,
+      "parent_release": {
+        "speed": 2.762725499523222,
+        "error_deg": 0.9511013118420742,
+        "projected_y": 0.09626400776082944,
+        "on_target": true
+      },
+      "candidate_release": {
+        "speed": 2.6863647896824774,
+        "error_deg": 3.9120085599290855,
+        "projected_y": -0.409127627390783,
+        "on_target": true
+      }
+    }
+  ]
+}

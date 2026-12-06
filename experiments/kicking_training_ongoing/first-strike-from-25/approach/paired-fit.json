@@ -1,0 +1,68 @@
+{
+  "source": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79",
+  "matched_rescues": [
+    {
+      "seed": 18200000,
+      "range": 0.4,
+      "side": 0,
+      "median_swing_foot_mismatch_m": 0.03681883304463703,
+      "target_rms": 0.027179776946552835
+    },
+    {
+      "seed": 18200201,
+      "range": 0.4,
+      "side": 1,
+      "median_swing_foot_mismatch_m": 0.0028683974743186486,
+      "target_rms": 0.0021624322184666147
+    },
+    {
+      "seed": 18200400,
+      "range": 0.4,
+      "side": 1,
+      "median_swing_foot_mismatch_m": 0.07230632911437467,
+      "target_rms": 0.019924802927075484
+    },
+    {
+      "seed": 18200503,
+      "range": 0.4,
+      "side": 1,
+      "median_swing_foot_mismatch_m": 0.017010021146611008,
+      "target_rms": 0.018718896662471805
+    },
+    {
+      "seed": 18201301,
+      "range": 1.5,
+      "side": 1,
+      "median_swing_foot_mismatch_m": 0.04132062038472848,
+      "target_rms": 0.01973515023894397
+    },
+    {
+      "seed": 18202900,
+      "range": 0.4,
+      "side": 1,
+      "median_swing_foot_mismatch_m": 0.03673347511642265,
+      "target_rms": 0.021144968522083703
+    },
+    {
+      "seed": 18203200,
+      "range": 1.5,
+      "side": 1,
+      "median_swing_foot_mismatch_m": 0.07809326436173228,
+      "target_rms": 0.02031731838365869
+    }
+  ],
+  "protected_space_rank": 31,
+  "protected_space_energy": 0.9971173364109172,
+  "models": {
+    "paired-placement": {
+      "sha256": "b35b4169cf54aec718dbcc9c588b44352f4feba1f521b882b5642bbad1d6934f",
+      "protected_close_action_rms": 0.005941899684253031,
+      "active_action_rms": 0.01745227162172853
+    },
+    "paired-line": {
+      "sha256": "f2555a503cf64db0dd93475598788c42e1173bdf77ee5f925e26225eda2f70f9",
+      "protected_close_action_rms": 0.007669606429971493,
+      "active_action_rms": 0.02321327251813515
+    }
+  }
+}

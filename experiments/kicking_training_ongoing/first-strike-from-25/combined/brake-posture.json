@@ -1,0 +1,32 @@
+{
+  "parent": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79",
+  "sources": [
+    {
+      "path": "balance/reused.pt",
+      "sha256": "1a7e9422a0a9fd3e526ca679303f77bd0ddce2d6221352af88612a9e2d9773f0",
+      "gain": 1.0,
+      "changes": {
+        "encoder.4.weight": [
+          128,
+          0
+        ]
+      }
+    },
+    {
+      "path": "arms/posture-full.pt",
+      "sha256": "313ef7cc345412193246722ddb143dc7401afd30cbfbee3271d72d5d3724e4a9",
+      "gain": 1.0,
+      "changes": {
+        "decoder.6.weight": [
+          1024,
+          0
+        ],
+        "decoder.6.bias": [
+          8,
+          0
+        ]
+      }
+    }
+  ],
+  "sha256": "33540c63d3b415c1035dfad6d7a40ede62924cb1efbb1b23163fe804e8c9575e"
+}

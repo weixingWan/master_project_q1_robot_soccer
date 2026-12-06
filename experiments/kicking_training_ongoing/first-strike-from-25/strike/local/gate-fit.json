@@ -1,0 +1,719 @@
+{
+  "episodes": 96,
+  "wide_starts": [
+    18200700,
+    18350000,
+    18350201,
+    18350600,
+    18350800,
+    18351400,
+    18351801,
+    18352400,
+    18352600
+  ],
+  "grouped_cue": {
+    "actual_positive_frames": 75,
+    "mean_peak_score": -0.08693271399030866,
+    "held_peak_detection": 0.41333333333333333,
+    "control_peak_false_rate": 0.10172143974960876,
+    "all_control_false_rate": 0.010628985869701138
+  },
+  "distilled": {
+    "actual_positive_frames": 75,
+    "mean_peak_score": -0.2622199058532715,
+    "held_peak_detection": 0.30666666666666664,
+    "control_peak_false_rate": 0.0594679186228482,
+    "all_control_false_rate": 0.0067525321995748405
+  },
+  "teacher_margin": {
+    "min": -2.387,
+    "median": 0.116,
+    "max": 1.863
+  },
+  "student_margin": {
+    "min": -2.828,
+    "median": -0.262,
+    "max": 0.999
+  },
+  "compression_rms": 0.0010424022329971194,
+  "compression_max": 0.017378151416778564,
+  "reserved": [
+    113,
+    119
+  ],
+  "source": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79",
+  "sources": [
+    {
+      "seed": 18350000,
+      "layout": 6,
+      "error": -18.83951720993555,
+      "wide": true,
+      "causal_source": "strike/runs/local-train/parent/18350000.npz"
+    },
+    {
+      "seed": 18350102,
+      "layout": 10,
+      "error": 2.1118655579999315,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18350102.npz"
+    },
+    {
+      "seed": 18350201,
+      "layout": 7,
+      "error": -14.990095572079952,
+      "wide": true,
+      "causal_source": "strike/runs/local-train/parent/18350201.npz"
+    },
+    {
+      "seed": 18350300,
+      "layout": 20,
+      "error": -18.55528659390351,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18350300.npz"
+    },
+    {
+      "seed": 18350400,
+      "layout": 6,
+      "error": null,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18350400.npz"
+    },
+    {
+      "seed": 18350500,
+      "layout": 14,
+      "error": 1.886018260145129,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18350500.npz"
+    },
+    {
+      "seed": 18350600,
+      "layout": 7,
+      "error": -36.17793902016036,
+      "wide": true,
+      "causal_source": "strike/runs/local-train/parent/18350600.npz"
+    },
+    {
+      "seed": 18350703,
+      "layout": 11,
+      "error": 15.713026663752933,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18350703.npz"
+    },
+    {
+      "seed": 18350800,
+      "layout": 6,
+      "error": -6.695973529307696,
+      "wide": true,
+      "causal_source": "strike/runs/local-train/parent/18350800.npz"
+    },
+    {
+      "seed": 18350900,
+      "layout": 19,
+      "error": 0.08295899673627431,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18350900.npz"
+    },
+    {
+      "seed": 18351001,
+      "layout": 7,
+      "error": null,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18351001.npz"
+    },
+    {
+      "seed": 18351100,
+      "layout": 13,
+      "error": 4.869099172966585,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18351100.npz"
+    },
+    {
+      "seed": 18351200,
+      "layout": 6,
+      "error": -2.9516929959344975,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18351200.npz"
+    },
+    {
+      "seed": 18351300,
+      "layout": 10,
+      "error": 8.31172206153434,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18351300.npz"
+    },
+    {
+      "seed": 18351400,
+      "layout": 7,
+      "error": -29.774874266082982,
+      "wide": true,
+      "causal_source": "strike/runs/local-train/parent/18351400.npz"
+    },
+    {
+      "seed": 18351500,
+      "layout": 22,
+      "error": 8.370301954703129,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18351500.npz"
+    },
+    {
+      "seed": 18351601,
+      "layout": 6,
+      "error": -0.032754105712988243,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18351601.npz"
+    },
+    {
+      "seed": 18351700,
+      "layout": 16,
+      "error": -3.4347755174983425,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18351700.npz"
+    },
+    {
+      "seed": 18351801,
+      "layout": 7,
+      "error": -35.29887026344156,
+      "wide": true,
+      "causal_source": "strike/runs/local-train/parent/18351801.npz"
+    },
+    {
+      "seed": 18351901,
+      "layout": 8,
+      "error": 11.027143510305288,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18351901.npz"
+    },
+    {
+      "seed": 18352000,
+      "layout": 6,
+      "error": 3.539715950905874,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18352000.npz"
+    },
+    {
+      "seed": 18352100,
+      "layout": 3,
+      "error": -0.312300674922934,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18352100.npz"
+    },
+    {
+      "seed": 18352200,
+      "layout": 7,
+      "error": -8.69883859815036,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18352200.npz"
+    },
+    {
+      "seed": 18352300,
+      "layout": 4,
+      "error": null,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18352300.npz"
+    },
+    {
+      "seed": 18352400,
+      "layout": 6,
+      "error": -18.851094917675574,
+      "wide": true,
+      "causal_source": "strike/runs/local-train/parent/18352400.npz"
+    },
+    {
+      "seed": 18352501,
+      "layout": 21,
+      "error": 1.310232455481617,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18352501.npz"
+    },
+    {
+      "seed": 18352600,
+      "layout": 7,
+      "error": -37.92798539244119,
+      "wide": true,
+      "causal_source": "strike/runs/local-train/parent/18352600.npz"
+    },
+    {
+      "seed": 18352700,
+      "layout": 18,
+      "error": 3.4344940159502952,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18352700.npz"
+    },
+    {
+      "seed": 18352800,
+      "layout": 6,
+      "error": -13.450899293662687,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18352800.npz"
+    },
+    {
+      "seed": 18352900,
+      "layout": 11,
+      "error": 0.003135896569305372,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18352900.npz"
+    },
+    {
+      "seed": 18353002,
+      "layout": 7,
+      "error": 1.569007524884883,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18353002.npz"
+    },
+    {
+      "seed": 18353100,
+      "layout": 15,
+      "error": 8.677856917969526,
+      "wide": false,
+      "causal_source": "strike/runs/local-train/parent/18353100.npz"
+    },
+    {
+      "seed": 18300001,
+      "layout": 10,
+      "error": 5.664127782913561,
+      "wide": false,
+      "causal_source": "strike/runs/mini/parent/18300001.npz"
+    },
+    {
+      "seed": 18300100,
+      "layout": 11,
+      "error": 23.26445886997434,
+      "wide": false,
+      "causal_source": "strike/runs/mini/parent/18300100.npz"
+    },
+    {
+      "seed": 18300200,
+      "layout": 6,
+      "error": 0.3955281810174444,
+      "wide": false,
+      "causal_source": "strike/runs/mini/parent/18300200.npz"
+    },
+    {
+      "seed": 18300300,
+      "layout": 13,
+      "error": -1.5646022846376402,
+      "wide": false,
+      "causal_source": "strike/runs/mini/parent/18300300.npz"
+    },
+    {
+      "seed": 18300400,
+      "layout": 23,
+      "error": 5.450155227169752,
+      "wide": false,
+      "causal_source": "strike/runs/mini/parent/18300400.npz"
+    },
+    {
+      "seed": 18300500,
+      "layout": 0,
+      "error": -8.541821363092177,
+      "wide": false,
+      "causal_source": "strike/runs/mini/parent/18300500.npz"
+    },
+    {
+      "seed": 18300600,
+      "layout": 22,
+      "error": -1.1484628770480578,
+      "wide": false,
+      "causal_source": "strike/runs/mini/parent/18300600.npz"
+    },
+    {
+      "seed": 18300700,
+      "layout": 8,
+      "error": 8.865379300973686,
+      "wide": false,
+      "causal_source": "strike/runs/mini/parent/18300700.npz"
+    },
+    {
+      "seed": 18300800,
+      "layout": 2,
+      "error": 7.439385104312756,
+      "wide": false,
+      "causal_source": "strike/runs/mini/parent/18300800.npz"
+    },
+    {
+      "seed": 18300903,
+      "layout": 17,
+      "error": 9.896425851518538,
+      "wide": false,
+      "causal_source": "strike/runs/mini/parent/18300903.npz"
+    },
+    {
+      "seed": 18301001,
+      "layout": 5,
+      "error": null,
+      "wide": false,
+      "causal_source": "strike/runs/mini/parent/18301001.npz"
+    },
+    {
+      "seed": 18301101,
+      "layout": 20,
+      "error": 3.1030469319240668,
+      "wide": false,
+      "causal_source": "strike/runs/mini/parent/18301101.npz"
+    },
+    {
+      "seed": 18310001,
+      "layout": 1,
+      "error": null,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18310001.npz"
+    },
+    {
+      "seed": 18310100,
+      "layout": 3,
+      "error": -6.45480658818298,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18310100.npz"
+    },
+    {
+      "seed": 18310200,
+      "layout": 4,
+      "error": null,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18310200.npz"
+    },
+    {
+      "seed": 18310300,
+      "layout": 7,
+      "error": null,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18310300.npz"
+    },
+    {
+      "seed": 18310400,
+      "layout": 9,
+      "error": 13.543549445395302,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18310400.npz"
+    },
+    {
+      "seed": 18310500,
+      "layout": 12,
+      "error": 1.2506179984008061,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18310500.npz"
+    },
+    {
+      "seed": 18310600,
+      "layout": 14,
+      "error": 3.570844203207858,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18310600.npz"
+    },
+    {
+      "seed": 18310700,
+      "layout": 15,
+      "error": 9.734382438545655,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18310700.npz"
+    },
+    {
+      "seed": 18310800,
+      "layout": 16,
+      "error": 15.471307293052156,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18310800.npz"
+    },
+    {
+      "seed": 18310900,
+      "layout": 18,
+      "error": -0.8111950627248264,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18310900.npz"
+    },
+    {
+      "seed": 18311000,
+      "layout": 19,
+      "error": 10.719132646217158,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18311000.npz"
+    },
+    {
+      "seed": 18311100,
+      "layout": 21,
+      "error": 0.3664290122730963,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18311100.npz"
+    },
+    {
+      "seed": 18311202,
+      "layout": 10,
+      "error": 17.7621334933899,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18311202.npz"
+    },
+    {
+      "seed": 18311300,
+      "layout": 11,
+      "error": 5.560350494091922,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18311300.npz"
+    },
+    {
+      "seed": 18311401,
+      "layout": 22,
+      "error": 5.907667393201851,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18311401.npz"
+    },
+    {
+      "seed": 18311500,
+      "layout": 23,
+      "error": 8.658967132249188,
+      "wide": false,
+      "causal_source": "strike/runs/other/parent/18311500.npz"
+    },
+    {
+      "seed": 18200000,
+      "layout": 0,
+      "error": -0.8113953930665949,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18200000.npz"
+    },
+    {
+      "seed": 18200102,
+      "layout": 1,
+      "error": -1.6132044742981135,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18200102.npz"
+    },
+    {
+      "seed": 18200201,
+      "layout": 2,
+      "error": 7.974929155467883,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18200201.npz"
+    },
+    {
+      "seed": 18200300,
+      "layout": 3,
+      "error": 6.063425429813311,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18200300.npz"
+    },
+    {
+      "seed": 18200400,
+      "layout": 4,
+      "error": null,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18200400.npz"
+    },
+    {
+      "seed": 18200503,
+      "layout": 5,
+      "error": 34.919776628293015,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18200503.npz"
+    },
+    {
+      "seed": 18200601,
+      "layout": 6,
+      "error": -5.525364506902803,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18200601.npz"
+    },
+    {
+      "seed": 18200700,
+      "layout": 7,
+      "error": -44.584454571641636,
+      "wide": true,
+      "causal_source": "approach/runs/fit/incumbent/18200700.npz"
+    },
+    {
+      "seed": 18200800,
+      "layout": 8,
+      "error": 15.74105651812027,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18200800.npz"
+    },
+    {
+      "seed": 18200900,
+      "layout": 9,
+      "error": 4.621250053659585,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18200900.npz"
+    },
+    {
+      "seed": 18201000,
+      "layout": 10,
+      "error": 4.612562301043266,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18201000.npz"
+    },
+    {
+      "seed": 18201100,
+      "layout": 11,
+      "error": null,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18201100.npz"
+    },
+    {
+      "seed": 18201200,
+      "layout": 12,
+      "error": null,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18201200.npz"
+    },
+    {
+      "seed": 18201301,
+      "layout": 13,
+      "error": 22.058559486996966,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18201301.npz"
+    },
+    {
+      "seed": 18201400,
+      "layout": 14,
+      "error": 6.201753556541005,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18201400.npz"
+    },
+    {
+      "seed": 18201500,
+      "layout": 15,
+      "error": 7.7176637398616466,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18201500.npz"
+    },
+    {
+      "seed": 18201601,
+      "layout": 16,
+      "error": -2.3028143994858556,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18201601.npz"
+    },
+    {
+      "seed": 18201701,
+      "layout": 17,
+      "error": 3.5512264925250365,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18201701.npz"
+    },
+    {
+      "seed": 18201800,
+      "layout": 18,
+      "error": 13.512084713990998,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18201800.npz"
+    },
+    {
+      "seed": 18201901,
+      "layout": 19,
+      "error": 0.2110580274760882,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18201901.npz"
+    },
+    {
+      "seed": 18202002,
+      "layout": 20,
+      "error": -7.315773632348909,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18202002.npz"
+    },
+    {
+      "seed": 18202100,
+      "layout": 21,
+      "error": 0.7549434796991085,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18202100.npz"
+    },
+    {
+      "seed": 18202200,
+      "layout": 22,
+      "error": 10.027976866768533,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18202200.npz"
+    },
+    {
+      "seed": 18202300,
+      "layout": 23,
+      "error": null,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18202300.npz"
+    },
+    {
+      "seed": 18202400,
+      "layout": 0,
+      "error": -1.7239264597897996,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18202400.npz"
+    },
+    {
+      "seed": 18202502,
+      "layout": 1,
+      "error": null,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18202502.npz"
+    },
+    {
+      "seed": 18202601,
+      "layout": 2,
+      "error": 5.4591755131857695,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18202601.npz"
+    },
+    {
+      "seed": 18202700,
+      "layout": 3,
+      "error": 4.203294631941945,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18202700.npz"
+    },
+    {
+      "seed": 18202801,
+      "layout": 4,
+      "error": null,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18202801.npz"
+    },
+    {
+      "seed": 18202900,
+      "layout": 5,
+      "error": null,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18202900.npz"
+    },
+    {
+      "seed": 18203000,
+      "layout": 12,
+      "error": -2.1298358219897557,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18203000.npz"
+    },
+    {
+      "seed": 18203101,
+      "layout": 13,
+      "error": -4.76620496430597,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18203101.npz"
+    },
+    {
+      "seed": 18203200,
+      "layout": 14,
+      "error": 5.535279040542118,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18203200.npz"
+    },
+    {
+      "seed": 18203300,
+      "layout": 15,
+      "error": 2.701833136829968,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18203300.npz"
+    },
+    {
+      "seed": 18203400,
+      "layout": 16,
+      "error": 0.926893855457129,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18203400.npz"
+    },
+    {
+      "seed": 18203500,
+      "layout": 17,
+      "error": 13.279983210664822,
+      "wide": false,
+      "causal_source": "approach/runs/fit/incumbent/18203500.npz"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "winner": "targeted",
+  "sha256": "8c0090dc88dbd08b30976466df5de8e77f7f9cfb06104018d9ccbe829fbc905e",
+  "screen": {
+    "targeted": {
+      "n": 16,
+      "goals": 9,
+      "first": 8,
+      "falls": 4,
+      "target": 4,
+      "target_out": 2,
+      "target_error": -11.771838397647768,
+      "control": 5
+    },
+    "targeted-tight": {
+      "n": 16,
+      "goals": 7,
+      "first": 7,
+      "falls": 3,
+      "target": 2,
+      "target_out": 4,
+      "target_error": -4.443659606139689,
+      "control": 5
+    }
+  },
+  "short_parent": {
+    "n": 16,
+    "goals": 6,
+    "first": 6,
+    "falls": 2,
+    "target": 1,
+    "target_out": 5,
+    "target_error": -16.91480639100775,
+    "control": 5
+  }
+}

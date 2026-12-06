@@ -1,0 +1,56 @@
+{
+  "parent": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79",
+  "original_reference_training_starts": 152,
+  "new_training_rollouts": 95,
+  "rescue_trajectories": 31,
+  "distinct_source_checkpoints": 11,
+  "held_seeds": 51,
+  "frames": 15293,
+  "uncorrected_held_error": [
+    0.9189391732215881,
+    0.0,
+    0.0
+  ],
+  "candidates": {
+    "ridge-soft": {
+      "sha256": "e45e6be6126894c4b4594ff2f628a55fd25a80943b87ee7124ab37c0a4a93a28",
+      "fit": "ridge-300.0",
+      "gain": 0.5,
+      "held_error": [
+        0.8754547238349915,
+        0.11207255721092224,
+        0.08834735304117203
+      ]
+    },
+    "ridge-full": {
+      "sha256": "220415883be514cc061aeb810cb9e549f0d76a408e01edb1a69ddec039e9e708",
+      "fit": "ridge-300.0",
+      "gain": 1.0,
+      "held_error": [
+        0.8754547238349915,
+        0.11207255721092224,
+        0.08834735304117203
+      ]
+    },
+    "nonlinear-soft": {
+      "sha256": "e47dba6efcf5c0d7eb031708a5392bdbb359c3a284bc83bf91c9cdb72661c578",
+      "fit": "nonlinear-192",
+      "gain": 0.5,
+      "held_error": [
+        0.8796234130859375,
+        0.16062206029891968,
+        0.13578227162361145
+      ]
+    },
+    "nonlinear-full": {
+      "sha256": "0961eb55736d0be894c91c231be4354fbc9f7e565c6afbadf3e293b3705f1466",
+      "fit": "nonlinear-192",
+      "gain": 1.0,
+      "held_error": [
+        0.8796234130859375,
+        0.16062206029891968,
+        0.13578227162361145
+      ]
+    }
+  }
+}

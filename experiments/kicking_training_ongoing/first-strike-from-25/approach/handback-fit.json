@@ -1,0 +1,79 @@
+{
+  "parent": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79",
+  "search_ports": [
+    113,
+    23
+  ],
+  "duplicate_clock": [
+    189,
+    793
+  ],
+  "effect_seeds": [
+    18200400,
+    18200503,
+    18202900
+  ],
+  "held_effect_seed": 18202900,
+  "trained_on_native_rescues": 7,
+  "fit_epoch": 780,
+  "holdout_gate_rmse": [
+    0.07816583663225174,
+    0.05756821483373642,
+    0.002094079041853547
+  ],
+  "legal_features": "projected gravity, yaw rate, measured leg/waist position and velocity, delivered visibility counts",
+  "models": {
+    "handback-gentle": {
+      "sha256": "ac74c3b796c42fc76463b8d23b30b44d6f8a2caf2efe12e934146049a06a41fb",
+      "gain": 0.65,
+      "observed": {
+        "matched_blind": {
+          "n": 29,
+          "source": 0.1756056547164917,
+          "new": 0.10980519652366638
+        },
+        "early_search": {
+          "n": 57,
+          "source": 0.7223668098449707,
+          "new": 0.7214290499687195
+        },
+        "close_right_control": {
+          "n": 188,
+          "source": 0.363398015499115,
+          "new": 0.3492646813392639
+        },
+        "far_right_control": {
+          "n": 26,
+          "source": 0.10697278380393982,
+          "new": 0.10481280833482742
+        }
+      }
+    },
+    "handback-full": {
+      "sha256": "b45eb98e77ffaada7aa5541a63082f8090eabee707ebc73aa9cb981625690e6e",
+      "gain": 1.25,
+      "observed": {
+        "matched_blind": {
+          "n": 29,
+          "source": 0.1756056547164917,
+          "new": 0.0848720595240593
+        },
+        "early_search": {
+          "n": 57,
+          "source": 0.7223668098449707,
+          "new": 0.7205610275268555
+        },
+        "close_right_control": {
+          "n": 188,
+          "source": 0.363398015499115,
+          "new": 0.33732369542121887
+        },
+        "far_right_control": {
+          "n": 26,
+          "source": 0.10697278380393982,
+          "new": 0.10333407670259476
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "held_trajectories": 54,
+  "active_frames": 451,
+  "raw": 0.39940589666366577,
+  "registered": 0.1611446589231491,
+  "standard_hidden_readout": 0.17980259257301462,
+  "held_off_displacement": 0.03455471328602408,
+  "transport_rank": 2
+}

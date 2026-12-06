@@ -1,0 +1,608 @@
+{
+  "frozen": "81ea414008e075fc1f38de693defa4a3b351a7ff21e39bfae313288bc77d6c4f",
+  "official": {
+    "original": {
+      "goals": 25,
+      "falls": 4,
+      "score": 10.40625,
+      "first": 23,
+      "first030": 25,
+      "post_falls": 4
+    },
+    "starting": {
+      "goals": 25,
+      "falls": 4,
+      "score": 10.21875,
+      "first": 25,
+      "first030": 25,
+      "post_falls": 2
+    },
+    "challenger": {
+      "goals": 28,
+      "falls": 1,
+      "score": 11.15625,
+      "first": 23,
+      "first030": 28,
+      "post_falls": 1
+    },
+    "paired_vs_starting": {
+      "gained": 6,
+      "lost": 3
+    }
+  },
+  "panels": {
+    "mixed-a": {
+      "original": {
+        "n": 40,
+        "goals": 16,
+        "first": 16,
+        "first030": 16,
+        "contact": 34,
+        "falls": 8,
+        "post_falls": 8,
+        "sighted": 31,
+        "on_target": 21,
+        "angle_median": 6.029340507738303,
+        "score": 7.625,
+        "miss_outcomes": {
+          "out": 8,
+          "fall": 8,
+          "evaluation_horizon": 8
+        },
+        "miss_no_touch": 6
+      },
+      "starting": {
+        "n": 40,
+        "goals": 24,
+        "first": 22,
+        "first030": 23,
+        "contact": 37,
+        "falls": 3,
+        "post_falls": 3,
+        "sighted": 34,
+        "on_target": 28,
+        "angle_median": 5.788944876221823,
+        "score": 10.15625,
+        "miss_outcomes": {
+          "out": 10,
+          "fall": 3,
+          "evaluation_horizon": 3
+        },
+        "miss_no_touch": 3
+      },
+      "challenger": {
+        "n": 40,
+        "goals": 22,
+        "first": 22,
+        "first030": 22,
+        "contact": 36,
+        "falls": 5,
+        "post_falls": 4,
+        "sighted": 35,
+        "on_target": 27,
+        "angle_median": 5.958111050276865,
+        "score": 9.53125,
+        "miss_outcomes": {
+          "out": 10,
+          "fall": 5,
+          "evaluation_horizon": 3
+        },
+        "miss_no_touch": 4
+      },
+      "paired_vs_starting": {
+        "gained": 3,
+        "lost": 5
+      }
+    },
+    "mixed-b": {
+      "original": {
+        "n": 40,
+        "goals": 18,
+        "first": 17,
+        "first030": 18,
+        "contact": 35,
+        "falls": 6,
+        "post_falls": 5,
+        "sighted": 32,
+        "on_target": 22,
+        "angle_median": 7.651912905907165,
+        "score": 8.25,
+        "miss_outcomes": {
+          "fall": 6,
+          "evaluation_horizon": 6,
+          "out": 10
+        },
+        "miss_no_touch": 5
+      },
+      "starting": {
+        "n": 40,
+        "goals": 22,
+        "first": 21,
+        "first030": 22,
+        "contact": 36,
+        "falls": 3,
+        "post_falls": 3,
+        "sighted": 37,
+        "on_target": 26,
+        "angle_median": 6.133790052741969,
+        "score": 9.5625,
+        "miss_outcomes": {
+          "evaluation_horizon": 4,
+          "fall": 3,
+          "out": 11
+        },
+        "miss_no_touch": 4
+      },
+      "challenger": {
+        "n": 40,
+        "goals": 19,
+        "first": 19,
+        "first030": 19,
+        "contact": 33,
+        "falls": 7,
+        "post_falls": 6,
+        "sighted": 36,
+        "on_target": 25,
+        "angle_median": 5.751677835010393,
+        "score": 8.34375,
+        "miss_outcomes": {
+          "fall": 7,
+          "evaluation_horizon": 8,
+          "out": 6
+        },
+        "miss_no_touch": 7
+      },
+      "paired_vs_starting": {
+        "gained": 4,
+        "lost": 7
+      }
+    }
+  },
+  "pooled": {
+    "all": {
+      "original": {
+        "n": 80,
+        "goals": 34,
+        "first": 33,
+        "first030": 34,
+        "contact": 69,
+        "falls": 14,
+        "post_falls": 13,
+        "sighted": 63,
+        "on_target": 43,
+        "angle_median": 6.6680739950751695,
+        "score": 7.9375,
+        "miss_outcomes": {
+          "out": 18,
+          "fall": 14,
+          "evaluation_horizon": 14
+        },
+        "miss_no_touch": 11
+      },
+      "starting": {
+        "n": 80,
+        "goals": 46,
+        "first": 43,
+        "first030": 45,
+        "contact": 73,
+        "falls": 6,
+        "post_falls": 6,
+        "sighted": 71,
+        "on_target": 54,
+        "angle_median": 5.8818330009701985,
+        "score": 9.859375,
+        "miss_outcomes": {
+          "out": 21,
+          "fall": 6,
+          "evaluation_horizon": 7
+        },
+        "miss_no_touch": 7
+      },
+      "challenger": {
+        "n": 80,
+        "goals": 41,
+        "first": 41,
+        "first030": 41,
+        "contact": 69,
+        "falls": 12,
+        "post_falls": 10,
+        "sighted": 71,
+        "on_target": 52,
+        "angle_median": 5.854894442643629,
+        "score": 8.9375,
+        "miss_outcomes": {
+          "out": 16,
+          "fall": 12,
+          "evaluation_horizon": 11
+        },
+        "miss_no_touch": 11
+      },
+      "paired_vs_starting": {
+        "gained": 7,
+        "lost": 12
+      }
+    },
+    "point-eight-plus-sixty": {
+      "original": {
+        "n": 8,
+        "goals": 0,
+        "first": 0,
+        "first030": 0,
+        "contact": 3,
+        "falls": 0,
+        "post_falls": 0,
+        "sighted": 0,
+        "on_target": 0,
+        "angle_median": 28.97390013727732,
+        "score": 1.25,
+        "miss_outcomes": {
+          "evaluation_horizon": 7,
+          "out": 1
+        },
+        "miss_no_touch": 5
+      },
+      "starting": {
+        "n": 8,
+        "goals": 6,
+        "first": 6,
+        "first030": 6,
+        "contact": 8,
+        "falls": 0,
+        "post_falls": 0,
+        "sighted": 8,
+        "on_target": 6,
+        "angle_median": 6.550837779740053,
+        "score": 12.1875,
+        "miss_outcomes": {
+          "out": 2
+        },
+        "miss_no_touch": 0
+      },
+      "challenger": {
+        "n": 8,
+        "goals": 5,
+        "first": 5,
+        "first030": 5,
+        "contact": 8,
+        "falls": 1,
+        "post_falls": 1,
+        "sighted": 8,
+        "on_target": 6,
+        "angle_median": 8.087431918081112,
+        "score": 10.78125,
+        "miss_outcomes": {
+          "out": 2,
+          "fall": 1
+        },
+        "miss_no_touch": 0
+      },
+      "paired_vs_starting": {
+        "gained": 1,
+        "lost": 2
+      }
+    },
+    "all-point-eight": {
+      "original": {
+        "n": 24,
+        "goals": 8,
+        "first": 7,
+        "first030": 8,
+        "contact": 19,
+        "falls": 0,
+        "post_falls": 0,
+        "sighted": 16,
+        "on_target": 6,
+        "angle_median": 15.805971152154001,
+        "score": 6.614583333333333,
+        "miss_outcomes": {
+          "out": 7,
+          "evaluation_horizon": 9
+        },
+        "miss_no_touch": 5
+      },
+      "starting": {
+        "n": 24,
+        "goals": 17,
+        "first": 17,
+        "first030": 17,
+        "contact": 24,
+        "falls": 0,
+        "post_falls": 0,
+        "sighted": 24,
+        "on_target": 18,
+        "angle_median": 6.026510192693172,
+        "score": 11.71875,
+        "miss_outcomes": {
+          "out": 7
+        },
+        "miss_no_touch": 0
+      },
+      "challenger": {
+        "n": 24,
+        "goals": 15,
+        "first": 15,
+        "first030": 15,
+        "contact": 23,
+        "falls": 2,
+        "post_falls": 1,
+        "sighted": 24,
+        "on_target": 17,
+        "angle_median": 6.9785721484084755,
+        "score": 10.625,
+        "miss_outcomes": {
+          "out": 7,
+          "fall": 2
+        },
+        "miss_no_touch": 1
+      },
+      "paired_vs_starting": {
+        "gained": 2,
+        "lost": 4
+      }
+    },
+    "0.4m": {
+      "original": {
+        "n": 24,
+        "goals": 12,
+        "first": 12,
+        "first030": 12,
+        "contact": 19,
+        "falls": 3,
+        "post_falls": 2,
+        "sighted": 15,
+        "on_target": 15,
+        "angle_median": 6.480448384808767,
+        "score": 8.541666666666666,
+        "miss_outcomes": {
+          "out": 5,
+          "fall": 3,
+          "evaluation_horizon": 4
+        },
+        "miss_no_touch": 5
+      },
+      "starting": {
+        "n": 24,
+        "goals": 10,
+        "first": 10,
+        "first030": 10,
+        "contact": 17,
+        "falls": 3,
+        "post_falls": 3,
+        "sighted": 15,
+        "on_target": 12,
+        "angle_median": 6.10196890093002,
+        "score": 7.291666666666667,
+        "miss_outcomes": {
+          "out": 4,
+          "fall": 3,
+          "evaluation_horizon": 7
+        },
+        "miss_no_touch": 7
+      },
+      "challenger": {
+        "n": 24,
+        "goals": 9,
+        "first": 9,
+        "first030": 9,
+        "contact": 16,
+        "falls": 3,
+        "post_falls": 3,
+        "sighted": 15,
+        "on_target": 11,
+        "angle_median": 5.751677835010393,
+        "score": 6.71875,
+        "miss_outcomes": {
+          "out": 4,
+          "fall": 3,
+          "evaluation_horizon": 8
+        },
+        "miss_no_touch": 8
+      },
+      "paired_vs_starting": {
+        "gained": 0,
+        "lost": 1
+      }
+    },
+    "0.8m": {
+      "original": {
+        "n": 24,
+        "goals": 8,
+        "first": 7,
+        "first030": 8,
+        "contact": 19,
+        "falls": 0,
+        "post_falls": 0,
+        "sighted": 16,
+        "on_target": 6,
+        "angle_median": 15.805971152154001,
+        "score": 6.614583333333333,
+        "miss_outcomes": {
+          "out": 7,
+          "evaluation_horizon": 9
+        },
+        "miss_no_touch": 5
+      },
+      "starting": {
+        "n": 24,
+        "goals": 17,
+        "first": 17,
+        "first030": 17,
+        "contact": 24,
+        "falls": 0,
+        "post_falls": 0,
+        "sighted": 24,
+        "on_target": 18,
+        "angle_median": 6.026510192693172,
+        "score": 11.71875,
+        "miss_outcomes": {
+          "out": 7
+        },
+        "miss_no_touch": 0
+      },
+      "challenger": {
+        "n": 24,
+        "goals": 15,
+        "first": 15,
+        "first030": 15,
+        "contact": 23,
+        "falls": 2,
+        "post_falls": 1,
+        "sighted": 24,
+        "on_target": 17,
+        "angle_median": 6.9785721484084755,
+        "score": 10.625,
+        "miss_outcomes": {
+          "out": 7,
+          "fall": 2
+        },
+        "miss_no_touch": 1
+      },
+      "paired_vs_starting": {
+        "gained": 2,
+        "lost": 4
+      }
+    },
+    "1.5m": {
+      "original": {
+        "n": 20,
+        "goals": 9,
+        "first": 9,
+        "first030": 9,
+        "contact": 20,
+        "falls": 7,
+        "post_falls": 7,
+        "sighted": 20,
+        "on_target": 13,
+        "angle_median": 5.5438682545679825,
+        "score": 8.6875,
+        "miss_outcomes": {
+          "fall": 7,
+          "out": 4
+        },
+        "miss_no_touch": 0
+      },
+      "starting": {
+        "n": 20,
+        "goals": 13,
+        "first": 11,
+        "first030": 12,
+        "contact": 20,
+        "falls": 2,
+        "post_falls": 2,
+        "sighted": 20,
+        "on_target": 16,
+        "angle_median": 4.083582841750914,
+        "score": 11.0625,
+        "miss_outcomes": {
+          "out": 5,
+          "fall": 2
+        },
+        "miss_no_touch": 0
+      },
+      "challenger": {
+        "n": 20,
+        "goals": 10,
+        "first": 10,
+        "first030": 10,
+        "contact": 18,
+        "falls": 5,
+        "post_falls": 4,
+        "sighted": 20,
+        "on_target": 15,
+        "angle_median": 3.283874654619479,
+        "score": 8.8125,
+        "miss_outcomes": {
+          "out": 4,
+          "fall": 5,
+          "evaluation_horizon": 1
+        },
+        "miss_no_touch": 2
+      },
+      "paired_vs_starting": {
+        "gained": 2,
+        "lost": 5
+      }
+    },
+    "3m": {
+      "original": {
+        "n": 12,
+        "goals": 5,
+        "first": 5,
+        "first030": 5,
+        "contact": 11,
+        "falls": 4,
+        "post_falls": 4,
+        "sighted": 12,
+        "on_target": 9,
+        "angle_median": 7.473326803843246,
+        "score": 8.125,
+        "miss_outcomes": {
+          "out": 2,
+          "fall": 4,
+          "evaluation_horizon": 1
+        },
+        "miss_no_touch": 1
+      },
+      "starting": {
+        "n": 12,
+        "goals": 6,
+        "first": 5,
+        "first030": 6,
+        "contact": 12,
+        "falls": 1,
+        "post_falls": 1,
+        "sighted": 12,
+        "on_target": 8,
+        "angle_median": 8.989615152736476,
+        "score": 9.270833333333334,
+        "miss_outcomes": {
+          "out": 5,
+          "fall": 1
+        },
+        "miss_no_touch": 0
+      },
+      "challenger": {
+        "n": 12,
+        "goals": 7,
+        "first": 7,
+        "first030": 7,
+        "contact": 12,
+        "falls": 2,
+        "post_falls": 2,
+        "sighted": 12,
+        "on_target": 9,
+        "angle_median": 6.866198931279309,
+        "score": 10.208333333333334,
+        "miss_outcomes": {
+          "fall": 2,
+          "out": 1,
+          "evaluation_horizon": 2
+        },
+        "miss_no_touch": 0
+      },
+      "paired_vs_starting": {
+        "gained": 3,
+        "lost": 2
+      }
+    }
+  },
+  "recommend_for_submission": false,
+  "two_seconds_after_goal": {
+    "starting": {
+      "goals": 46,
+      "upright": 45,
+      "first_kick_goals": 43,
+      "upright_first": 42,
+      "common_scoring_starts": 34,
+      "common_upright": 33
+    },
+    "challenger": {
+      "goals": 41,
+      "upright": 41,
+      "first_kick_goals": 41,
+      "upright_first": 41,
+      "common_scoring_starts": 34,
+      "common_upright": 34
+    }
+  }
+}

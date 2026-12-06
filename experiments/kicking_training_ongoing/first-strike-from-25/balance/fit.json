@@ -1,0 +1,42 @@
+{
+  "mode": "brake",
+  "directions": {
+    "brake": [
+      [
+        16402000,
+        false
+      ],
+      [
+        18103000,
+        false
+      ]
+    ],
+    "bend": [
+      [
+        16402000,
+        false
+      ],
+      [
+        18103000,
+        false
+      ]
+    ]
+  },
+  "source_starts": 39,
+  "affected_starts": [
+    16402000,
+    18103000
+  ],
+  "samples": 3947,
+  "positive_frames": 98,
+  "reused_coefs": [
+    0.1469077467918396,
+    0.0
+  ],
+  "active_rmse": 0.008503375574946404,
+  "prefix_rms": 0.0036962248850613832,
+  "dropped": [
+    82,
+    98
+  ]
+}

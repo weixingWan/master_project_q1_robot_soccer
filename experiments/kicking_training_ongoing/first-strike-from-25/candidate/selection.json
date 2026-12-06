@@ -1,0 +1,117 @@
+{
+  "winner": "camera-history",
+  "sha256": "81ea414008e075fc1f38de693defa4a3b351a7ff21e39bfae313288bc77d6c4f",
+  "parent": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79",
+  "utc": "2026-12-06T06:37:04.905674+00:00",
+  "validation": {
+    "posture-full": {
+      "source": "arms/posture-full.pt",
+      "sha256": "313ef7cc345412193246722ddb143dc7401afd30cbfbee3271d72d5d3724e4a9",
+      "qualify": {
+        "n": 36,
+        "goals": 24,
+        "first": 24,
+        "first030": 24,
+        "contact": 32,
+        "falls": 4,
+        "post_falls": 4,
+        "sighted": 32,
+        "on_target": 25,
+        "angle_median": 6.3804097499849926,
+        "score": 10.729166666666666
+      },
+      "confirm": {
+        "n": 40,
+        "goals": 20,
+        "first": 20,
+        "first030": 20,
+        "contact": 36,
+        "falls": 3,
+        "post_falls": 2,
+        "sighted": 35,
+        "on_target": 27,
+        "angle_median": 5.344950282345351,
+        "score": 9.0
+      },
+      "combined": {
+        "n": 76,
+        "goals": 44,
+        "first": 44,
+        "post_falls": 6
+      }
+    },
+    "camera-history": {
+      "source": "vision/temporal/history-soft.pt",
+      "sha256": "81ea414008e075fc1f38de693defa4a3b351a7ff21e39bfae313288bc77d6c4f",
+      "qualify": {
+        "n": 36,
+        "goals": 24,
+        "first": 21,
+        "first030": 24,
+        "contact": 33,
+        "falls": 5,
+        "post_falls": 4,
+        "sighted": 32,
+        "on_target": 24,
+        "angle_median": 6.601108282792835,
+        "score": 10.868055555555555
+      },
+      "confirm": {
+        "n": 40,
+        "goals": 24,
+        "first": 21,
+        "first030": 24,
+        "contact": 35,
+        "falls": 6,
+        "post_falls": 3,
+        "sighted": 36,
+        "on_target": 28,
+        "angle_median": 5.539566459908163,
+        "score": 10.03125
+      },
+      "combined": {
+        "n": 76,
+        "goals": 48,
+        "first": 42,
+        "post_falls": 7
+      }
+    },
+    "reused": {
+      "source": "balance/reused.pt",
+      "sha256": "1a7e9422a0a9fd3e526ca679303f77bd0ddce2d6221352af88612a9e2d9773f0",
+      "qualify": {
+        "n": 36,
+        "goals": 23,
+        "first": 18,
+        "first030": 19,
+        "contact": 31,
+        "falls": 3,
+        "post_falls": 3,
+        "sighted": 31,
+        "on_target": 24,
+        "angle_median": 4.4284103221063145,
+        "score": 10.381944444444445
+      },
+      "confirm": {
+        "n": 40,
+        "goals": 18,
+        "first": 17,
+        "first030": 18,
+        "contact": 37,
+        "falls": 5,
+        "post_falls": 4,
+        "sighted": 34,
+        "on_target": 22,
+        "angle_median": 7.610143767543099,
+        "score": 8.4375
+      },
+      "combined": {
+        "n": 76,
+        "goals": 41,
+        "first": 35,
+        "post_falls": 7
+      }
+    }
+  },
+  "rule": "maximize pooled validation goals, then first-strike goals, then minimize falls after contact"
+}

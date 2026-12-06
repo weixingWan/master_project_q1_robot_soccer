@@ -1,0 +1,154 @@
+{
+  "parent": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79",
+  "source_actor": "2b241dd3ff69f98f2e6b8733b19ecb201786db20bb75f7dd2eae10357bd8918e",
+  "training_seeds": [
+    {
+      "seed": 18300001,
+      "layout": 10,
+      "goal_change": 0
+    },
+    {
+      "seed": 18300100,
+      "layout": 11,
+      "goal_change": 0
+    },
+    {
+      "seed": 18300200,
+      "layout": 6,
+      "goal_change": 0
+    },
+    {
+      "seed": 18300300,
+      "layout": 13,
+      "goal_change": 0
+    },
+    {
+      "seed": 18300400,
+      "layout": 23,
+      "goal_change": 0
+    },
+    {
+      "seed": 18300500,
+      "layout": 0,
+      "goal_change": 0
+    },
+    {
+      "seed": 18300600,
+      "layout": 22,
+      "goal_change": 0
+    },
+    {
+      "seed": 18300700,
+      "layout": 8,
+      "goal_change": 1
+    },
+    {
+      "seed": 18300800,
+      "layout": 2,
+      "goal_change": 0
+    },
+    {
+      "seed": 18300903,
+      "layout": 17,
+      "goal_change": -1
+    },
+    {
+      "seed": 18301001,
+      "layout": 5,
+      "goal_change": 0
+    },
+    {
+      "seed": 18301101,
+      "layout": 20,
+      "goal_change": 0
+    },
+    {
+      "seed": 18310001,
+      "layout": 1,
+      "goal_change": 0
+    },
+    {
+      "seed": 18310100,
+      "layout": 3,
+      "goal_change": 0
+    },
+    {
+      "seed": 18310200,
+      "layout": 4,
+      "goal_change": 0
+    },
+    {
+      "seed": 18310300,
+      "layout": 7,
+      "goal_change": 1
+    },
+    {
+      "seed": 18310400,
+      "layout": 9,
+      "goal_change": 1
+    },
+    {
+      "seed": 18310500,
+      "layout": 12,
+      "goal_change": 0
+    },
+    {
+      "seed": 18310600,
+      "layout": 14,
+      "goal_change": -1
+    },
+    {
+      "seed": 18310700,
+      "layout": 15,
+      "goal_change": -1
+    },
+    {
+      "seed": 18310800,
+      "layout": 16,
+      "goal_change": 1
+    },
+    {
+      "seed": 18310900,
+      "layout": 18,
+      "goal_change": 1
+    },
+    {
+      "seed": 18311000,
+      "layout": 19,
+      "goal_change": 1
+    },
+    {
+      "seed": 18311100,
+      "layout": 21,
+      "goal_change": 0
+    },
+    {
+      "seed": 18311202,
+      "layout": 10,
+      "goal_change": 0
+    },
+    {
+      "seed": 18311300,
+      "layout": 11,
+      "goal_change": -1
+    },
+    {
+      "seed": 18311401,
+      "layout": 22,
+      "goal_change": -1
+    },
+    {
+      "seed": 18311500,
+      "layout": 23,
+      "goal_change": 0
+    }
+  ],
+  "split_rms_before": 0.002615334047745663,
+  "split_rms_after": {
+    "40.0": 0.0027980779684430752,
+    "150.0": 0.0027694800387679124,
+    "600.0": 0.0027478965503634043
+  },
+  "alpha": 600.0,
+  "claim": "training-only return-conditioned distillation; four folds group complete seeds"
+}

@@ -1,0 +1,768 @@
+{
+  "new_episodes": 95,
+  "first_strike_rescues": 31,
+  "all_first_kick": true,
+  "split": "train",
+  "episodes": [
+    {
+      "seed": 18011700,
+      "category": "anchor",
+      "layout": 17,
+      "bytes": 975915,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18011700.npz"
+    },
+    {
+      "seed": 18010800,
+      "category": "anchor",
+      "layout": 8,
+      "bytes": 724604,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18010800.npz"
+    },
+    {
+      "seed": 18010300,
+      "category": "anchor",
+      "layout": 3,
+      "bytes": 621415,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18010300.npz"
+    },
+    {
+      "seed": 18012002,
+      "category": "anchor",
+      "layout": 20,
+      "bytes": 1261712,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18012002.npz"
+    },
+    {
+      "seed": 18010603,
+      "category": "rescue",
+      "layout": 6,
+      "bytes": 730996,
+      "source": "combined/brace-aim.pt",
+      "path": "goals/18010603.npz"
+    },
+    {
+      "seed": 18011501,
+      "category": "rescue",
+      "layout": 15,
+      "bytes": 998153,
+      "source": "combined/brace-aim.pt",
+      "path": "goals/18011501.npz"
+    },
+    {
+      "seed": 18010201,
+      "category": "anchor",
+      "layout": 2,
+      "bytes": 732201,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18010201.npz"
+    },
+    {
+      "seed": 18012700,
+      "category": "rescue",
+      "layout": 8,
+      "bytes": 983622,
+      "source": "arms/posture-full.pt",
+      "path": "goals/18012700.npz"
+    },
+    {
+      "seed": 18010002,
+      "category": "anchor",
+      "layout": 0,
+      "bytes": 1537632,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18010002.npz"
+    },
+    {
+      "seed": 18011802,
+      "category": "anchor",
+      "layout": 18,
+      "bytes": 1325535,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18011802.npz"
+    },
+    {
+      "seed": 18012800,
+      "category": "anchor",
+      "layout": 16,
+      "bytes": 1089887,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18012800.npz"
+    },
+    {
+      "seed": 18012901,
+      "category": "rescue",
+      "layout": 23,
+      "bytes": 1075264,
+      "source": "combined/brace-aim.pt",
+      "path": "goals/18012901.npz"
+    },
+    {
+      "seed": 18012200,
+      "category": "rescue",
+      "layout": 22,
+      "bytes": 1155930,
+      "source": "combined/inside-feedback.pt",
+      "path": "goals/18012200.npz"
+    },
+    {
+      "seed": 18012400,
+      "category": "anchor",
+      "layout": 10,
+      "bytes": 812290,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18012400.npz"
+    },
+    {
+      "seed": 18011600,
+      "category": "anchor",
+      "layout": 16,
+      "bytes": 1663473,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18011600.npz"
+    },
+    {
+      "seed": 18010900,
+      "category": "anchor",
+      "layout": 9,
+      "bytes": 725602,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18010900.npz"
+    },
+    {
+      "seed": 18011300,
+      "category": "anchor",
+      "layout": 13,
+      "bytes": 731183,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18011300.npz"
+    },
+    {
+      "seed": 18011403,
+      "category": "anchor",
+      "layout": 14,
+      "bytes": 820109,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18011403.npz"
+    },
+    {
+      "seed": 18011000,
+      "category": "anchor",
+      "layout": 10,
+      "bytes": 673469,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18011000.npz"
+    },
+    {
+      "seed": 18012600,
+      "category": "rescue",
+      "layout": 6,
+      "bytes": 804277,
+      "source": "arms/posture-full.pt",
+      "path": "goals/18012600.npz"
+    },
+    {
+      "seed": 18011200,
+      "category": "rescue",
+      "layout": 12,
+      "bytes": 893194,
+      "source": "arms/posture-full.pt",
+      "path": "goals/18011200.npz"
+    },
+    {
+      "seed": 18012100,
+      "category": "anchor",
+      "layout": 21,
+      "bytes": 1105191,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18012100.npz"
+    },
+    {
+      "seed": 18011901,
+      "category": "rescue",
+      "layout": 19,
+      "bytes": 1185113,
+      "source": "vision/strong.pt",
+      "path": "goals/18011901.npz"
+    },
+    {
+      "seed": 18010401,
+      "category": "rescue",
+      "layout": 4,
+      "bytes": 2805695,
+      "source": "combined/inside-feedback.pt",
+      "path": "goals/18010401.npz"
+    },
+    {
+      "seed": 18012300,
+      "category": "anchor",
+      "layout": 23,
+      "bytes": 1336213,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18012300.npz"
+    },
+    {
+      "seed": 18010100,
+      "category": "rescue",
+      "layout": 1,
+      "bytes": 1331110,
+      "source": "combined/brace-aim.pt",
+      "path": "goals/18010100.npz"
+    },
+    {
+      "seed": 18120500,
+      "category": "rescue",
+      "layout": 13,
+      "bytes": 916691,
+      "source": "balance/reused.pt",
+      "path": "goals/18120500.npz"
+    },
+    {
+      "seed": 18120700,
+      "category": "rescue",
+      "layout": 17,
+      "bytes": 1070167,
+      "source": "balance/pre-release-damp.pt",
+      "path": "goals/18120700.npz"
+    },
+    {
+      "seed": 18120600,
+      "category": "anchor",
+      "layout": 15,
+      "bytes": 890082,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18120600.npz"
+    },
+    {
+      "seed": 18120101,
+      "category": "rescue",
+      "layout": 14,
+      "bytes": 1208737,
+      "source": "balance/pre-release-damp.pt",
+      "path": "goals/18120101.npz"
+    },
+    {
+      "seed": 18120900,
+      "category": "rescue",
+      "layout": 6,
+      "bytes": 765149,
+      "source": "balance/reused.pt",
+      "path": "goals/18120900.npz"
+    },
+    {
+      "seed": 18120200,
+      "category": "anchor",
+      "layout": 10,
+      "bytes": 756664,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18120200.npz"
+    },
+    {
+      "seed": 18120000,
+      "category": "anchor",
+      "layout": 2,
+      "bytes": 564176,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18120000.npz"
+    },
+    {
+      "seed": 18121001,
+      "category": "anchor",
+      "layout": 18,
+      "bytes": 1187450,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18121001.npz"
+    },
+    {
+      "seed": 18121101,
+      "category": "anchor",
+      "layout": 22,
+      "bytes": 1286738,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18121101.npz"
+    },
+    {
+      "seed": 18131201,
+      "category": "anchor",
+      "layout": 12,
+      "bytes": 995596,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18131201.npz"
+    },
+    {
+      "seed": 18131301,
+      "category": "anchor",
+      "layout": 13,
+      "bytes": 851383,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18131301.npz"
+    },
+    {
+      "seed": 18132300,
+      "category": "anchor",
+      "layout": 23,
+      "bytes": 1112751,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18132300.npz"
+    },
+    {
+      "seed": 18131700,
+      "category": "anchor",
+      "layout": 17,
+      "bytes": 1591910,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18131700.npz"
+    },
+    {
+      "seed": 18131900,
+      "category": "rescue",
+      "layout": 19,
+      "bytes": 1150137,
+      "source": "balance/reused.pt",
+      "path": "goals/18131900.npz"
+    },
+    {
+      "seed": 18130300,
+      "category": "anchor",
+      "layout": 3,
+      "bytes": 576117,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18130300.npz"
+    },
+    {
+      "seed": 18130101,
+      "category": "rescue",
+      "layout": 1,
+      "bytes": 1134187,
+      "source": "balance/reused.pt",
+      "path": "goals/18130101.npz"
+    },
+    {
+      "seed": 18131401,
+      "category": "rescue",
+      "layout": 14,
+      "bytes": 875504,
+      "source": "balance/pre-release-damp.pt",
+      "path": "goals/18131401.npz"
+    },
+    {
+      "seed": 18130000,
+      "category": "rescue",
+      "layout": 0,
+      "bytes": 1415051,
+      "source": "balance/pre-release-damp.pt",
+      "path": "goals/18130000.npz"
+    },
+    {
+      "seed": 18130900,
+      "category": "anchor",
+      "layout": 9,
+      "bytes": 783534,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18130900.npz"
+    },
+    {
+      "seed": 18132000,
+      "category": "rescue",
+      "layout": 20,
+      "bytes": 1372300,
+      "source": "balance/reused.pt",
+      "path": "goals/18132000.npz"
+    },
+    {
+      "seed": 18131500,
+      "category": "anchor",
+      "layout": 15,
+      "bytes": 869545,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18131500.npz"
+    },
+    {
+      "seed": 18130800,
+      "category": "anchor",
+      "layout": 8,
+      "bytes": 705697,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18130800.npz"
+    },
+    {
+      "seed": 18131600,
+      "category": "anchor",
+      "layout": 16,
+      "bytes": 992913,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18131600.npz"
+    },
+    {
+      "seed": 18131801,
+      "category": "anchor",
+      "layout": 18,
+      "bytes": 1211229,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18131801.npz"
+    },
+    {
+      "seed": 18131101,
+      "category": "rescue",
+      "layout": 11,
+      "bytes": 1091712,
+      "source": "balance/reused.pt",
+      "path": "goals/18131101.npz"
+    },
+    {
+      "seed": 18131000,
+      "category": "anchor",
+      "layout": 10,
+      "bytes": 948658,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18131000.npz"
+    },
+    {
+      "seed": 18130200,
+      "category": "anchor",
+      "layout": 2,
+      "bytes": 711022,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18130200.npz"
+    },
+    {
+      "seed": 18130601,
+      "category": "rescue",
+      "layout": 6,
+      "bytes": 1018852,
+      "source": "balance/pre-release-damp.pt",
+      "path": "goals/18130601.npz"
+    },
+    {
+      "seed": 18332000,
+      "category": "anchor",
+      "layout": 20,
+      "bytes": 1323193,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18332000.npz"
+    },
+    {
+      "seed": 18332300,
+      "category": "rescue",
+      "layout": 23,
+      "bytes": 1303112,
+      "source": "strike/soft-inside.pt",
+      "path": "goals/18332300.npz"
+    },
+    {
+      "seed": 18330900,
+      "category": "anchor",
+      "layout": 9,
+      "bytes": 914566,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18330900.npz"
+    },
+    {
+      "seed": 18332600,
+      "category": "rescue",
+      "layout": 10,
+      "bytes": 695126,
+      "source": "strike/soft-inside.pt",
+      "path": "goals/18332600.npz"
+    },
+    {
+      "seed": 18331303,
+      "category": "anchor",
+      "layout": 13,
+      "bytes": 834212,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18331303.npz"
+    },
+    {
+      "seed": 18332502,
+      "category": "anchor",
+      "layout": 11,
+      "bytes": 665603,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18332502.npz"
+    },
+    {
+      "seed": 18330001,
+      "category": "anchor",
+      "layout": 0,
+      "bytes": 1430703,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18330001.npz"
+    },
+    {
+      "seed": 18331700,
+      "category": "anchor",
+      "layout": 17,
+      "bytes": 835546,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18331700.npz"
+    },
+    {
+      "seed": 18331600,
+      "category": "anchor",
+      "layout": 16,
+      "bytes": 1656632,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18331600.npz"
+    },
+    {
+      "seed": 18331900,
+      "category": "anchor",
+      "layout": 19,
+      "bytes": 1385581,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18331900.npz"
+    },
+    {
+      "seed": 18330301,
+      "category": "anchor",
+      "layout": 3,
+      "bytes": 594439,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18330301.npz"
+    },
+    {
+      "seed": 18331405,
+      "category": "rescue",
+      "layout": 14,
+      "bytes": 890974,
+      "source": "strike/soft-inside.pt",
+      "path": "goals/18331405.npz"
+    },
+    {
+      "seed": 18330802,
+      "category": "anchor",
+      "layout": 8,
+      "bytes": 742532,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18330802.npz"
+    },
+    {
+      "seed": 18332400,
+      "category": "anchor",
+      "layout": 10,
+      "bytes": 755764,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18332400.npz"
+    },
+    {
+      "seed": 18331000,
+      "category": "anchor",
+      "layout": 10,
+      "bytes": 724409,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18331000.npz"
+    },
+    {
+      "seed": 18330200,
+      "category": "anchor",
+      "layout": 2,
+      "bytes": 589146,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18330200.npz"
+    },
+    {
+      "seed": 18331200,
+      "category": "anchor",
+      "layout": 12,
+      "bytes": 1024596,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18331200.npz"
+    },
+    {
+      "seed": 18330603,
+      "category": "rescue",
+      "layout": 6,
+      "bytes": 827783,
+      "source": "strike/soft-inside.pt",
+      "path": "goals/18330603.npz"
+    },
+    {
+      "seed": 18410502,
+      "category": "anchor",
+      "layout": 10,
+      "bytes": 755022,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18410502.npz"
+    },
+    {
+      "seed": 18410701,
+      "category": "anchor",
+      "layout": 12,
+      "bytes": 777846,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18410701.npz"
+    },
+    {
+      "seed": 18410600,
+      "category": "anchor",
+      "layout": 11,
+      "bytes": 654787,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18410600.npz"
+    },
+    {
+      "seed": 18410900,
+      "category": "rescue",
+      "layout": 16,
+      "bytes": 1046971,
+      "source": "search/sag-back.pt",
+      "path": "goals/18410900.npz"
+    },
+    {
+      "seed": 18411000,
+      "category": "rescue",
+      "layout": 18,
+      "bytes": 1795475,
+      "source": "search/learned-2.pt",
+      "path": "goals/18411000.npz"
+    },
+    {
+      "seed": 18411101,
+      "category": "rescue",
+      "layout": 23,
+      "bytes": 1026596,
+      "source": "search/sag-back.pt",
+      "path": "goals/18411101.npz"
+    },
+    {
+      "seed": 18410400,
+      "category": "anchor",
+      "layout": 9,
+      "bytes": 640455,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18410400.npz"
+    },
+    {
+      "seed": 18410801,
+      "category": "rescue",
+      "layout": 14,
+      "bytes": 938323,
+      "source": "search/swing-support.pt",
+      "path": "goals/18410801.npz"
+    },
+    {
+      "seed": 18410100,
+      "category": "anchor",
+      "layout": 3,
+      "bytes": 625548,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18410100.npz"
+    },
+    {
+      "seed": 18410301,
+      "category": "anchor",
+      "layout": 6,
+      "bytes": 775778,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18410301.npz"
+    },
+    {
+      "seed": 18410200,
+      "category": "rescue",
+      "layout": 4,
+      "bytes": 4073364,
+      "source": "search/sag-back.pt",
+      "path": "goals/18410200.npz"
+    },
+    {
+      "seed": 18471100,
+      "category": "anchor",
+      "layout": 20,
+      "bytes": 1186675,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18471100.npz"
+    },
+    {
+      "seed": 18470101,
+      "category": "anchor",
+      "layout": 2,
+      "bytes": 561819,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18470101.npz"
+    },
+    {
+      "seed": 18470400,
+      "category": "rescue",
+      "layout": 8,
+      "bytes": 700353,
+      "source": "arms/posture-full.pt",
+      "path": "goals/18470400.npz"
+    },
+    {
+      "seed": 18470602,
+      "category": "anchor",
+      "layout": 11,
+      "bytes": 695956,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18470602.npz"
+    },
+    {
+      "seed": 18471200,
+      "category": "anchor",
+      "layout": 22,
+      "bytes": 1225260,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18471200.npz"
+    },
+    {
+      "seed": 18471300,
+      "category": "anchor",
+      "layout": 23,
+      "bytes": 1249792,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18471300.npz"
+    },
+    {
+      "seed": 18470000,
+      "category": "anchor",
+      "layout": 0,
+      "bytes": 1792358,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18470000.npz"
+    },
+    {
+      "seed": 18470300,
+      "category": "anchor",
+      "layout": 6,
+      "bytes": 946992,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18470300.npz"
+    },
+    {
+      "seed": 18470500,
+      "category": "anchor",
+      "layout": 10,
+      "bytes": 712846,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18470500.npz"
+    },
+    {
+      "seed": 18470701,
+      "category": "anchor",
+      "layout": 12,
+      "bytes": 946456,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18470701.npz"
+    },
+    {
+      "seed": 18470900,
+      "category": "anchor",
+      "layout": 16,
+      "bytes": 1328454,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18470900.npz"
+    },
+    {
+      "seed": 18471500,
+      "category": "anchor",
+      "layout": 15,
+      "bytes": 1129984,
+      "source": "protected/starting-actor.pt",
+      "path": "goals/18471500.npz"
+    }
+  ]
+}

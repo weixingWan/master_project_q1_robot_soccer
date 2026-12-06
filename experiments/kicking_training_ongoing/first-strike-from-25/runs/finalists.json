@@ -1,0 +1,180 @@
+{
+  "validation": {
+    "light-brake-posture": {
+      "source": "combined/light-brake-posture.pt",
+      "sha256": "1952dcf965142bc8ceb6297bdec19d2df983d54f96ee2c2cb7db29eea4a20546",
+      "qualify": {
+        "n": 36,
+        "goals": 20,
+        "first": 19,
+        "first030": 19,
+        "contact": 33,
+        "falls": 4,
+        "post_falls": 3,
+        "sighted": 32,
+        "on_target": 24,
+        "angle_median": 5.953818334828441,
+        "score": 9.6875
+      }
+    },
+    "posture-full": {
+      "source": "arms/posture-full.pt",
+      "sha256": "313ef7cc345412193246722ddb143dc7401afd30cbfbee3271d72d5d3724e4a9",
+      "qualify": {
+        "n": 36,
+        "goals": 24,
+        "first": 24,
+        "first030": 24,
+        "contact": 32,
+        "falls": 4,
+        "post_falls": 4,
+        "sighted": 32,
+        "on_target": 25,
+        "angle_median": 6.3804097499849926,
+        "score": 10.729166666666666
+      }
+    },
+    "replay-full": {
+      "source": "replay/nonlinear-full.pt",
+      "sha256": "0961eb55736d0be894c91c231be4354fbc9f7e565c6afbadf3e293b3705f1466",
+      "qualify": {
+        "n": 36,
+        "goals": 20,
+        "first": 17,
+        "first030": 19,
+        "contact": 32,
+        "falls": 6,
+        "post_falls": 4,
+        "sighted": 32,
+        "on_target": 23,
+        "angle_median": 4.788720177781182,
+        "score": 9.54861111111111
+      }
+    },
+    "replay-soft": {
+      "source": "replay/nonlinear-soft.pt",
+      "sha256": "e47dba6efcf5c0d7eb031708a5392bdbb359c3a284bc83bf91c9cdb72661c578",
+      "qualify": {
+        "n": 36,
+        "goals": 22,
+        "first": 19,
+        "first030": 21,
+        "contact": 33,
+        "falls": 4,
+        "post_falls": 4,
+        "sighted": 32,
+        "on_target": 22,
+        "angle_median": 6.989155536482608,
+        "score": 10.277777777777779
+      }
+    },
+    "feedback": {
+      "source": "search/learned-2.pt",
+      "sha256": "bf4b30e68f8bbb8d4a0cb76b6314459b4926669404fb141e5dbf132bf3949809",
+      "qualify": {
+        "n": 36,
+        "goals": 21,
+        "first": 19,
+        "first030": 21,
+        "contact": 34,
+        "falls": 4,
+        "post_falls": 4,
+        "sighted": 31,
+        "on_target": 19,
+        "angle_median": 8.101673171031692,
+        "score": 10.0
+      }
+    },
+    "reused": {
+      "source": "balance/reused.pt",
+      "sha256": "1a7e9422a0a9fd3e526ca679303f77bd0ddce2d6221352af88612a9e2d9773f0",
+      "qualify": {
+        "n": 36,
+        "goals": 23,
+        "first": 18,
+        "first030": 19,
+        "contact": 31,
+        "falls": 3,
+        "post_falls": 3,
+        "sighted": 31,
+        "on_target": 24,
+        "angle_median": 4.4284103221063145,
+        "score": 10.381944444444445
+      }
+    },
+    "soft-inside": {
+      "source": "strike/soft-inside.pt",
+      "sha256": "2b241dd3ff69f98f2e6b8733b19ecb201786db20bb75f7dd2eae10357bd8918e",
+      "qualify": {
+        "n": 36,
+        "goals": 19,
+        "first": 18,
+        "first030": 19,
+        "contact": 32,
+        "falls": 5,
+        "post_falls": 4,
+        "sighted": 31,
+        "on_target": 24,
+        "angle_median": 5.454191199217196,
+        "score": 9.166666666666666
+      }
+    },
+    "inside-feedback": {
+      "source": "combined/inside-feedback.pt",
+      "sha256": "3c6019caa1b39acf967e751b47c21946e63adf3e076d34757847b06cdcd75fca",
+      "qualify": {
+        "n": 36,
+        "goals": 18,
+        "first": 16,
+        "first030": 18,
+        "contact": 33,
+        "falls": 4,
+        "post_falls": 3,
+        "sighted": 31,
+        "on_target": 23,
+        "angle_median": 7.950461067174269,
+        "score": 9.027777777777779
+      }
+    },
+    "camera-history": {
+      "source": "vision/temporal/history-soft.pt",
+      "sha256": "81ea414008e075fc1f38de693defa4a3b351a7ff21e39bfae313288bc77d6c4f",
+      "qualify": {
+        "n": 36,
+        "goals": 24,
+        "first": 21,
+        "first030": 24,
+        "contact": 33,
+        "falls": 5,
+        "post_falls": 4,
+        "sighted": 32,
+        "on_target": 24,
+        "angle_median": 6.601108282792835,
+        "score": 10.868055555555555
+      }
+    },
+    "signed-aim": {
+      "source": "strike/local/targeted.pt",
+      "sha256": "8c0090dc88dbd08b30976466df5de8e77f7f9cfb06104018d9ccbe829fbc905e",
+      "qualify": {
+        "n": 36,
+        "goals": 16,
+        "first": 15,
+        "first030": 16,
+        "contact": 34,
+        "falls": 13,
+        "post_falls": 13,
+        "sighted": 29,
+        "on_target": 20,
+        "angle_median": 8.761161321449023,
+        "score": 8.368055555555555
+      }
+    }
+  },
+  "finalists": [
+    "posture-full",
+    "camera-history",
+    "reused"
+  ],
+  "utc": "2026-12-06T06:35:11.320553+00:00"
+}

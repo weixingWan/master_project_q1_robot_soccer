@@ -1,0 +1,105 @@
+{
+  "source": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79",
+  "native_episodes": 36,
+  "ref_episodes": 234,
+  "native_missed_releases": 9,
+  "reference_windows": [
+    945,
+    1314
+  ],
+  "holdout_native_starts": [
+    18201800,
+    18202002
+  ],
+  "matched": [
+    {
+      "seed": 18200503,
+      "side": 1,
+      "range": 0.4,
+      "target_phase_rms": 0.03331115464652532,
+      "target_steer_rms": 0.03366168674168134
+    },
+    {
+      "seed": 18200700,
+      "side": 0,
+      "range": 0.8,
+      "target_phase_rms": 0.058510860616755665,
+      "target_steer_rms": 0.028158985087553396
+    },
+    {
+      "seed": 18201200,
+      "side": 1,
+      "range": 1.5,
+      "target_phase_rms": 0.030420621872684232,
+      "target_steer_rms": 0.03084863551867585
+    },
+    {
+      "seed": 18201301,
+      "side": 0,
+      "range": 1.5,
+      "target_phase_rms": 0.022058222627530308,
+      "target_steer_rms": 0.04760999374577735
+    },
+    {
+      "seed": 18201800,
+      "side": 1,
+      "range": 3.0,
+      "target_phase_rms": 0.03205430278063767,
+      "target_steer_rms": 0.019032725176376757
+    },
+    {
+      "seed": 18202002,
+      "side": 0,
+      "range": 3.0,
+      "target_phase_rms": 0.020803608729134077,
+      "target_steer_rms": 0.031004511337487172
+    },
+    {
+      "seed": 18202200,
+      "side": 1,
+      "range": 3.0,
+      "target_phase_rms": 0.0383128563044306,
+      "target_steer_rms": 0.024519109436214333
+    },
+    {
+      "seed": 18202300,
+      "side": 1,
+      "range": 3.0,
+      "target_phase_rms": 0.03163112040806918,
+      "target_steer_rms": 0.022458329257665447
+    },
+    {
+      "seed": 18203500,
+      "side": 0,
+      "range": 1.5,
+      "target_phase_rms": 0.029134618979191198,
+      "target_steer_rms": 0.03798523214420997
+    }
+  ],
+  "models": {
+    "swing-phase": {
+      "phase": 1.0,
+      "steer": 0.0,
+      "sha256": "cddff59cc11aeae31d21faaaaa3f51a5176a4cca7553feaa2b5b2deb02f5821e",
+      "corrective_rms": 0.010200222221123816,
+      "held_target_rms": 0.027020996122531265,
+      "off_rms": 0.005988135119490079
+    },
+    "swing-line": {
+      "phase": 0.7,
+      "steer": 0.8,
+      "sha256": "82336ab0addd0b4ea63a48c5b3692e16ffdd38a0b8ff7abeed05288ee7da5fa3",
+      "corrective_rms": 0.016070028551269308,
+      "held_target_rms": 0.028779338805914392,
+      "off_rms": 0.007050109870068084
+    },
+    "swing-drive": {
+      "phase": 1.65,
+      "steer": 1.35,
+      "sha256": "e2801c14042eec1580d95c5a9b4d4598b8c1dc32c1d813ccf916a66c78537888",
+      "corrective_rms": 0.030401612983622775,
+      "held_target_rms": 0.05814319369604165,
+      "off_rms": 0.013860320873550793
+    }
+  }
+}

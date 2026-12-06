@@ -1,0 +1,5582 @@
+{
+  "hashes": {
+    "starting": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79",
+    "challenger": "81ea414008e075fc1f38de693defa4a3b351a7ff21e39bfae313288bc77d6c4f"
+  },
+  "criteria": "A first-strike goal is verified with one pre-crossing foot-contact bout, separated from another by 0.10 s. Each remaining opening takes the first applicable category in this order. No contact means no recorded foot touch. Contact then fall requires a touch and a terminal fall at any later time. Weak means measured first-release speed below 1.00 m/s. Wide requires speed at least 1.00 m/s and a measured straight-line projection at x=7 m outside or on the \u00b11.30 m posts. Other includes unavailable projections, later-bout goals and subsequent failures when no earlier rule applies. Release velocity averages up to 40 ms after the opening bout. Aim angle requires speed of at least 0.20 m/s and projection requires forward velocity above 0.20 m/s. The categories describe recorded events.",
+  "weak_speed_m_s": 1.0,
+  "goal_half_width_m": 1.3,
+  "precedence": [
+    "first-strike goal",
+    "no foot contact",
+    "contact then fall",
+    "weak release",
+    "wide release",
+    "other"
+  ],
+  "panels": {
+    "mixed-a": {
+      "starting": {
+        "starts": 40,
+        "goals": 24,
+        "first": 22,
+        "first030": 23,
+        "contacts": 37,
+        "post_falls": 3,
+        "recovered_after_failed_opening": 2,
+        "categories": {
+          "first-strike goal": 22,
+          "no foot contact": 3,
+          "contact then fall": 3,
+          "weak release": 4,
+          "wide release": 5,
+          "other": 3
+        }
+      },
+      "challenger": {
+        "starts": 40,
+        "goals": 22,
+        "first": 22,
+        "first030": 22,
+        "contacts": 36,
+        "post_falls": 4,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 22,
+          "no foot contact": 4,
+          "contact then fall": 4,
+          "weak release": 2,
+          "wide release": 4,
+          "other": 4
+        }
+      },
+      "first_gained": 4,
+      "first_lost": 4,
+      "transitions": {
+        "first-strike goal": {
+          "first-strike goal": 18,
+          "no foot contact": 1,
+          "other": 3
+        },
+        "no foot contact": {
+          "weak release": 1,
+          "no foot contact": 2
+        },
+        "contact then fall": {
+          "contact then fall": 2,
+          "no foot contact": 1
+        },
+        "weak release": {
+          "weak release": 1,
+          "first-strike goal": 3
+        },
+        "wide release": {
+          "wide release": 3,
+          "contact then fall": 2
+        },
+        "other": {
+          "wide release": 1,
+          "other": 1,
+          "first-strike goal": 1
+        }
+      },
+      "all": {
+        "matched_contacts": 35,
+        "paired_changes": {
+          "speed": {
+            "n": 35,
+            "median": 0.03782827068366856
+          },
+          "error_deg": {
+            "n": 34,
+            "median": 0.13818630583275326
+          },
+          "pre_tilt": {
+            "n": 35,
+            "median": -0.41550445556640625
+          },
+          "post_tilt": {
+            "n": 35,
+            "median": 0.6103096008300781
+          },
+          "projected_y": {
+            "n": 33,
+            "median": -0.021345764512784915
+          }
+        },
+        "wide_to_inside": {
+          "n": 2,
+          "first_gains": 2,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "gained": {
+        "matched_contacts": 4,
+        "paired_changes": {
+          "speed": {
+            "n": 4,
+            "median": 3.1413511733080446
+          },
+          "error_deg": {
+            "n": 4,
+            "median": -8.468287103494074
+          },
+          "pre_tilt": {
+            "n": 4,
+            "median": 1.3065156936645508
+          },
+          "post_tilt": {
+            "n": 4,
+            "median": 1.0692358016967773
+          },
+          "projected_y": {
+            "n": 4,
+            "median": -1.0388257880521479
+          }
+        },
+        "wide_to_inside": {
+          "n": 2,
+          "first_gains": 2,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "lost": {
+        "matched_contacts": 3,
+        "paired_changes": {
+          "speed": {
+            "n": 3,
+            "median": 0.6273773173110961
+          },
+          "error_deg": {
+            "n": 3,
+            "median": 4.82823520780573
+          },
+          "pre_tilt": {
+            "n": 3,
+            "median": -6.565952301025391
+          },
+          "post_tilt": {
+            "n": 3,
+            "median": -7.998163223266602
+          },
+          "projected_y": {
+            "n": 3,
+            "median": 0.4849676559508497
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      }
+    },
+    "mixed-b": {
+      "starting": {
+        "starts": 40,
+        "goals": 22,
+        "first": 21,
+        "first030": 22,
+        "contacts": 36,
+        "post_falls": 3,
+        "recovered_after_failed_opening": 1,
+        "categories": {
+          "first-strike goal": 21,
+          "no foot contact": 4,
+          "contact then fall": 3,
+          "weak release": 4,
+          "wide release": 4,
+          "other": 4
+        }
+      },
+      "challenger": {
+        "starts": 40,
+        "goals": 19,
+        "first": 19,
+        "first030": 19,
+        "contacts": 33,
+        "post_falls": 6,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 19,
+          "no foot contact": 7,
+          "contact then fall": 6,
+          "weak release": 4,
+          "wide release": 3,
+          "other": 1
+        }
+      },
+      "first_gained": 4,
+      "first_lost": 6,
+      "transitions": {
+        "first-strike goal": {
+          "contact then fall": 3,
+          "first-strike goal": 15,
+          "other": 1,
+          "weak release": 1,
+          "no foot contact": 1
+        },
+        "no foot contact": {
+          "no foot contact": 4
+        },
+        "contact then fall": {
+          "no foot contact": 2,
+          "contact then fall": 1
+        },
+        "weak release": {
+          "contact then fall": 2,
+          "weak release": 2
+        },
+        "wide release": {
+          "wide release": 2,
+          "first-strike goal": 1,
+          "weak release": 1
+        },
+        "other": {
+          "first-strike goal": 3,
+          "wide release": 1
+        }
+      },
+      "all": {
+        "matched_contacts": 33,
+        "paired_changes": {
+          "speed": {
+            "n": 33,
+            "median": -0.1505163398572691
+          },
+          "error_deg": {
+            "n": 33,
+            "median": 0.6131668541602879
+          },
+          "pre_tilt": {
+            "n": 33,
+            "median": 0.17469215393066406
+          },
+          "post_tilt": {
+            "n": 33,
+            "median": -0.7024955749511719
+          },
+          "projected_y": {
+            "n": 33,
+            "median": 0.06867550598076244
+          }
+        },
+        "wide_to_inside": {
+          "n": 3,
+          "first_gains": 1,
+          "first_losses": 1
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "gained": {
+        "matched_contacts": 4,
+        "paired_changes": {
+          "speed": {
+            "n": 4,
+            "median": 0.9524172766480543
+          },
+          "error_deg": {
+            "n": 4,
+            "median": -2.5334838871698793
+          },
+          "pre_tilt": {
+            "n": 4,
+            "median": -0.8210678100585938
+          },
+          "post_tilt": {
+            "n": 4,
+            "median": -8.958012104034424
+          },
+          "projected_y": {
+            "n": 4,
+            "median": -0.3610272364801177
+          }
+        },
+        "wide_to_inside": {
+          "n": 1,
+          "first_gains": 1,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "lost": {
+        "matched_contacts": 5,
+        "paired_changes": {
+          "speed": {
+            "n": 5,
+            "median": -1.1976776353947667
+          },
+          "error_deg": {
+            "n": 5,
+            "median": 2.10244874517652
+          },
+          "pre_tilt": {
+            "n": 5,
+            "median": 0.6876430511474609
+          },
+          "post_tilt": {
+            "n": 5,
+            "median": 0.915771484375
+          },
+          "projected_y": {
+            "n": 5,
+            "median": 0.2936907092181319
+          }
+        },
+        "wide_to_inside": {
+          "n": 1,
+          "first_gains": 0,
+          "first_losses": 1
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      }
+    }
+  },
+  "pooled": {
+    "starting": {
+      "starts": 80,
+      "goals": 46,
+      "first": 43,
+      "first030": 45,
+      "contacts": 73,
+      "post_falls": 6,
+      "recovered_after_failed_opening": 3,
+      "categories": {
+        "first-strike goal": 43,
+        "no foot contact": 7,
+        "contact then fall": 6,
+        "weak release": 8,
+        "wide release": 9,
+        "other": 7
+      }
+    },
+    "challenger": {
+      "starts": 80,
+      "goals": 41,
+      "first": 41,
+      "first030": 41,
+      "contacts": 69,
+      "post_falls": 10,
+      "recovered_after_failed_opening": 0,
+      "categories": {
+        "first-strike goal": 41,
+        "no foot contact": 11,
+        "contact then fall": 10,
+        "weak release": 6,
+        "wide release": 7,
+        "other": 5
+      }
+    },
+    "first_gained": 8,
+    "first_lost": 10,
+    "transitions": {
+      "first-strike goal": {
+        "first-strike goal": 33,
+        "no foot contact": 2,
+        "other": 4,
+        "contact then fall": 3,
+        "weak release": 1
+      },
+      "no foot contact": {
+        "weak release": 1,
+        "no foot contact": 6
+      },
+      "contact then fall": {
+        "contact then fall": 3,
+        "no foot contact": 3
+      },
+      "weak release": {
+        "weak release": 3,
+        "first-strike goal": 3,
+        "contact then fall": 2
+      },
+      "wide release": {
+        "wide release": 5,
+        "contact then fall": 2,
+        "first-strike goal": 1,
+        "weak release": 1
+      },
+      "other": {
+        "wide release": 2,
+        "other": 1,
+        "first-strike goal": 4
+      }
+    },
+    "all": {
+      "matched_contacts": 68,
+      "paired_changes": {
+        "speed": {
+          "n": 68,
+          "median": -0.1357224532325365
+        },
+        "error_deg": {
+          "n": 67,
+          "median": 0.4125316000857575
+        },
+        "pre_tilt": {
+          "n": 68,
+          "median": -0.17509746551513672
+        },
+        "post_tilt": {
+          "n": 68,
+          "median": -0.13339710235595703
+        },
+        "projected_y": {
+          "n": 66,
+          "median": 0.04385441334383741
+        }
+      },
+      "wide_to_inside": {
+        "n": 5,
+        "first_gains": 3,
+        "first_losses": 1
+      },
+      "fall_to_upright": {
+        "n": 0,
+        "first_gains": 0,
+        "first_losses": 0
+      }
+    },
+    "gained": {
+      "matched_contacts": 8,
+      "paired_changes": {
+        "speed": {
+          "n": 8,
+          "median": 2.236234388695131
+        },
+        "error_deg": {
+          "n": 8,
+          "median": -3.6619421890752486
+        },
+        "pre_tilt": {
+          "n": 8,
+          "median": -0.604884147644043
+        },
+        "post_tilt": {
+          "n": 8,
+          "median": -1.3076324462890625
+        },
+        "projected_y": {
+          "n": 8,
+          "median": -0.5043424983343192
+        }
+      },
+      "wide_to_inside": {
+        "n": 3,
+        "first_gains": 3,
+        "first_losses": 0
+      },
+      "fall_to_upright": {
+        "n": 0,
+        "first_gains": 0,
+        "first_losses": 0
+      }
+    },
+    "lost": {
+      "matched_contacts": 8,
+      "paired_changes": {
+        "speed": {
+          "n": 8,
+          "median": -1.107759458031404
+        },
+        "error_deg": {
+          "n": 8,
+          "median": 3.465341976491125
+        },
+        "pre_tilt": {
+          "n": 8,
+          "median": 0.2436380386352539
+        },
+        "post_tilt": {
+          "n": 8,
+          "median": -1.5053949356079102
+        },
+        "projected_y": {
+          "n": 8,
+          "median": 0.3893291825844908
+        }
+      },
+      "wide_to_inside": {
+        "n": 1,
+        "first_gains": 0,
+        "first_losses": 1
+      },
+      "fall_to_upright": {
+        "n": 0,
+        "first_gains": 0,
+        "first_losses": 0
+      }
+    }
+  },
+  "by_distance_heading": [
+    {
+      "distance": 0.4,
+      "heading": -60.0,
+      "starting": {
+        "starts": 8,
+        "goals": 2,
+        "first": 2,
+        "first030": 2,
+        "contacts": 7,
+        "post_falls": 2,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 2,
+          "no foot contact": 1,
+          "contact then fall": 2,
+          "weak release": 0,
+          "wide release": 2,
+          "other": 1
+        }
+      },
+      "challenger": {
+        "starts": 8,
+        "goals": 1,
+        "first": 1,
+        "first030": 1,
+        "contacts": 6,
+        "post_falls": 2,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 1,
+          "no foot contact": 2,
+          "contact then fall": 2,
+          "weak release": 1,
+          "wide release": 2,
+          "other": 0
+        }
+      },
+      "first_gained": 0,
+      "first_lost": 1,
+      "transitions": {
+        "first-strike goal": {
+          "contact then fall": 1,
+          "first-strike goal": 1
+        },
+        "no foot contact": {
+          "no foot contact": 1
+        },
+        "contact then fall": {
+          "contact then fall": 1,
+          "no foot contact": 1
+        },
+        "weak release": {},
+        "wide release": {
+          "wide release": 1,
+          "weak release": 1
+        },
+        "other": {
+          "wide release": 1
+        }
+      },
+      "all": {
+        "matched_contacts": 6,
+        "paired_changes": {
+          "speed": {
+            "n": 6,
+            "median": -0.09525840523887397
+          },
+          "error_deg": {
+            "n": 5,
+            "median": 8.543815383560872
+          },
+          "pre_tilt": {
+            "n": 6,
+            "median": -0.16942214965820312
+          },
+          "post_tilt": {
+            "n": 6,
+            "median": 1.994028091430664
+          },
+          "projected_y": {
+            "n": 5,
+            "median": 1.4604184799096798
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "gained": {
+        "matched_contacts": 0,
+        "paired_changes": {
+          "speed": {
+            "n": 0,
+            "median": null
+          },
+          "error_deg": {
+            "n": 0,
+            "median": null
+          },
+          "pre_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "post_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "projected_y": {
+            "n": 0,
+            "median": null
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "lost": {
+        "matched_contacts": 1,
+        "paired_changes": {
+          "speed": {
+            "n": 1,
+            "median": -0.3070750404537623
+          },
+          "error_deg": {
+            "n": 1,
+            "median": 2.10244874517652
+          },
+          "pre_tilt": {
+            "n": 1,
+            "median": 0.6876430511474609
+          },
+          "post_tilt": {
+            "n": 1,
+            "median": 13.392742156982422
+          },
+          "projected_y": {
+            "n": 1,
+            "median": 0.2936907092181319
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      }
+    },
+    {
+      "distance": 0.4,
+      "heading": 0.0,
+      "starting": {
+        "starts": 8,
+        "goals": 8,
+        "first": 8,
+        "first030": 8,
+        "contacts": 8,
+        "post_falls": 0,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 8,
+          "no foot contact": 0,
+          "contact then fall": 0,
+          "weak release": 0,
+          "wide release": 0,
+          "other": 0
+        }
+      },
+      "challenger": {
+        "starts": 8,
+        "goals": 8,
+        "first": 8,
+        "first030": 8,
+        "contacts": 8,
+        "post_falls": 0,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 8,
+          "no foot contact": 0,
+          "contact then fall": 0,
+          "weak release": 0,
+          "wide release": 0,
+          "other": 0
+        }
+      },
+      "first_gained": 0,
+      "first_lost": 0,
+      "transitions": {
+        "first-strike goal": {
+          "first-strike goal": 8
+        },
+        "no foot contact": {},
+        "contact then fall": {},
+        "weak release": {},
+        "wide release": {},
+        "other": {}
+      },
+      "all": {
+        "matched_contacts": 8,
+        "paired_changes": {
+          "speed": {
+            "n": 8,
+            "median": 0.10605155302544178
+          },
+          "error_deg": {
+            "n": 8,
+            "median": -0.01920373515887186
+          },
+          "pre_tilt": {
+            "n": 8,
+            "median": 0.10685443878173828
+          },
+          "post_tilt": {
+            "n": 8,
+            "median": -0.1134042739868164
+          },
+          "projected_y": {
+            "n": 8,
+            "median": -0.0038057849631829566
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "gained": {
+        "matched_contacts": 0,
+        "paired_changes": {
+          "speed": {
+            "n": 0,
+            "median": null
+          },
+          "error_deg": {
+            "n": 0,
+            "median": null
+          },
+          "pre_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "post_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "projected_y": {
+            "n": 0,
+            "median": null
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "lost": {
+        "matched_contacts": 0,
+        "paired_changes": {
+          "speed": {
+            "n": 0,
+            "median": null
+          },
+          "error_deg": {
+            "n": 0,
+            "median": null
+          },
+          "pre_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "post_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "projected_y": {
+            "n": 0,
+            "median": null
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      }
+    },
+    {
+      "distance": 0.4,
+      "heading": 60.0,
+      "starting": {
+        "starts": 8,
+        "goals": 0,
+        "first": 0,
+        "first030": 0,
+        "contacts": 2,
+        "post_falls": 1,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 0,
+          "no foot contact": 6,
+          "contact then fall": 1,
+          "weak release": 0,
+          "wide release": 1,
+          "other": 0
+        }
+      },
+      "challenger": {
+        "starts": 8,
+        "goals": 0,
+        "first": 0,
+        "first030": 0,
+        "contacts": 2,
+        "post_falls": 1,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 0,
+          "no foot contact": 6,
+          "contact then fall": 1,
+          "weak release": 1,
+          "wide release": 0,
+          "other": 0
+        }
+      },
+      "first_gained": 0,
+      "first_lost": 0,
+      "transitions": {
+        "first-strike goal": {},
+        "no foot contact": {
+          "weak release": 1,
+          "no foot contact": 5
+        },
+        "contact then fall": {
+          "no foot contact": 1
+        },
+        "weak release": {},
+        "wide release": {
+          "contact then fall": 1
+        },
+        "other": {}
+      },
+      "all": {
+        "matched_contacts": 1,
+        "paired_changes": {
+          "speed": {
+            "n": 1,
+            "median": -0.34686777430169746
+          },
+          "error_deg": {
+            "n": 1,
+            "median": 2.1386513623564873
+          },
+          "pre_tilt": {
+            "n": 1,
+            "median": -1.1321353912353516
+          },
+          "post_tilt": {
+            "n": 1,
+            "median": 3.5296554565429688
+          },
+          "projected_y": {
+            "n": 1,
+            "median": 0.36636651787996843
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "gained": {
+        "matched_contacts": 0,
+        "paired_changes": {
+          "speed": {
+            "n": 0,
+            "median": null
+          },
+          "error_deg": {
+            "n": 0,
+            "median": null
+          },
+          "pre_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "post_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "projected_y": {
+            "n": 0,
+            "median": null
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "lost": {
+        "matched_contacts": 0,
+        "paired_changes": {
+          "speed": {
+            "n": 0,
+            "median": null
+          },
+          "error_deg": {
+            "n": 0,
+            "median": null
+          },
+          "pre_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "post_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "projected_y": {
+            "n": 0,
+            "median": null
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      }
+    },
+    {
+      "distance": 0.8,
+      "heading": -60.0,
+      "starting": {
+        "starts": 8,
+        "goals": 4,
+        "first": 4,
+        "first030": 4,
+        "contacts": 8,
+        "post_falls": 0,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 4,
+          "no foot contact": 0,
+          "contact then fall": 0,
+          "weak release": 0,
+          "wide release": 4,
+          "other": 0
+        }
+      },
+      "challenger": {
+        "starts": 8,
+        "goals": 3,
+        "first": 3,
+        "first030": 3,
+        "contacts": 8,
+        "post_falls": 0,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 3,
+          "no foot contact": 0,
+          "contact then fall": 0,
+          "weak release": 0,
+          "wide release": 4,
+          "other": 1
+        }
+      },
+      "first_gained": 0,
+      "first_lost": 1,
+      "transitions": {
+        "first-strike goal": {
+          "first-strike goal": 3,
+          "other": 1
+        },
+        "no foot contact": {},
+        "contact then fall": {},
+        "weak release": {},
+        "wide release": {
+          "wide release": 4
+        },
+        "other": {}
+      },
+      "all": {
+        "matched_contacts": 8,
+        "paired_changes": {
+          "speed": {
+            "n": 8,
+            "median": -0.331881139256877
+          },
+          "error_deg": {
+            "n": 8,
+            "median": 0.4357451318111596
+          },
+          "pre_tilt": {
+            "n": 8,
+            "median": -0.05766868591308594
+          },
+          "post_tilt": {
+            "n": 8,
+            "median": 0.1242837905883789
+          },
+          "projected_y": {
+            "n": 8,
+            "median": 0.07956017275264265
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "gained": {
+        "matched_contacts": 0,
+        "paired_changes": {
+          "speed": {
+            "n": 0,
+            "median": null
+          },
+          "error_deg": {
+            "n": 0,
+            "median": null
+          },
+          "pre_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "post_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "projected_y": {
+            "n": 0,
+            "median": null
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "lost": {
+        "matched_contacts": 1,
+        "paired_changes": {
+          "speed": {
+            "n": 1,
+            "median": -1.6648368083049174
+          },
+          "error_deg": {
+            "n": 1,
+            "median": 7.0937142891343665
+          },
+          "pre_tilt": {
+            "n": 1,
+            "median": -0.20036697387695312
+          },
+          "post_tilt": {
+            "n": 1,
+            "median": -4.121311187744141
+          },
+          "projected_y": {
+            "n": 1,
+            "median": 0.9595899455300549
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      }
+    },
+    {
+      "distance": 0.8,
+      "heading": 0.0,
+      "starting": {
+        "starts": 8,
+        "goals": 7,
+        "first": 7,
+        "first030": 7,
+        "contacts": 8,
+        "post_falls": 0,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 7,
+          "no foot contact": 0,
+          "contact then fall": 0,
+          "weak release": 0,
+          "wide release": 0,
+          "other": 1
+        }
+      },
+      "challenger": {
+        "starts": 8,
+        "goals": 7,
+        "first": 7,
+        "first030": 7,
+        "contacts": 7,
+        "post_falls": 0,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 7,
+          "no foot contact": 1,
+          "contact then fall": 0,
+          "weak release": 0,
+          "wide release": 0,
+          "other": 0
+        }
+      },
+      "first_gained": 1,
+      "first_lost": 1,
+      "transitions": {
+        "first-strike goal": {
+          "no foot contact": 1,
+          "first-strike goal": 6
+        },
+        "no foot contact": {},
+        "contact then fall": {},
+        "weak release": {},
+        "wide release": {},
+        "other": {
+          "first-strike goal": 1
+        }
+      },
+      "all": {
+        "matched_contacts": 7,
+        "paired_changes": {
+          "speed": {
+            "n": 7,
+            "median": 0.03782827068366856
+          },
+          "error_deg": {
+            "n": 7,
+            "median": -1.4652162650420433
+          },
+          "pre_tilt": {
+            "n": 7,
+            "median": -0.00267791748046875
+          },
+          "post_tilt": {
+            "n": 7,
+            "median": -0.5531272888183594
+          },
+          "projected_y": {
+            "n": 7,
+            "median": -0.168115459963741
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "gained": {
+        "matched_contacts": 1,
+        "paired_changes": {
+          "speed": {
+            "n": 1,
+            "median": 0.3496601204116834
+          },
+          "error_deg": {
+            "n": 1,
+            "median": -1.979232006170819
+          },
+          "pre_tilt": {
+            "n": 1,
+            "median": -0.7035675048828125
+          },
+          "post_tilt": {
+            "n": 1,
+            "median": -0.5531272888183594
+          },
+          "projected_y": {
+            "n": 1,
+            "median": -0.2759562642850184
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "lost": {
+        "matched_contacts": 0,
+        "paired_changes": {
+          "speed": {
+            "n": 0,
+            "median": null
+          },
+          "error_deg": {
+            "n": 0,
+            "median": null
+          },
+          "pre_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "post_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "projected_y": {
+            "n": 0,
+            "median": null
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      }
+    },
+    {
+      "distance": 0.8,
+      "heading": 60.0,
+      "starting": {
+        "starts": 8,
+        "goals": 6,
+        "first": 6,
+        "first030": 6,
+        "contacts": 8,
+        "post_falls": 0,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 6,
+          "no foot contact": 0,
+          "contact then fall": 0,
+          "weak release": 1,
+          "wide release": 0,
+          "other": 1
+        }
+      },
+      "challenger": {
+        "starts": 8,
+        "goals": 5,
+        "first": 5,
+        "first030": 5,
+        "contacts": 8,
+        "post_falls": 1,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 5,
+          "no foot contact": 0,
+          "contact then fall": 1,
+          "weak release": 1,
+          "wide release": 0,
+          "other": 1
+        }
+      },
+      "first_gained": 1,
+      "first_lost": 2,
+      "transitions": {
+        "first-strike goal": {
+          "first-strike goal": 4,
+          "other": 1,
+          "contact then fall": 1
+        },
+        "no foot contact": {},
+        "contact then fall": {},
+        "weak release": {
+          "weak release": 1
+        },
+        "wide release": {},
+        "other": {
+          "first-strike goal": 1
+        }
+      },
+      "all": {
+        "matched_contacts": 8,
+        "paired_changes": {
+          "speed": {
+            "n": 8,
+            "median": -0.761865164960375
+          },
+          "error_deg": {
+            "n": 8,
+            "median": 3.3412381358615404
+          },
+          "pre_tilt": {
+            "n": 8,
+            "median": -0.030900001525878906
+          },
+          "post_tilt": {
+            "n": 8,
+            "median": 0.554194450378418
+          },
+          "projected_y": {
+            "n": 8,
+            "median": 0.46798327018168606
+          }
+        },
+        "wide_to_inside": {
+          "n": 1,
+          "first_gains": 0,
+          "first_losses": 1
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "gained": {
+        "matched_contacts": 1,
+        "paired_changes": {
+          "speed": {
+            "n": 1,
+            "median": 1.9549552321677846
+          },
+          "error_deg": {
+            "n": 1,
+            "median": -5.072364193037583
+          },
+          "pre_tilt": {
+            "n": 1,
+            "median": 1.2667770385742188
+          },
+          "post_tilt": {
+            "n": 1,
+            "median": 0.4980792999267578
+          },
+          "projected_y": {
+            "n": 1,
+            "median": -0.6873438334310714
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "lost": {
+        "matched_contacts": 2,
+        "paired_changes": {
+          "speed": {
+            "n": 2,
+            "median": -0.2569392623591922
+          },
+          "error_deg": {
+            "n": 2,
+            "median": -3.9516445204362216
+          },
+          "pre_tilt": {
+            "n": 2,
+            "median": -1.9043712615966797
+          },
+          "post_tilt": {
+            "n": 2,
+            "median": -3.541195869445801
+          },
+          "projected_y": {
+            "n": 2,
+            "median": -0.5414532545123953
+          }
+        },
+        "wide_to_inside": {
+          "n": 1,
+          "first_gains": 0,
+          "first_losses": 1
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      }
+    },
+    {
+      "distance": 1.5,
+      "heading": -60.0,
+      "starting": {
+        "starts": 8,
+        "goals": 6,
+        "first": 5,
+        "first030": 6,
+        "contacts": 8,
+        "post_falls": 0,
+        "recovered_after_failed_opening": 1,
+        "categories": {
+          "first-strike goal": 5,
+          "no foot contact": 0,
+          "contact then fall": 0,
+          "weak release": 2,
+          "wide release": 0,
+          "other": 1
+        }
+      },
+      "challenger": {
+        "starts": 8,
+        "goals": 3,
+        "first": 3,
+        "first030": 3,
+        "contacts": 8,
+        "post_falls": 2,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 3,
+          "no foot contact": 0,
+          "contact then fall": 2,
+          "weak release": 1,
+          "wide release": 1,
+          "other": 1
+        }
+      },
+      "first_gained": 0,
+      "first_lost": 2,
+      "transitions": {
+        "first-strike goal": {
+          "other": 1,
+          "first-strike goal": 3,
+          "contact then fall": 1
+        },
+        "no foot contact": {},
+        "contact then fall": {},
+        "weak release": {
+          "weak release": 1,
+          "contact then fall": 1
+        },
+        "wide release": {},
+        "other": {
+          "wide release": 1
+        }
+      },
+      "all": {
+        "matched_contacts": 8,
+        "paired_changes": {
+          "speed": {
+            "n": 8,
+            "median": 0.1255431466523711
+          },
+          "error_deg": {
+            "n": 8,
+            "median": 1.4959706845831504
+          },
+          "pre_tilt": {
+            "n": 8,
+            "median": -0.0509490966796875
+          },
+          "post_tilt": {
+            "n": 8,
+            "median": 2.8121776580810547
+          },
+          "projected_y": {
+            "n": 8,
+            "median": 0.20934653257937236
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "gained": {
+        "matched_contacts": 0,
+        "paired_changes": {
+          "speed": {
+            "n": 0,
+            "median": null
+          },
+          "error_deg": {
+            "n": 0,
+            "median": null
+          },
+          "pre_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "post_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "projected_y": {
+            "n": 0,
+            "median": null
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "lost": {
+        "matched_contacts": 2,
+        "paired_changes": {
+          "speed": {
+            "n": 2,
+            "median": -0.19523198167847267
+          },
+          "error_deg": {
+            "n": 2,
+            "median": 3.072231444703986
+          },
+          "pre_tilt": {
+            "n": 2,
+            "median": 2.150895118713379
+          },
+          "post_tilt": {
+            "n": 2,
+            "median": 4.536381721496582
+          },
+          "projected_y": {
+            "n": 2,
+            "median": 0.33157702008995704
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      }
+    },
+    {
+      "distance": 1.5,
+      "heading": 0.0,
+      "starting": {
+        "starts": 8,
+        "goals": 4,
+        "first": 4,
+        "first030": 4,
+        "contacts": 8,
+        "post_falls": 1,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 4,
+          "no foot contact": 0,
+          "contact then fall": 1,
+          "weak release": 1,
+          "wide release": 1,
+          "other": 1
+        }
+      },
+      "challenger": {
+        "starts": 8,
+        "goals": 5,
+        "first": 5,
+        "first030": 5,
+        "contacts": 7,
+        "post_falls": 2,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 5,
+          "no foot contact": 1,
+          "contact then fall": 2,
+          "weak release": 0,
+          "wide release": 0,
+          "other": 0
+        }
+      },
+      "first_gained": 2,
+      "first_lost": 1,
+      "transitions": {
+        "first-strike goal": {
+          "first-strike goal": 3,
+          "no foot contact": 1
+        },
+        "no foot contact": {},
+        "contact then fall": {
+          "contact then fall": 1
+        },
+        "weak release": {
+          "contact then fall": 1
+        },
+        "wide release": {
+          "first-strike goal": 1
+        },
+        "other": {
+          "first-strike goal": 1
+        }
+      },
+      "all": {
+        "matched_contacts": 7,
+        "paired_changes": {
+          "speed": {
+            "n": 7,
+            "median": 0.3246407630473698
+          },
+          "error_deg": {
+            "n": 7,
+            "median": -2.71492967297596
+          },
+          "pre_tilt": {
+            "n": 7,
+            "median": -0.938568115234375
+          },
+          "post_tilt": {
+            "n": 7,
+            "median": -6.324102401733398
+          },
+          "projected_y": {
+            "n": 7,
+            "median": -0.28110586528808346
+          }
+        },
+        "wide_to_inside": {
+          "n": 2,
+          "first_gains": 1,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "gained": {
+        "matched_contacts": 2,
+        "paired_changes": {
+          "speed": {
+            "n": 2,
+            "median": -0.4881786634882115
+          },
+          "error_deg": {
+            "n": 2,
+            "median": 0.7878683605695365
+          },
+          "pre_tilt": {
+            "n": 2,
+            "median": -5.439276695251465
+          },
+          "post_tilt": {
+            "n": 2,
+            "median": -8.958012104034424
+          },
+          "projected_y": {
+            "n": 2,
+            "median": 0.04077591875916198
+          }
+        },
+        "wide_to_inside": {
+          "n": 1,
+          "first_gains": 1,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "lost": {
+        "matched_contacts": 0,
+        "paired_changes": {
+          "speed": {
+            "n": 0,
+            "median": null
+          },
+          "error_deg": {
+            "n": 0,
+            "median": null
+          },
+          "pre_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "post_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "projected_y": {
+            "n": 0,
+            "median": null
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      }
+    },
+    {
+      "distance": 1.5,
+      "heading": 60.0,
+      "starting": {
+        "starts": 4,
+        "goals": 3,
+        "first": 2,
+        "first030": 2,
+        "contacts": 4,
+        "post_falls": 1,
+        "recovered_after_failed_opening": 1,
+        "categories": {
+          "first-strike goal": 2,
+          "no foot contact": 0,
+          "contact then fall": 1,
+          "weak release": 0,
+          "wide release": 0,
+          "other": 1
+        }
+      },
+      "challenger": {
+        "starts": 4,
+        "goals": 2,
+        "first": 2,
+        "first030": 2,
+        "contacts": 3,
+        "post_falls": 0,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 2,
+          "no foot contact": 1,
+          "contact then fall": 0,
+          "weak release": 0,
+          "wide release": 0,
+          "other": 1
+        }
+      },
+      "first_gained": 0,
+      "first_lost": 0,
+      "transitions": {
+        "first-strike goal": {
+          "first-strike goal": 2
+        },
+        "no foot contact": {},
+        "contact then fall": {
+          "no foot contact": 1
+        },
+        "weak release": {},
+        "wide release": {},
+        "other": {
+          "other": 1
+        }
+      },
+      "all": {
+        "matched_contacts": 3,
+        "paired_changes": {
+          "speed": {
+            "n": 3,
+            "median": 0.5610911914195738
+          },
+          "error_deg": {
+            "n": 3,
+            "median": -0.13615898842025098
+          },
+          "pre_tilt": {
+            "n": 3,
+            "median": -0.41550445556640625
+          },
+          "post_tilt": {
+            "n": 3,
+            "median": 0.25199317932128906
+          },
+          "projected_y": {
+            "n": 3,
+            "median": -0.025664668403086344
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "gained": {
+        "matched_contacts": 0,
+        "paired_changes": {
+          "speed": {
+            "n": 0,
+            "median": null
+          },
+          "error_deg": {
+            "n": 0,
+            "median": null
+          },
+          "pre_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "post_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "projected_y": {
+            "n": 0,
+            "median": null
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "lost": {
+        "matched_contacts": 0,
+        "paired_changes": {
+          "speed": {
+            "n": 0,
+            "median": null
+          },
+          "error_deg": {
+            "n": 0,
+            "median": null
+          },
+          "pre_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "post_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "projected_y": {
+            "n": 0,
+            "median": null
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      }
+    },
+    {
+      "distance": 3.0,
+      "heading": -60.0,
+      "starting": {
+        "starts": 4,
+        "goals": 2,
+        "first": 1,
+        "first030": 2,
+        "contacts": 4,
+        "post_falls": 1,
+        "recovered_after_failed_opening": 1,
+        "categories": {
+          "first-strike goal": 1,
+          "no foot contact": 0,
+          "contact then fall": 1,
+          "weak release": 1,
+          "wide release": 1,
+          "other": 0
+        }
+      },
+      "challenger": {
+        "starts": 4,
+        "goals": 1,
+        "first": 1,
+        "first030": 1,
+        "contacts": 4,
+        "post_falls": 2,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 1,
+          "no foot contact": 0,
+          "contact then fall": 2,
+          "weak release": 1,
+          "wide release": 0,
+          "other": 0
+        }
+      },
+      "first_gained": 1,
+      "first_lost": 1,
+      "transitions": {
+        "first-strike goal": {
+          "weak release": 1
+        },
+        "no foot contact": {},
+        "contact then fall": {
+          "contact then fall": 1
+        },
+        "weak release": {
+          "first-strike goal": 1
+        },
+        "wide release": {
+          "contact then fall": 1
+        },
+        "other": {}
+      },
+      "all": {
+        "matched_contacts": 4,
+        "paired_changes": {
+          "speed": {
+            "n": 4,
+            "median": 0.426993275318179
+          },
+          "error_deg": {
+            "n": 4,
+            "median": 7.568450387245231
+          },
+          "pre_tilt": {
+            "n": 4,
+            "median": -16.534292936325073
+          },
+          "post_tilt": {
+            "n": 4,
+            "median": -5.359291076660156
+          },
+          "projected_y": {
+            "n": 3,
+            "median": 0.45551706452423846
+          }
+        },
+        "wide_to_inside": {
+          "n": 1,
+          "first_gains": 1,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "gained": {
+        "matched_contacts": 1,
+        "paired_changes": {
+          "speed": {
+            "n": 1,
+            "median": 4.231267388954398
+          },
+          "error_deg": {
+            "n": 1,
+            "median": -11.864210013950565
+          },
+          "pre_tilt": {
+            "n": 1,
+            "median": -13.404455184936523
+          },
+          "post_tilt": {
+            "n": 1,
+            "median": -2.0621376037597656
+          },
+          "projected_y": {
+            "n": 1,
+            "median": -1.3903077426732242
+          }
+        },
+        "wide_to_inside": {
+          "n": 1,
+          "first_gains": 1,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "lost": {
+        "matched_contacts": 1,
+        "paired_changes": {
+          "speed": {
+            "n": 1,
+            "median": -5.649447919885278
+          },
+          "error_deg": {
+            "n": 1,
+            "median": 11.78696587191785
+          },
+          "pre_tilt": {
+            "n": 1,
+            "median": -20.8986873626709
+          },
+          "post_tilt": {
+            "n": 1,
+            "median": -3.9265613555908203
+          },
+          "projected_y": {
+            "n": 1,
+            "median": 1.2181328980903903
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      }
+    },
+    {
+      "distance": 3.0,
+      "heading": 0.0,
+      "starting": {
+        "starts": 4,
+        "goals": 1,
+        "first": 1,
+        "first030": 1,
+        "contacts": 4,
+        "post_falls": 0,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 1,
+          "no foot contact": 0,
+          "contact then fall": 0,
+          "weak release": 3,
+          "wide release": 0,
+          "other": 0
+        }
+      },
+      "challenger": {
+        "starts": 4,
+        "goals": 3,
+        "first": 3,
+        "first030": 3,
+        "contacts": 4,
+        "post_falls": 0,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 3,
+          "no foot contact": 0,
+          "contact then fall": 0,
+          "weak release": 1,
+          "wide release": 0,
+          "other": 0
+        }
+      },
+      "first_gained": 2,
+      "first_lost": 0,
+      "transitions": {
+        "first-strike goal": {
+          "first-strike goal": 1
+        },
+        "no foot contact": {},
+        "contact then fall": {},
+        "weak release": {
+          "first-strike goal": 2,
+          "weak release": 1
+        },
+        "wide release": {},
+        "other": {}
+      },
+      "all": {
+        "matched_contacts": 4,
+        "paired_changes": {
+          "speed": {
+            "n": 4,
+            "median": 1.0144510623316714
+          },
+          "error_deg": {
+            "n": 4,
+            "median": -1.0179974676358532
+          },
+          "pre_tilt": {
+            "n": 4,
+            "median": 2.924940586090088
+          },
+          "post_tilt": {
+            "n": 4,
+            "median": 0.4689483642578125
+          },
+          "projected_y": {
+            "n": 4,
+            "median": -0.11332250172382469
+          }
+        },
+        "wide_to_inside": {
+          "n": 1,
+          "first_gains": 1,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "gained": {
+        "matched_contacts": 2,
+        "paired_changes": {
+          "speed": {
+            "n": 2,
+            "median": 3.1413511733080446
+          },
+          "error_deg": {
+            "n": 2,
+            "median": -12.5419901651394
+          },
+          "pre_tilt": {
+            "n": 2,
+            "median": 6.710657596588135
+          },
+          "post_tilt": {
+            "n": 2,
+            "median": 2.4872169494628906
+          },
+          "projected_y": {
+            "n": 2,
+            "median": -1.9115051958198952
+          }
+        },
+        "wide_to_inside": {
+          "n": 1,
+          "first_gains": 1,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "lost": {
+        "matched_contacts": 0,
+        "paired_changes": {
+          "speed": {
+            "n": 0,
+            "median": null
+          },
+          "error_deg": {
+            "n": 0,
+            "median": null
+          },
+          "pre_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "post_tilt": {
+            "n": 0,
+            "median": null
+          },
+          "projected_y": {
+            "n": 0,
+            "median": null
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      }
+    },
+    {
+      "distance": 3.0,
+      "heading": 60.0,
+      "starting": {
+        "starts": 4,
+        "goals": 3,
+        "first": 3,
+        "first030": 3,
+        "contacts": 4,
+        "post_falls": 0,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 3,
+          "no foot contact": 0,
+          "contact then fall": 0,
+          "weak release": 0,
+          "wide release": 0,
+          "other": 1
+        }
+      },
+      "challenger": {
+        "starts": 4,
+        "goals": 3,
+        "first": 3,
+        "first030": 3,
+        "contacts": 4,
+        "post_falls": 0,
+        "recovered_after_failed_opening": 0,
+        "categories": {
+          "first-strike goal": 3,
+          "no foot contact": 0,
+          "contact then fall": 0,
+          "weak release": 0,
+          "wide release": 0,
+          "other": 1
+        }
+      },
+      "first_gained": 1,
+      "first_lost": 1,
+      "transitions": {
+        "first-strike goal": {
+          "first-strike goal": 2,
+          "other": 1
+        },
+        "no foot contact": {},
+        "contact then fall": {},
+        "weak release": {},
+        "wide release": {},
+        "other": {
+          "first-strike goal": 1
+        }
+      },
+      "all": {
+        "matched_contacts": 4,
+        "paired_changes": {
+          "speed": {
+            "n": 4,
+            "median": -0.9904840882957091
+          },
+          "error_deg": {
+            "n": 4,
+            "median": -1.557773799073448
+          },
+          "pre_tilt": {
+            "n": 4,
+            "median": -1.3683862686157227
+          },
+          "post_tilt": {
+            "n": 4,
+            "median": -8.20117473602295
+          },
+          "projected_y": {
+            "n": 4,
+            "median": -0.18526839791173128
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "gained": {
+        "matched_contacts": 1,
+        "paired_changes": {
+          "speed": {
+            "n": 1,
+            "median": 3.14351599948092
+          },
+          "error_deg": {
+            "n": 1,
+            "median": -3.9925777670493563
+          },
+          "pre_tilt": {
+            "n": 1,
+            "median": -0.5062007904052734
+          },
+          "post_tilt": {
+            "n": 1,
+            "median": -16.616785049438477
+          },
+          "projected_y": {
+            "n": 1,
+            "median": -0.5625867879934213
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      },
+      "lost": {
+        "matched_contacts": 1,
+        "paired_changes": {
+          "speed": {
+            "n": 1,
+            "median": -2.868612389095219
+          },
+          "error_deg": {
+            "n": 1,
+            "median": -1.455888817054869
+          },
+          "pre_tilt": {
+            "n": 1,
+            "median": -6.748455047607422
+          },
+          "post_tilt": {
+            "n": 1,
+            "median": -11.016260147094727
+          },
+          "projected_y": {
+            "n": 1,
+            "median": -0.14434054728085843
+          }
+        },
+        "wide_to_inside": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        },
+        "fall_to_upright": {
+          "n": 0,
+          "first_gains": 0,
+          "first_losses": 0
+        }
+      }
+    }
+  ],
+  "paired_episodes": [
+    {
+      "panel": "mixed-a",
+      "seed": 18610002,
+      "layout": 0,
+      "distance": 0.4,
+      "heading": -60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "other",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 1.161710463940076,
+        "error_deg": 9.332791251723938,
+        "projected_y": -1.2908890891539435,
+        "pre_tilt": 30.606679916381836,
+        "post_tilt": 28.4108829498291
+      },
+      "challenger": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 2.133147538622613,
+        "error_deg": 29.46260929618136,
+        "projected_y": 4.478235964753847,
+        "pre_tilt": 29.077627182006836,
+        "post_tilt": 35.78458023071289
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18610105,
+      "layout": 1,
+      "distance": 0.4,
+      "heading": -60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 0.1347638949190591,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": 28.369258880615234,
+        "post_tilt": 49.375823974609375
+      },
+      "challenger": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 0.43448391344054743,
+        "error_deg": 7.7034737094779615,
+        "projected_y": 0.812060237527865,
+        "pre_tilt": 28.187395095825195,
+        "post_tilt": 36.246089935302734
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18610203,
+      "layout": 2,
+      "distance": 0.4,
+      "heading": 0.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.128170216907426,
+        "error_deg": 6.4692341065760415,
+        "projected_y": -0.8824566441440685,
+        "pre_tilt": 32.43761444091797,
+        "post_tilt": 34.52853775024414
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.263482993271487,
+        "error_deg": 7.547298757198807,
+        "projected_y": -1.022520178949509,
+        "pre_tilt": 32.269283294677734,
+        "post_tilt": 36.166046142578125
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18610301,
+      "layout": 3,
+      "distance": 0.4,
+      "heading": 0.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.8082187519594894,
+        "error_deg": 6.260370577460755,
+        "projected_y": -0.6585564925974181,
+        "pre_tilt": 30.577434539794922,
+        "post_tilt": 27.94585418701172
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.034972886394332,
+        "error_deg": 5.958111050276865,
+        "projected_y": -0.6256595807104972,
+        "pre_tilt": 30.417333602905273,
+        "post_tilt": 26.748098373413086
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18610403,
+      "layout": 4,
+      "distance": 0.4,
+      "heading": 60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      },
+      "challenger": {
+        "category": "weak release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 0.14166580486578761,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": 10.583011627197266,
+        "post_tilt": 11.844566345214844
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18610501,
+      "layout": 5,
+      "distance": 0.4,
+      "heading": 60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      },
+      "challenger": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18610603,
+      "layout": 6,
+      "distance": 0.8,
+      "heading": -60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.510964331135747,
+        "error_deg": 2.1192359247905057,
+        "projected_y": -0.2850160819053301,
+        "pre_tilt": 25.533052444458008,
+        "post_tilt": 25.508399963378906
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.360847836162931,
+        "error_deg": 1.9487272031331666,
+        "projected_y": -0.2636703173925452,
+        "pre_tilt": 24.868648529052734,
+        "post_tilt": 26.6722412109375
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18610703,
+      "layout": 7,
+      "distance": 0.8,
+      "heading": -60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 4.4064287719516235,
+        "error_deg": 28.77842383168124,
+        "projected_y": 3.014456232016764,
+        "pre_tilt": 28.137142181396484,
+        "post_tilt": 24.439537048339844
+      },
+      "challenger": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 3.166458178565789,
+        "error_deg": 29.8204228169609,
+        "projected_y": 3.1949223420348343,
+        "pre_tilt": 30.348546981811523,
+        "post_tilt": 35.27771759033203
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18610801,
+      "layout": 8,
+      "distance": 0.8,
+      "heading": 0.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.382560523911231,
+        "error_deg": 3.973528391075926,
+        "projected_y": -0.5334271912001913,
+        "pre_tilt": 23.53342056274414,
+        "post_tilt": 20.70424461364746
+      },
+      "challenger": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18610900,
+      "layout": 9,
+      "distance": 0.8,
+      "heading": 0.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.242429964428518,
+        "error_deg": 7.568933803975613,
+        "projected_y": -0.7931731581939728,
+        "pre_tilt": 29.205915451049805,
+        "post_tilt": 24.929889678955078
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.728569692193393,
+        "error_deg": 1.8793880403116932,
+        "projected_y": -0.19244857683800665,
+        "pre_tilt": 24.341249465942383,
+        "post_tilt": 19.95450782775879
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18611018,
+      "layout": 10,
+      "distance": 0.8,
+      "heading": 60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.496181361879682,
+        "error_deg": 5.58186932106985,
+        "projected_y": -0.7480309883892381,
+        "pre_tilt": 32.33323287963867,
+        "post_tilt": 30.6026611328125
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.1541126324839945,
+        "error_deg": 10.486751211250684,
+        "projected_y": -1.440140477229048,
+        "pre_tilt": 30.618804931640625,
+        "post_tilt": 34.36983871459961
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18611100,
+      "layout": 11,
+      "distance": 0.8,
+      "heading": 60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 3.6633607566258135,
+        "error_deg": 1.5462232820646886,
+        "projected_y": -0.16265219722712143,
+        "pre_tilt": 31.068592071533203,
+        "post_tilt": 28.73512077331543
+      },
+      "challenger": {
+        "category": "other",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 4.347159867302196,
+        "error_deg": 9.170774325421517,
+        "projected_y": -0.971239007847233,
+        "pre_tilt": 24.502639770507812,
+        "post_tilt": 20.736957550048828
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18611200,
+      "layout": 12,
+      "distance": 1.5,
+      "heading": -60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "weak release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 0.9000612830214091,
+        "error_deg": 15.856349606276847,
+        "projected_y": -2.214117055393434,
+        "pre_tilt": 26.04679298400879,
+        "post_tilt": 39.402587890625
+      },
+      "challenger": {
+        "category": "weak release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 0.9516113441340562,
+        "error_deg": 17.532063293840906,
+        "projected_y": -2.463832170839351,
+        "pre_tilt": 27.515460968017578,
+        "post_tilt": 42.89900207519531
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18611305,
+      "layout": 13,
+      "distance": 1.5,
+      "heading": -60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 3.9851748444151283,
+        "error_deg": 3.861409669339616,
+        "projected_y": 0.39743140247117004,
+        "pre_tilt": 22.939939498901367,
+        "post_tilt": 20.63105583190918
+      },
+      "challenger": {
+        "category": "other",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 4.612552161726224,
+        "error_deg": 8.689644877145346,
+        "projected_y": 0.8823990584220197,
+        "pre_tilt": 25.26625633239746,
+        "post_tilt": 24.199424743652344
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18611401,
+      "layout": 14,
+      "distance": 1.5,
+      "heading": 0.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.002161092423469,
+        "error_deg": 2.675165641252021,
+        "projected_y": -0.35942827908738806,
+        "pre_tilt": 35.92709732055664,
+        "post_tilt": 31.917219161987305
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.326801855470839,
+        "error_deg": 5.104181923525066,
+        "projected_y": -0.6880438151540229,
+        "pre_tilt": 39.608829498291016,
+        "post_tilt": 33.62625503540039
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18611514,
+      "layout": 15,
+      "distance": 1.5,
+      "heading": 0.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.834885557817606,
+        "error_deg": 3.4889581133100016,
+        "projected_y": -0.3588740353735925,
+        "pre_tilt": 27.600078582763672,
+        "post_tilt": 22.41233253479004
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.694028680726737,
+        "error_deg": 0.7740284403340415,
+        "projected_y": 0.07776817008550907,
+        "pre_tilt": 25.50495719909668,
+        "post_tilt": 23.208337783813477
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18611600,
+      "layout": 16,
+      "distance": 1.5,
+      "heading": 60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "other",
+        "verified_goal": true,
+        "first": false,
+        "first030": false,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 2.062480534773991,
+        "error_deg": 0.0755086762477539,
+        "projected_y": -0.01036145172780372,
+        "pre_tilt": 21.146982192993164,
+        "post_tilt": 18.37625503540039
+      },
+      "challenger": {
+        "category": "other",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 1.848275104191515,
+        "error_deg": 1.6719636063655856,
+        "projected_y": -0.22980847278565503,
+        "pre_tilt": 20.731477737426758,
+        "post_tilt": 18.62824821472168
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18611708,
+      "layout": 17,
+      "distance": 1.5,
+      "heading": 60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 2.8027239496857943,
+        "error_deg": 3.550913282145345,
+        "projected_y": -0.3764851765880507,
+        "pre_tilt": 27.449132919311523,
+        "post_tilt": 14.443602561950684
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.076616263402222,
+        "error_deg": 3.414754293725094,
+        "projected_y": -0.35082050818496435,
+        "pre_tilt": 24.253005981445312,
+        "post_tilt": 16.552593231201172
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18611800,
+      "layout": 18,
+      "distance": 3.0,
+      "heading": -60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 1.3558146356188294,
+        "error_deg": 16.965599501036802,
+        "projected_y": -2.418156767464177,
+        "pre_tilt": 27.54144287109375,
+        "post_tilt": 33.11289596557617
+      },
+      "challenger": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 0.23730545102001568,
+        "error_deg": 54.95525403824882,
+        "projected_y": null,
+        "pre_tilt": 7.877312183380127,
+        "post_tilt": 26.32087516784668
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18611900,
+      "layout": 19,
+      "distance": 3.0,
+      "heading": -60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "weak release",
+        "verified_goal": true,
+        "first": false,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 0.465415497910167,
+        "error_deg": 14.158708139288143,
+        "projected_y": -1.6311492449775598,
+        "pre_tilt": 29.102970123291016,
+        "post_tilt": 13.29792308807373
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 4.696682886864566,
+        "error_deg": 2.2944981253375785,
+        "projected_y": -0.24084150230433554,
+        "pre_tilt": 15.698514938354492,
+        "post_tilt": 11.235785484313965
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18612011,
+      "layout": 20,
+      "distance": 3.0,
+      "heading": 0.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "weak release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 0.422514101511727,
+        "error_deg": 29.37131517301881,
+        "projected_y": -4.488256769051182,
+        "pre_tilt": 14.832076072692871,
+        "post_tilt": 28.73177719116211
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 4.18770290290534,
+        "error_deg": 7.618641453841154,
+        "projected_y": -1.0253172958727728,
+        "pre_tilt": 26.907136917114258,
+        "post_tilt": 30.372169494628906
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18612107,
+      "layout": 21,
+      "distance": 3.0,
+      "heading": 0.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "weak release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 0.6228339355940603,
+        "error_deg": 10.630438841958357,
+        "projected_y": 1.105292270326679,
+        "pre_tilt": 23.370500564575195,
+        "post_tilt": 16.77238655090332
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 3.140347480816537,
+        "error_deg": 7.299132230857216,
+        "projected_y": 0.7452213518652975,
+        "pre_tilt": 24.716754913330078,
+        "post_tilt": 20.106428146362305
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18612209,
+      "layout": 22,
+      "distance": 3.0,
+      "heading": 60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 2.8517109921210553,
+        "error_deg": 9.01326015916651,
+        "projected_y": -1.2403329213274954,
+        "pre_tilt": 21.7974910736084,
+        "post_tilt": 17.52458381652832
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 2.6581993817891276,
+        "error_deg": 7.353601378074483,
+        "projected_y": -1.0141366727848913,
+        "pre_tilt": 20.636260986328125,
+        "post_tilt": 12.138494491577148
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18612304,
+      "layout": 23,
+      "distance": 3.0,
+      "heading": 60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.195086884663201,
+        "error_deg": 7.490049593556138,
+        "projected_y": -0.7828827471149064,
+        "pre_tilt": 24.40873146057129,
+        "post_tilt": 24.854270935058594
+      },
+      "challenger": {
+        "category": "other",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 3.3264744955679824,
+        "error_deg": 6.0341607765012695,
+        "projected_y": -0.6385421998340479,
+        "pre_tilt": 17.660276412963867,
+        "post_tilt": 13.838010787963867
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18612401,
+      "layout": 0,
+      "distance": 0.4,
+      "heading": -60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 2.2290960114359457,
+        "error_deg": 30.857484861052352,
+        "projected_y": 4.702625803080495,
+        "pre_tilt": 30.94688606262207,
+        "post_tilt": 39.225250244140625
+      },
+      "challenger": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 1.9524111792122967,
+        "error_deg": 39.401300244613225,
+        "projected_y": 6.47029501064483,
+        "pre_tilt": 30.498838424682617,
+        "post_tilt": 39.12871170043945
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18612500,
+      "layout": 1,
+      "distance": 0.4,
+      "heading": -60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 1.6933740700623987,
+        "error_deg": 1.5764611538259277,
+        "projected_y": -0.17014168147093778,
+        "pre_tilt": 26.57377815246582,
+        "post_tilt": 70.51739501953125
+      },
+      "challenger": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18612600,
+      "layout": 2,
+      "distance": 0.4,
+      "heading": 0.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.899658646069477,
+        "error_deg": 5.943567224399285,
+        "projected_y": -0.799279723905038,
+        "pre_tilt": 31.37189292907715,
+        "post_tilt": 28.920799255371094
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.976448975756299,
+        "error_deg": 4.512217445315903,
+        "projected_y": -0.6056778384839872,
+        "pre_tilt": 31.6734561920166,
+        "post_tilt": 27.637603759765625
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18612700,
+      "layout": 3,
+      "distance": 0.4,
+      "heading": 0.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.106340874311097,
+        "error_deg": 3.0139620797559714,
+        "projected_y": -0.31275724147945205,
+        "pre_tilt": 29.628368377685547,
+        "post_tilt": 29.28593635559082
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.386646861284058,
+        "error_deg": 5.254303108483321,
+        "projected_y": -0.556633398734748,
+        "pre_tilt": 29.63448143005371,
+        "post_tilt": 30.05117416381836
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18612802,
+      "layout": 4,
+      "distance": 0.4,
+      "heading": 60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      },
+      "challenger": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18612905,
+      "layout": 5,
+      "distance": 0.4,
+      "heading": 60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 2.156996353188907,
+        "error_deg": 26.802575659140473,
+        "projected_y": -3.366928505301262,
+        "pre_tilt": 29.81155776977539,
+        "post_tilt": 30.913867950439453
+      },
+      "challenger": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 1.8101285788872095,
+        "error_deg": 28.94122702149696,
+        "projected_y": -3.7332950231812303,
+        "pre_tilt": 28.67942237854004,
+        "post_tilt": 34.44352340698242
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18613008,
+      "layout": 6,
+      "distance": 0.8,
+      "heading": -60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.275055692407528,
+        "error_deg": 0.09536179077992141,
+        "projected_y": 0.012772966223468706,
+        "pre_tilt": 21.997644424438477,
+        "post_tilt": 14.096709251403809
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.538783504623726,
+        "error_deg": 3.0867912246028553,
+        "projected_y": -0.4152367791624834,
+        "pre_tilt": 17.826641082763672,
+        "post_tilt": 10.976031303405762
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18613100,
+      "layout": 7,
+      "distance": 0.8,
+      "heading": -60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 2.1819268812019206,
+        "error_deg": 38.603020563611324,
+        "projected_y": 4.298121223830533,
+        "pre_tilt": 28.692373275756836,
+        "post_tilt": 32.42414093017578
+      },
+      "challenger": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 3.2439571291426703,
+        "error_deg": 37.2467665309601,
+        "projected_y": 4.093634310442212,
+        "pre_tilt": 28.777402877807617,
+        "post_tilt": 31.508867263793945
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18613203,
+      "layout": 8,
+      "distance": 0.8,
+      "heading": 0.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.6971977885759975,
+        "error_deg": 6.4711510643164925,
+        "projected_y": -0.8630246548170541,
+        "pre_tilt": 29.504127502441406,
+        "post_tilt": 28.5426082611084
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.181701554231637,
+        "error_deg": 5.225069688010087,
+        "projected_y": -0.6949091948533132,
+        "pre_tilt": 29.501449584960938,
+        "post_tilt": 26.22884750366211
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18613309,
+      "layout": 9,
+      "distance": 0.8,
+      "heading": 0.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.830783188040707,
+        "error_deg": 4.871526866038217,
+        "projected_y": -0.5065626538115655,
+        "pre_tilt": 21.16362762451172,
+        "post_tilt": 17.485380172729492
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.868611458724375,
+        "error_deg": 4.229954199703638,
+        "projected_y": -0.43655247487273763,
+        "pre_tilt": 22.409196853637695,
+        "post_tilt": 20.389516830444336
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18613400,
+      "layout": 10,
+      "distance": 0.8,
+      "heading": 60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "other",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 4.907559113409785,
+        "error_deg": 7.562107436846883,
+        "projected_y": -1.0160358307279582,
+        "pre_tilt": 28.30145835876465,
+        "post_tilt": 26.29970932006836
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.862514345577569,
+        "error_deg": 2.4897432438093006,
+        "projected_y": -0.3286919972968868,
+        "pre_tilt": 29.568235397338867,
+        "post_tilt": 26.797788619995117
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18613501,
+      "layout": 11,
+      "distance": 0.8,
+      "heading": 60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.770472711504009,
+        "error_deg": 0.423399167460185,
+        "projected_y": -0.04247268602280907,
+        "pre_tilt": 25.832374572753906,
+        "post_tilt": 21.954633712768555
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.337932606971151,
+        "error_deg": 8.592534106885854,
+        "projected_y": -0.8878421621620748,
+        "pre_tilt": 25.595882415771484,
+        "post_tilt": 22.564943313598633
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18613601,
+      "layout": 12,
+      "distance": 1.5,
+      "heading": -60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 4.487537610688461,
+        "error_deg": 2.3204602964849004,
+        "projected_y": -0.3103862236607542,
+        "pre_tilt": 27.18360710144043,
+        "post_tilt": 27.802671432495117
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 3.226625393072496,
+        "error_deg": 2.732991896570658,
+        "projected_y": -0.37280970838787403,
+        "pre_tilt": 26.931522369384766,
+        "post_tilt": 25.270984649658203
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18613709,
+      "layout": 13,
+      "distance": 1.5,
+      "heading": -60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 4.126610496159369,
+        "error_deg": 4.305756014162213,
+        "projected_y": -0.45316369298941583,
+        "pre_tilt": 24.794729232788086,
+        "post_tilt": 16.66427230834961
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.465497612606955,
+        "error_deg": 0.8740281928945168,
+        "projected_y": 0.08892097177253133,
+        "pre_tilt": 22.940288543701172,
+        "post_tilt": 19.80929183959961
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18613804,
+      "layout": 14,
+      "distance": 1.5,
+      "heading": 0.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 6.211567543413782,
+        "error_deg": 5.63432252804436,
+        "projected_y": -0.7617785273324744,
+        "pre_tilt": 28.462276458740234,
+        "post_tilt": 25.205434799194336
+      },
+      "challenger": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 2.4538419678487604,
+        "error_deg": 1.5088186642526502,
+        "projected_y": -0.2036466496761874,
+        "pre_tilt": 27.730083465576172,
+        "post_tilt": 42.99015808105469
+      }
+    },
+    {
+      "panel": "mixed-a",
+      "seed": 18613900,
+      "layout": 15,
+      "distance": 1.5,
+      "heading": 0.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.9938793965974595,
+        "error_deg": 1.9646905542564936,
+        "projected_y": 0.1943553314221118,
+        "pre_tilt": 32.335838317871094,
+        "post_tilt": 29.488937377929688
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 2.739100320328713,
+        "error_deg": 2.8934677813508065,
+        "projected_y": -0.3073438745716086,
+        "pre_tilt": 25.99891471862793,
+        "post_tilt": 16.431137084960938
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18650000,
+      "layout": 0,
+      "distance": 0.4,
+      "heading": -60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 1.6703591434366054,
+        "error_deg": 1.3439344454920703,
+        "projected_y": 0.18713967449196653,
+        "pre_tilt": 28.31134796142578,
+        "post_tilt": 34.218467712402344
+      },
+      "challenger": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 1.363284102982843,
+        "error_deg": 3.4463831906685902,
+        "projected_y": 0.48083038371009845,
+        "pre_tilt": 28.998991012573242,
+        "post_tilt": 47.611209869384766
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18650106,
+      "layout": 1,
+      "distance": 0.4,
+      "heading": -60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      },
+      "challenger": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18650200,
+      "layout": 2,
+      "distance": 0.4,
+      "heading": 0.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.716390656140012,
+        "error_deg": 5.511075918977206,
+        "projected_y": -0.7440288830773251,
+        "pre_tilt": 32.034820556640625,
+        "post_tilt": 27.728879928588867
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.953244778394842,
+        "error_deg": 4.42983787243308,
+        "projected_y": -0.5970275609732285,
+        "pre_tilt": 32.24241638183594,
+        "post_tilt": 28.17447853088379
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18650302,
+      "layout": 3,
+      "distance": 0.4,
+      "heading": 0.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.378583790355649,
+        "error_deg": 4.557236771571675,
+        "projected_y": -0.4698119591418317,
+        "pre_tilt": 30.587181091308594,
+        "post_tilt": 28.160625457763672
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.975918176379649,
+        "error_deg": 5.751677835010393,
+        "projected_y": -0.5997055486726237,
+        "pre_tilt": 30.462495803833008,
+        "post_tilt": 26.542285919189453
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18650403,
+      "layout": 4,
+      "distance": 0.4,
+      "heading": 60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 0.3106477712979535,
+        "error_deg": 12.611139021259543,
+        "projected_y": -1.788110429662418,
+        "pre_tilt": 11.94556713104248,
+        "post_tilt": 25.014753341674805
+      },
+      "challenger": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18650503,
+      "layout": 5,
+      "distance": 0.4,
+      "heading": 60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      },
+      "challenger": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18650601,
+      "layout": 6,
+      "distance": 0.8,
+      "heading": -60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.42967236855588,
+        "error_deg": 1.6697252819978825,
+        "projected_y": -0.2220073979157424,
+        "pre_tilt": 24.026948928833008,
+        "post_tilt": 20.159984588623047
+      },
+      "challenger": {
+        "category": "other",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.764835560250963,
+        "error_deg": 8.763439571132249,
+        "projected_y": 1.1815973434457974,
+        "pre_tilt": 23.826581954956055,
+        "post_tilt": 16.038673400878906
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18650700,
+      "layout": 7,
+      "distance": 0.8,
+      "heading": -60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 3.870200058107933,
+        "error_deg": 35.47871323437312,
+        "projected_y": 3.807188589252946,
+        "pre_tilt": 24.289304733276367,
+        "post_tilt": 22.999988555908203
+      },
+      "challenger": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 3.7488716466156764,
+        "error_deg": 33.31080195479158,
+        "projected_y": 3.563883219836101,
+        "pre_tilt": 26.882343292236328,
+        "post_tilt": 26.379812240600586
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18650801,
+      "layout": 8,
+      "distance": 0.8,
+      "heading": 0.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "other",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.143221859690035,
+        "error_deg": 9.059228978354264,
+        "projected_y": -1.2250925689745142,
+        "pre_tilt": 31.40726089477539,
+        "post_tilt": 28.052906036376953
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.492881980101719,
+        "error_deg": 7.079996972183445,
+        "projected_y": -0.9491363046894958,
+        "pre_tilt": 30.703693389892578,
+        "post_tilt": 27.499778747558594
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18650904,
+      "layout": 9,
+      "distance": 0.8,
+      "heading": 0.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.408252872930547,
+        "error_deg": 5.036605984428422,
+        "projected_y": -0.5270386354260248,
+        "pre_tilt": 18.573389053344727,
+        "post_tilt": 19.854721069335938
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 4.70864919566459,
+        "error_deg": 5.958183584617677,
+        "projected_y": -0.6266327214198597,
+        "pre_tilt": 18.175724029541016,
+        "post_tilt": 20.433473587036133
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18651004,
+      "layout": 10,
+      "distance": 0.8,
+      "heading": 60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.616938813260061,
+        "error_deg": 7.519806238410256,
+        "projected_y": -1.011095711590183,
+        "pre_tilt": 32.958499908447266,
+        "post_tilt": 30.516511917114258
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.4227331911662535,
+        "error_deg": 7.58232972927637,
+        "projected_y": -1.0260366214104724,
+        "pre_tilt": 32.34568786621094,
+        "post_tilt": 30.346256256103516
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18651102,
+      "layout": 11,
+      "distance": 0.8,
+      "heading": 60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 3.3642489818011114,
+        "error_deg": 22.506412232637746,
+        "projected_y": -2.6356614562077447,
+        "pre_tilt": 23.643417358398438,
+        "post_tilt": 25.325544357299805
+      },
+      "challenger": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 2.1665713464063447,
+        "error_deg": 6.9785721484084755,
+        "projected_y": -0.7441681365628423,
+        "pre_tilt": 26.40062713623047,
+        "post_tilt": 26.241315841674805
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18651200,
+      "layout": 12,
+      "distance": 1.5,
+      "heading": -60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "weak release",
+        "verified_goal": true,
+        "first": false,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 0.5657084525847307,
+        "error_deg": 23.46462326952045,
+        "projected_y": -3.4583380761861604,
+        "pre_tilt": 33.11068344116211,
+        "post_tilt": 31.94732666015625
+      },
+      "challenger": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 0.8655067231230652,
+        "error_deg": 30.645264619393135,
+        "projected_y": -4.71692974875992,
+        "pre_tilt": 27.66045379638672,
+        "post_tilt": 34.42666244506836
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18651302,
+      "layout": 13,
+      "distance": 1.5,
+      "heading": -60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.391384408197734,
+        "error_deg": 3.731993361688197,
+        "projected_y": 0.37597853055394337,
+        "pre_tilt": 28.180099487304688,
+        "post_tilt": 25.22181510925293
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.590920640389829,
+        "error_deg": 3.3479160494931652,
+        "projected_y": 0.3362035843624557,
+        "pre_tilt": 28.330286026000977,
+        "post_tilt": 25.25735092163086
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18651400,
+      "layout": 14,
+      "distance": 1.5,
+      "heading": 0.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 2.6911320160249597,
+        "error_deg": 10.31514881541449,
+        "projected_y": -1.4319455906661984,
+        "pre_tilt": 29.644542694091797,
+        "post_tilt": 35.58892822265625
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 4.246306448909385,
+        "error_deg": 7.227413047245551,
+        "projected_y": -0.9858473819909814,
+        "pre_tilt": 28.705974578857422,
+        "post_tilt": 29.26482582092285
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18651502,
+      "layout": 15,
+      "distance": 1.5,
+      "heading": 0.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "other",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.48762757472355,
+        "error_deg": 5.764384374577625,
+        "projected_y": -0.6074916197945743,
+        "pre_tilt": 28.93651580810547,
+        "post_tilt": 25.924007415771484
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 2.956095814862702,
+        "error_deg": 10.427856863885637,
+        "projected_y": -1.1351416659881153,
+        "pre_tilt": 18.996530532836914,
+        "post_tilt": 14.332085609436035
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18651600,
+      "layout": 16,
+      "distance": 1.5,
+      "heading": 60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 3.3531406373486665,
+        "error_deg": 2.551669076244898,
+        "projected_y": 0.3439096801741217,
+        "pre_tilt": 25.160619735717773,
+        "post_tilt": 26.41400146484375
+      },
+      "challenger": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18651702,
+      "layout": 17,
+      "distance": 1.5,
+      "heading": 60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.225596247373715,
+        "error_deg": 6.932142707105232,
+        "projected_y": -0.7380184029356729,
+        "pre_tilt": 26.95217514038086,
+        "post_tilt": 17.89061737060547
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.7866874387932885,
+        "error_deg": 3.219833259745793,
+        "projected_y": -0.33303269991608686,
+        "pre_tilt": 32.97346115112305,
+        "post_tilt": 14.248088836669922
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18651805,
+      "layout": 18,
+      "distance": 3.0,
+      "heading": -60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 2.8843251771868585,
+        "error_deg": 0.36444566305421694,
+        "projected_y": -0.04965647401340435,
+        "pre_tilt": 28.781400680541992,
+        "post_tilt": 36.304542541503906
+      },
+      "challenger": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 4.85682091242203,
+        "error_deg": 3.7143805656268287,
+        "projected_y": -0.5051735385376428,
+        "pre_tilt": 25.702178955078125,
+        "post_tilt": 23.311067581176758
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18651901,
+      "layout": 19,
+      "distance": 3.0,
+      "heading": -60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.286646949315461,
+        "error_deg": 3.190858484576387,
+        "projected_y": -0.3276226864710533,
+        "pre_tilt": 29.92368507385254,
+        "post_tilt": 27.953811645507812
+      },
+      "challenger": {
+        "category": "weak release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": true,
+        "post_fall": false,
+        "speed": 0.6371990294301836,
+        "error_deg": 14.977824356494237,
+        "projected_y": 1.5457555845614435,
+        "pre_tilt": 9.02499771118164,
+        "post_tilt": 24.027250289916992
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18652002,
+      "layout": 20,
+      "distance": 3.0,
+      "heading": 0.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "weak release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 0.7597878400139818,
+        "error_deg": 11.615281975959054,
+        "projected_y": 1.6333638786276643,
+        "pre_tilt": 15.473374366760254,
+        "post_tilt": 22.649572372436523
+      },
+      "challenger": {
+        "category": "weak release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": true,
+        "post_fall": false,
+        "speed": 0.2711764194548478,
+        "error_deg": 20.991315710394826,
+        "projected_y": 3.0624148251878056,
+        "pre_tilt": 19.977001190185547,
+        "post_tilt": 20.035446166992188
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18652102,
+      "layout": 21,
+      "distance": 3.0,
+      "heading": 0.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.504430963891379,
+        "error_deg": 2.1331626124273146,
+        "projected_y": -0.21929288816825676,
+        "pre_tilt": 29.959949493408203,
+        "post_tilt": 26.095951080322266
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 4.430874312359662,
+        "error_deg": 3.428474288256749,
+        "projected_y": 0.3527188031819889,
+        "pre_tilt": 30.140300750732422,
+        "post_tilt": 25.393455505371094
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18652202,
+      "layout": 22,
+      "distance": 3.0,
+      "heading": 60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "other",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 2.405219138941682,
+        "error_deg": 8.965970146306441,
+        "projected_y": -1.2344608905459165,
+        "pre_tilt": 22.553754806518555,
+        "post_tilt": 30.357423782348633
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.548735138422602,
+        "error_deg": 4.973392379257085,
+        "projected_y": -0.6718741025524951,
+        "pre_tilt": 22.04755401611328,
+        "post_tilt": 13.740638732910156
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18652303,
+      "layout": 23,
+      "distance": 3.0,
+      "heading": 60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.422489337736697,
+        "error_deg": 5.820098777541113,
+        "projected_y": -0.6079763638055031,
+        "pre_tilt": 25.629165649414062,
+        "post_tilt": 24.808155059814453
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.635032771477206,
+        "error_deg": 6.433265631701401,
+        "projected_y": -0.6766518697862656,
+        "pre_tilt": 24.05362319946289,
+        "post_tilt": 23.276029586791992
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18652405,
+      "layout": 0,
+      "distance": 0.4,
+      "heading": -60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 1.3907824643695013,
+        "error_deg": 8.212199669394137,
+        "projected_y": 1.146982850156648,
+        "pre_tilt": 28.440628051757812,
+        "post_tilt": 28.503738403320312
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 1.4769504861154024,
+        "error_deg": 1.7944909620442626,
+        "projected_y": 0.24910478012904552,
+        "pre_tilt": 28.283647537231445,
+        "post_tilt": 32.58833312988281
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18652501,
+      "layout": 1,
+      "distance": 0.4,
+      "heading": -60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 1.0224077005864887,
+        "error_deg": 17.268680762675864,
+        "projected_y": 1.8192091551761713,
+        "pre_tilt": 22.96719741821289,
+        "post_tilt": 22.672698974609375
+      },
+      "challenger": {
+        "category": "weak release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 0.7098235563560898,
+        "error_deg": 30.269057922338696,
+        "projected_y": 3.279627635085851,
+        "pre_tilt": 24.56471061706543,
+        "post_tilt": 17.02181053161621
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18652603,
+      "layout": 2,
+      "distance": 0.4,
+      "heading": 0.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.73510820502706,
+        "error_deg": 5.747196633054937,
+        "projected_y": -0.7750723245715853,
+        "pre_tilt": 32.188602447509766,
+        "post_tilt": 30.13344383239746
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.584591865169791,
+        "error_deg": 5.307200996320442,
+        "projected_y": -0.713097354462262,
+        "pre_tilt": 32.489925384521484,
+        "post_tilt": 29.461036682128906
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18652701,
+      "layout": 3,
+      "distance": 0.4,
+      "heading": 0.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 4.9153464048113555,
+        "error_deg": 2.765679027437036,
+        "projected_y": -0.2902799620402372,
+        "pre_tilt": 29.509397506713867,
+        "post_tilt": 26.24017333984375
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.580444546707717,
+        "error_deg": 3.029531084303182,
+        "projected_y": -0.3155653040007922,
+        "pre_tilt": 30.139915466308594,
+        "post_tilt": 32.064414978027344
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18652801,
+      "layout": 4,
+      "distance": 0.4,
+      "heading": 60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      },
+      "challenger": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18652904,
+      "layout": 5,
+      "distance": 0.4,
+      "heading": 60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      },
+      "challenger": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18653007,
+      "layout": 6,
+      "distance": 0.8,
+      "heading": -60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.091272820565203,
+        "error_deg": 3.0821740993604654,
+        "projected_y": -0.4127351627268433,
+        "pre_tilt": 24.23169708251953,
+        "post_tilt": 19.464004516601562
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.340460309601189,
+        "error_deg": 1.404936407489459,
+        "projected_y": 0.1872674425798362,
+        "pre_tilt": 27.91575050354004,
+        "post_tilt": 21.068832397460938
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18653102,
+      "layout": 7,
+      "distance": 0.8,
+      "heading": -60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 4.503796251737892,
+        "error_deg": 26.33387585623428,
+        "projected_y": 2.7404991192900265,
+        "pre_tilt": 28.917909622192383,
+        "post_tilt": 28.753250122070312
+      },
+      "challenger": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 3.9901504681969544,
+        "error_deg": 30.21798221985624,
+        "projected_y": 3.195075192545384,
+        "pre_tilt": 28.152006149291992,
+        "post_tilt": 26.319549560546875
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18653206,
+      "layout": 8,
+      "distance": 0.8,
+      "heading": 0.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 7.9336834835381325,
+        "error_deg": 8.065270718220734,
+        "projected_y": -1.0718585162553098,
+        "pre_tilt": 29.537397384643555,
+        "post_tilt": 28.057392120361328
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 8.199880495251902,
+        "error_deg": 3.0691563801672213,
+        "projected_y": -0.4040703194436923,
+        "pre_tilt": 30.462419509887695,
+        "post_tilt": 26.258974075317383
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18653303,
+      "layout": 9,
+      "distance": 0.8,
+      "heading": 0.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 5.035036423862746,
+        "error_deg": 4.084538088220412,
+        "projected_y": -0.42895330059515413,
+        "pre_tilt": 14.985441207885742,
+        "post_tilt": 21.19023895263672
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.063693806056825,
+        "error_deg": 2.6193218231783684,
+        "projected_y": -0.2703221288192531,
+        "pre_tilt": 21.468645095825195,
+        "post_tilt": 24.97511863708496
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18653402,
+      "layout": 10,
+      "distance": 0.8,
+      "heading": 60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 3.04352762230379,
+        "error_deg": 3.9702934674176573,
+        "projected_y": -0.5413103361709442,
+        "pre_tilt": 28.706607818603516,
+        "post_tilt": 36.698753356933594
+      },
+      "challenger": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 3.1853306977125246,
+        "error_deg": 5.747887848959904,
+        "projected_y": -0.7851673876945063,
+        "pre_tilt": 28.88129997253418,
+        "post_tilt": 32.28776931762695
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18653514,
+      "layout": 11,
+      "distance": 0.8,
+      "heading": 60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "weak release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 0.9378292715336982,
+        "error_deg": 39.74834995556983,
+        "projected_y": -5.82603975668698,
+        "pre_tilt": 20.94012451171875,
+        "post_tilt": 31.9970703125
+      },
+      "challenger": {
+        "category": "weak release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 0.6083045637067559,
+        "error_deg": 46.48746288569363,
+        "projected_y": -7.731576743249003,
+        "pre_tilt": 22.137248992919922,
+        "post_tilt": 36.159095764160156
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18653602,
+      "layout": 12,
+      "distance": 1.5,
+      "heading": -60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 3.843477626225836,
+        "error_deg": 0.144803668200368,
+        "projected_y": -0.019611299956621888,
+        "pre_tilt": 25.989736557006836,
+        "post_tilt": 19.616071701049805
+      },
+      "challenger": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 2.8256363455577946,
+        "error_deg": 1.4610313498026097,
+        "projected_y": 0.1977976841856863,
+        "pre_tilt": 27.9652099609375,
+        "post_tilt": 25.120466232299805
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18653704,
+      "layout": 13,
+      "distance": 1.5,
+      "heading": -60.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "other",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.779108470493606,
+        "error_deg": 13.057486976175626,
+        "projected_y": 1.2906305657101038,
+        "pre_tilt": 29.367475509643555,
+        "post_tilt": 26.855117797851562
+      },
+      "challenger": {
+        "category": "wide release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 6.1843141900925,
+        "error_deg": 15.392137045206571,
+        "projected_y": 1.5311372466397841,
+        "pre_tilt": 28.950035095214844,
+        "post_tilt": 24.286083221435547
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18653806,
+      "layout": 14,
+      "distance": 1.5,
+      "heading": 0.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ],
+      "starting": {
+        "category": "weak release",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "out",
+        "contact": true,
+        "post_fall": false,
+        "speed": 0.687020478447364,
+        "error_deg": 51.964598361580414,
+        "projected_y": 10.211999925078574,
+        "pre_tilt": 27.241260528564453,
+        "post_tilt": 41.54254913330078
+      },
+      "challenger": {
+        "category": "contact then fall",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "fall",
+        "contact": true,
+        "post_fall": true,
+        "speed": 3.1585016951071467,
+        "error_deg": 1.2829770518032717,
+        "projected_y": -0.17623711394404287,
+        "pre_tilt": 29.773216247558594,
+        "post_tilt": 24.244766235351562
+      }
+    },
+    {
+      "panel": "mixed-b",
+      "seed": 18653900,
+      "layout": 15,
+      "distance": 1.5,
+      "heading": 0.0,
+      "ball_xy": [
+        1.0,
+        1.0
+      ],
+      "starting": {
+        "category": "first-strike goal",
+        "verified_goal": true,
+        "first": true,
+        "first030": true,
+        "terminal": "goal",
+        "contact": true,
+        "post_fall": false,
+        "speed": 2.5691361216599184,
+        "error_deg": 6.447481327942826,
+        "projected_y": -0.679488168158231,
+        "pre_tilt": 27.820100784301758,
+        "post_tilt": 27.340635299682617
+      },
+      "challenger": {
+        "category": "no foot contact",
+        "verified_goal": false,
+        "first": false,
+        "first030": false,
+        "terminal": "evaluation_horizon",
+        "contact": false,
+        "post_fall": false,
+        "speed": null,
+        "error_deg": null,
+        "projected_y": null,
+        "pre_tilt": null,
+        "post_tilt": null
+      }
+    }
+  ]
+}
