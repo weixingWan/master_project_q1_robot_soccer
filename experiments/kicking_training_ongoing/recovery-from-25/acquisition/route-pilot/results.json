@@ -1,0 +1,140 @@
+{
+  "parent": {
+    "goals": 14,
+    "falls": 4,
+    "by_distance": {
+      "0.4": {
+        "goals": 5,
+        "n": 7
+      },
+      "0.8": {
+        "goals": 1,
+        "n": 9
+      },
+      "1.5": {
+        "goals": 6,
+        "n": 7
+      },
+      "3": {
+        "goals": 2,
+        "n": 7
+      }
+    },
+    "vs": {
+      "parent": {
+        "rescued": 0,
+        "lost": 0
+      },
+      "causal-recovery": {
+        "rescued": 5,
+        "lost": 6
+      }
+    }
+  },
+  "causal-recovery": {
+    "goals": 15,
+    "falls": 4,
+    "by_distance": {
+      "0.4": {
+        "goals": 4,
+        "n": 7
+      },
+      "0.8": {
+        "goals": 4,
+        "n": 9
+      },
+      "1.5": {
+        "goals": 6,
+        "n": 7
+      },
+      "3": {
+        "goals": 1,
+        "n": 7
+      }
+    },
+    "vs": {
+      "parent": {
+        "rescued": 6,
+        "lost": 5
+      },
+      "causal-recovery": {
+        "rescued": 0,
+        "lost": 0
+      }
+    }
+  },
+  "range-window": {
+    "goals": 17,
+    "falls": 6,
+    "by_distance": {
+      "0.4": {
+        "goals": 3,
+        "n": 7,
+        "mean_challenger_weight_first_second": 0.5477309655919196
+      },
+      "0.8": {
+        "goals": 6,
+        "n": 9,
+        "mean_challenger_weight_first_second": 0.624936595985547
+      },
+      "1.5": {
+        "goals": 6,
+        "n": 7,
+        "mean_challenger_weight_first_second": 0.359945183382771
+      },
+      "3": {
+        "goals": 2,
+        "n": 7,
+        "mean_challenger_weight_first_second": 0.7185321529186586
+      }
+    },
+    "vs": {
+      "parent": {
+        "rescued": 7,
+        "lost": 4
+      },
+      "causal-recovery": {
+        "rescued": 4,
+        "lost": 2
+      }
+    },
+    "first_strike_goals": 17
+  },
+  "range-hold": {
+    "goals": 16,
+    "falls": 5,
+    "by_distance": {
+      "0.4": {
+        "goals": 3,
+        "n": 7,
+        "mean_challenger_weight_first_second": 0.4911692170569722
+      },
+      "0.8": {
+        "goals": 5,
+        "n": 9,
+        "mean_challenger_weight_first_second": 0.6235451341981203
+      },
+      "1.5": {
+        "goals": 6,
+        "n": 7,
+        "mean_challenger_weight_first_second": 0.2206480378677849
+      },
+      "3": {
+        "goals": 2,
+        "n": 7,
+        "mean_challenger_weight_first_second": 0.7108552320247876
+      }
+    },
+    "vs": {
+      "parent": {
+        "rescued": 5,
+        "lost": 3
+      },
+      "causal-recovery": {
+        "rescued": 3,
+        "lost": 2
+      }
+    },
+    "first_strike_goals": 16
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "training_seed_count": 336,
+  "calibration_seed_count": 67,
+  "frames": 21944,
+  "fitted_first_approach_frames": 5684,
+  "calibrated_frames": 1018,
+  "temperature": 0.9500000000000003,
+  "range_intervals_by_seen_count": [
+    {
+      "frames": 1201,
+      "median_abs_m": 0.35329852444986576,
+      "abs90_m": 2.882037520586187,
+      "first_range_accuracy": null
+    },
+    {
+      "frames": 276,
+      "median_abs_m": 0.17200833402554433,
+      "abs90_m": 0.7025322383993704,
+      "first_range_accuracy": null
+    },
+    {
+      "frames": 270,
+      "median_abs_m": 0.241991607363229,
+      "abs90_m": 0.6470577689193923,
+      "first_range_accuracy": 0.9117647058823529
+    },
+    {
+      "frames": 1796,
+      "median_abs_m": 0.20186150514967882,
+      "abs90_m": 1.1175073417616679,
+      "first_range_accuracy": 0.9778869778869779
+    }
+  ],
+  "class_counts": [
+    1544,
+    1628,
+    613,
+    1899
+  ]
+}
