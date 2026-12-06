@@ -1,0 +1,166 @@
+{
+  "sha256": "6664bd2485ea1ad72f53765d0147de7b346e58a19ca27c70cffb46324286cc0d",
+  "reproduced": 48,
+  "first_bout_only_goals": {
+    "0.1": 26,
+    "0.3": 27
+  },
+  "goals": 28,
+  "release": {
+    "goals": {
+      "episodes": 28,
+      "contacted": 28,
+      "all_measurable_speed_m_s": {
+        "n": 28,
+        "q25": 4.437,
+        "median": 6.315,
+        "q75": 7.268
+      },
+      "moving_speed_m_s": {
+        "n": 28,
+        "q25": 4.437,
+        "median": 6.315,
+        "q75": 7.268
+      },
+      "moving_heading_error_deg": {
+        "n": 28,
+        "q25": 2.317,
+        "median": 3.866,
+        "q75": 5.961
+      }
+    },
+    "all_failures": {
+      "episodes": 20,
+      "contacted": 19,
+      "all_measurable_speed_m_s": {
+        "n": 19,
+        "q25": 1.112,
+        "median": 3.21,
+        "q75": 4.399
+      },
+      "moving_speed_m_s": {
+        "n": 19,
+        "q25": 1.112,
+        "median": 3.21,
+        "q75": 4.399
+      },
+      "moving_heading_error_deg": {
+        "n": 19,
+        "q25": 9.941,
+        "median": 13.44,
+        "q75": 27.38
+      }
+    },
+    "evaluation_horizon": {
+      "episodes": 1,
+      "contacted": 0,
+      "all_measurable_speed_m_s": {
+        "n": 0
+      },
+      "moving_speed_m_s": {
+        "n": 0
+      },
+      "moving_heading_error_deg": {
+        "n": 0
+      }
+    },
+    "fall": {
+      "episodes": 11,
+      "contacted": 11,
+      "all_measurable_speed_m_s": {
+        "n": 11,
+        "q25": 1.112,
+        "median": 2.978,
+        "q75": 3.941
+      },
+      "moving_speed_m_s": {
+        "n": 11,
+        "q25": 1.112,
+        "median": 2.978,
+        "q75": 3.941
+      },
+      "moving_heading_error_deg": {
+        "n": 11,
+        "q25": 8.763,
+        "median": 10.978,
+        "q75": 19.176
+      }
+    },
+    "out": {
+      "episodes": 8,
+      "contacted": 8,
+      "all_measurable_speed_m_s": {
+        "n": 8,
+        "q25": 1.121,
+        "median": 3.758,
+        "q75": 4.867
+      },
+      "moving_speed_m_s": {
+        "n": 8,
+        "q25": 1.121,
+        "median": 3.758,
+        "q75": 4.867
+      },
+      "moving_heading_error_deg": {
+        "n": 8,
+        "q25": 12.951,
+        "median": 22.236,
+        "q75": 31.431
+      }
+    }
+  },
+  "opportunities": {
+    "all_failures": 20,
+    "no_initial_contact": 1,
+    "primary": 5,
+    "affected_seeds": [
+      16291600,
+      16292600,
+      16293702,
+      16295400,
+      16295801
+    ],
+    "before_next_bout": 3,
+    "any_speed": 6,
+    "slow_le_0_2": 0,
+    "rolling_0_2_to_0_75": 5,
+    "over_0_75": 1,
+    "both_slow_and_rolling": 0,
+    "by_cause": {
+      "evaluation_horizon": [
+        0,
+        1
+      ],
+      "fall": [
+        3,
+        11
+      ],
+      "out": [
+        2,
+        8
+      ]
+    },
+    "sensitivity": {
+      "0.75m_0.25mps": 0,
+      "0.75m_0.5mps": 2,
+      "0.75m_0.75mps": 5,
+      "0.75m_1.5mps": 5,
+      "0.75m_3mps": 5,
+      "1m_0.25mps": 0,
+      "1m_0.5mps": 2,
+      "1m_0.75mps": 5,
+      "1m_1.5mps": 6,
+      "1m_3mps": 6,
+      "1.5m_0.25mps": 0,
+      "1.5m_0.5mps": 2,
+      "1.5m_0.75mps": 5,
+      "1.5m_1.5mps": 6,
+      "1.5m_3mps": 6
+    }
+  },
+  "measurement": {
+    "release": "Mean horizontal ball velocity over first 40ms free after initial bout. Relative to vector from ball to goal center. Heading is absolute and suppressed for speed below 0.20 m/s.",
+    "opportunity": ">=0.50s after release, in play and upright by course bounds; no foot contact; robot\u2013ball horizontal distance <= threshold and horizontal speed <= cap continuously for 0.20s. Primary thresholds 1.0m and 0.75m/s. Counts episodes, not events.",
+    "bout": "New bout starts after >=0.10s or >=0.30s off ball. Crossing is the first entry into the goal mouth."
+  }
+}

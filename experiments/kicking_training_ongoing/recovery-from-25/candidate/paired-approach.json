@@ -1,0 +1,26 @@
+{
+  "panel": "mixed",
+  "seed": 16601007,
+  "layout": 10,
+  "perturbation": {
+    "seed": 16601007,
+    "case_id": "private",
+    "position_offset_xy_m": [
+      -0.014123445709641587,
+      0.04396473628876418
+    ],
+    "yaw_offset_deg": 1.9945756318680594
+  },
+  "parent": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "candidate": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79",
+  "frames": 181,
+  "clip_seconds": 9.05,
+  "terminal": [
+    "evaluation_horizon",
+    "goal"
+  ],
+  "max_segment_s": 8.0,
+  "selection": "most improved close-right held-out example by goal, then contact, then goalward travel",
+  "codec": "H.264 yuv420p",
+  "full_decode_verified": true
+}

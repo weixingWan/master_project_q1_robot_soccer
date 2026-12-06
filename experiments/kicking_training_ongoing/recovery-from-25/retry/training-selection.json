@@ -1,0 +1,55 @@
+{
+  "fit": {
+    "retry-linear-soft": {
+      "n": 24,
+      "goals": 11,
+      "falls": 6,
+      "foot_contacts": 20,
+      "repeated_before_goal": 3,
+      "repeat_verified_goals": 1,
+      "weak_first": 4,
+      "weak_first_repeat_goals": 0
+    },
+    "retry-linear": {
+      "n": 24,
+      "goals": 7,
+      "falls": 6,
+      "foot_contacts": 20,
+      "repeated_before_goal": 5,
+      "repeat_verified_goals": 2,
+      "weak_first": 7,
+      "weak_first_repeat_goals": 2
+    },
+    "retry-phase-soft": {
+      "n": 24,
+      "goals": 12,
+      "falls": 2,
+      "foot_contacts": 21,
+      "repeated_before_goal": 5,
+      "repeat_verified_goals": 1,
+      "weak_first": 6,
+      "weak_first_repeat_goals": 1
+    },
+    "retry-phase": {
+      "n": 24,
+      "goals": 9,
+      "falls": 10,
+      "foot_contacts": 22,
+      "repeated_before_goal": 2,
+      "repeat_verified_goals": 1,
+      "weak_first": 8,
+      "weak_first_repeat_goals": 1
+    }
+  },
+  "base": {
+    "n": 24,
+    "goals": 8,
+    "falls": 7,
+    "foot_contacts": 21,
+    "repeated_before_goal": 4,
+    "repeat_verified_goals": 2,
+    "weak_first": 10,
+    "weak_first_repeat_goals": 2
+  },
+  "winner": "retry-linear"
+}

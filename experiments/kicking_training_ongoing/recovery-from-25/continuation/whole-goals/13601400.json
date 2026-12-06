@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "nq": 36,
+  "nv": 34,
+  "substeps": 10,
+  "physics_dt": 0.002,
+  "control_dt": 0.02,
+  "steps": 669,
+  "duration_s": 13.380000000001138,
+  "first_touch_s": 1.428000000000001,
+  "post_touch_max_progress_m": 7.960854235395644,
+  "ball_goal_net_progress_m": 7.499841430517116,
+  "ball_delay_steps": 6,
+  "spawn_group": 1,
+  "termination": "goal",
+  "task_success": true,
+  "verified_success": true,
+  "policy_imitation_eligible": true,
+  "contact": true,
+  "effective_kick": true,
+  "recovered_after_touch": true,
+  "timeout": false,
+  "failure": false,
+  "terminated": true,
+  "truncated": false,
+  "split": "train",
+  "seed": 13601400,
+  "layout": 8,
+  "base_case_index": 8,
+  "reset_protocol": "course_v3_ball_offset",
+  "collecting_actor": "protected-25 plus training-only timed approach",
+  "origin_sha256": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "teacher_sha256": "66faa8a2e8c9f4064477d5cb422bb14265996343e462ee4424a648de6ce9d65e",
+  "instructor": {
+    "task": "kicking",
+    "case_id": "training-continuation",
+    "seed": 13601400,
+    "initial_conditions": {
+      "base_case": {
+        "distance": 0.8,
+        "heading_degrees": 0.0,
+        "ball_xy": [
+          -1.0,
+          0.0
+        ]
+      },
+      "position_offset_xy_m": [
+        -0.0028471514462469574,
+        0.04118345519827993
+      ],
+      "yaw_offset_deg": -2.078719048627633,
+      "robot_xy": [
+        -1.8028365587167665,
+        0.045300281034128864
+      ],
+      "ball_xy": [
+        -1.002847151446247,
+        0.04118345519827993
+      ]
+    },
+    "success": true,
+    "verified_success": true,
+    "effective_kick": true,
+    "reached_ball": true,
+    "goal": true,
+    "fall": false,
+    "timeout": false,
+    "out_of_bounds": false,
+    "terminal_cause": "goal",
+    "failure_reason": null,
+    "first_touch_s": 1.428,
+    "completion_time_s": 13.38,
+    "initial_distance_to_goal_m": 8.002953117843024,
+    "max_goal_progress_m": 7.96164392724828,
+    "post_touch_progress_m": 7.9615190077338625,
+    "progress": 1.0,
+    "steps": 6690
+  },
+  "uncorrected_terminal": "out"
+}

@@ -1,0 +1,39 @@
+{
+  "seed": 16295801,
+  "layout": 19,
+  "group": "3m",
+  "cause": "fall",
+  "goal": false,
+  "any_touch": true,
+  "before_goal_bouts": {
+    "0.1": 1,
+    "0.3": 1
+  },
+  "release": {
+    "t_s": 4.592,
+    "speed_m_s": 0.5897911350756584,
+    "abs_heading_error_deg": 73.8044820619674
+  },
+  "opportunities": {
+    "0.75m_0.25mps": null,
+    "0.75m_0.5mps": 5.092,
+    "0.75m_0.75mps": 5.092,
+    "0.75m_1.5mps": 5.092,
+    "0.75m_3mps": 5.092,
+    "1m_0.25mps": null,
+    "1m_0.5mps": 5.092,
+    "1m_0.75mps": 5.092,
+    "1m_1.5mps": 5.092,
+    "1m_3mps": 5.092,
+    "1.5m_0.25mps": null,
+    "1.5m_0.5mps": 5.092,
+    "1.5m_0.75mps": 5.092,
+    "1.5m_1.5mps": 5.092,
+    "1.5m_3mps": 5.092
+  },
+  "before_next_bout": 5.092,
+  "slow": null,
+  "rolling": 5.092,
+  "fast": null,
+  "any_speed": 5.092
+}

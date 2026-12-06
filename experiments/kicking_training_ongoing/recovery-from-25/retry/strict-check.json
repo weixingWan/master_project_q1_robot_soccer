@@ -1,0 +1,41 @@
+{
+  "parent": {
+    "verified_retry_goals": 0,
+    "weak_first_retry_goals": 0,
+    "individual_replays": []
+  },
+  "retry-linear": {
+    "verified_retry_goals": 0,
+    "weak_first_retry_goals": 0,
+    "individual_replays": [
+      {
+        "seed": 16251407,
+        "layout": 14,
+        "success": true,
+        "terminal": "goal",
+        "weak_first": true,
+        "first_touch_s": 2.452,
+        "attempts": [],
+        "first_sustained_sighting_s": 0.2,
+        "sustained_by_2s": true
+      }
+    ]
+  },
+  "retry-phase-soft": {
+    "verified_retry_goals": 0,
+    "weak_first_retry_goals": 0,
+    "individual_replays": [
+      {
+        "seed": 16252109,
+        "layout": 21,
+        "success": true,
+        "terminal": "goal",
+        "weak_first": true,
+        "first_touch_s": 4.148,
+        "attempts": [],
+        "first_sustained_sighting_s": 0.24,
+        "sustained_by_2s": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "parent": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "launch_search": "6664bd2485ea1ad72f53765d0147de7b346e58a19ca27c70cffb46324286cc0d",
+  "trajectories": 149,
+  "native_rescues": 17,
+  "held_active": 68,
+  "step": 1015,
+  "active_rmse": 0.11165349185466766,
+  "inactive_rmse": 0.026916930451989174,
+  "reserved": [
+    110,
+    123,
+    22,
+    45
+  ],
+  "clock_latent": 56,
+  "isolated_compression_rms": 3.0887142656865763e-06,
+  "sha256": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79"
+}

@@ -1,0 +1,1538 @@
+{
+  "frozen": {
+    "summary": {
+      "n": 18,
+      "goals": 7,
+      "contacts": 16,
+      "effective": 16,
+      "falls": 1,
+      "outs": 8,
+      "timeouts": 2,
+      "score": 7.708333333333333,
+      "by_distance": {
+        "0.4": {
+          "n": 3,
+          "goals": 2,
+          "contacts": 3,
+          "effective": 3,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 11.25
+        },
+        "0.8": {
+          "n": 9,
+          "goals": 3,
+          "contacts": 7,
+          "effective": 7,
+          "falls": 0,
+          "outs": 4,
+          "timeouts": 2,
+          "score": 6.666666666666667
+        },
+        "1.5": {
+          "n": 3,
+          "goals": 0,
+          "contacts": 3,
+          "effective": 3,
+          "falls": 0,
+          "outs": 3,
+          "timeouts": 0,
+          "score": 3.75
+        },
+        "3.0": {
+          "n": 3,
+          "goals": 2,
+          "contacts": 3,
+          "effective": 3,
+          "falls": 1,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 11.25
+        }
+      }
+    },
+    "rescues": 0,
+    "losses": 0,
+    "episodes": [
+      {
+        "seed": 16000001,
+        "layout": 6,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.792,
+        "candidate_first_touch_s": 1.792
+      },
+      {
+        "seed": 16000100,
+        "layout": 7,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.712,
+        "candidate_first_touch_s": 1.712
+      },
+      {
+        "seed": 16000200,
+        "layout": 8,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.244,
+        "candidate_first_touch_s": 1.244
+      },
+      {
+        "seed": 16000302,
+        "layout": 9,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.524,
+        "candidate_first_touch_s": 1.524
+      },
+      {
+        "seed": 16000401,
+        "layout": 10,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.84,
+        "candidate_first_touch_s": 1.84
+      },
+      {
+        "seed": 16000500,
+        "layout": 11,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "evaluation_horizon",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": null,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16000601,
+        "layout": 1,
+        "distance": 0.4,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.3980000000000001,
+        "candidate_first_touch_s": 1.3980000000000001
+      },
+      {
+        "seed": 16000700,
+        "layout": 3,
+        "distance": 0.4,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.1420000000000001,
+        "candidate_first_touch_s": 1.1420000000000001
+      },
+      {
+        "seed": 16000800,
+        "layout": 4,
+        "distance": 0.4,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.226,
+        "candidate_first_touch_s": 1.226
+      },
+      {
+        "seed": 16000901,
+        "layout": 12,
+        "distance": 1.5,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 2.928,
+        "candidate_first_touch_s": 2.928
+      },
+      {
+        "seed": 16001001,
+        "layout": 14,
+        "distance": 1.5,
+        "heading": 0.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 3.3040000000000003,
+        "candidate_first_touch_s": 3.3040000000000003
+      },
+      {
+        "seed": 16001100,
+        "layout": 16,
+        "distance": 1.5,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 3.116,
+        "candidate_first_touch_s": 3.116
+      },
+      {
+        "seed": 16001200,
+        "layout": 18,
+        "distance": 3.0,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 4.414,
+        "candidate_first_touch_s": 4.414
+      },
+      {
+        "seed": 16001300,
+        "layout": 20,
+        "distance": 3.0,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 3.912,
+        "candidate_first_touch_s": 3.912
+      },
+      {
+        "seed": 16001401,
+        "layout": 23,
+        "distance": 3.0,
+        "heading": 60.0,
+        "parent": "fall",
+        "candidate": "fall",
+        "goal_change": 0,
+        "parent_first_touch_s": 4.49,
+        "candidate_first_touch_s": 4.49
+      },
+      {
+        "seed": 16001501,
+        "layout": 7,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.99,
+        "candidate_first_touch_s": 1.99
+      },
+      {
+        "seed": 16001602,
+        "layout": 8,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.252,
+        "candidate_first_touch_s": 1.252
+      },
+      {
+        "seed": 16001700,
+        "layout": 11,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "evaluation_horizon",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": null,
+        "candidate_first_touch_s": null
+      }
+    ]
+  },
+  "guarded": {
+    "summary": {
+      "n": 18,
+      "goals": 4,
+      "contacts": 14,
+      "effective": 12,
+      "falls": 7,
+      "outs": 5,
+      "timeouts": 2,
+      "score": 5.277777777777778,
+      "by_distance": {
+        "0.4": {
+          "n": 3,
+          "goals": 2,
+          "contacts": 3,
+          "effective": 3,
+          "falls": 1,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 11.25
+        },
+        "0.8": {
+          "n": 9,
+          "goals": 1,
+          "contacts": 6,
+          "effective": 5,
+          "falls": 2,
+          "outs": 4,
+          "timeouts": 2,
+          "score": 3.611111111111111
+        },
+        "1.5": {
+          "n": 3,
+          "goals": 1,
+          "contacts": 2,
+          "effective": 1,
+          "falls": 2,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 5.833333333333333
+        },
+        "3.0": {
+          "n": 3,
+          "goals": 0,
+          "contacts": 3,
+          "effective": 3,
+          "falls": 2,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 3.75
+        }
+      }
+    },
+    "rescues": 1,
+    "losses": 4,
+    "episodes": [
+      {
+        "seed": 16000001,
+        "layout": 6,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.792,
+        "candidate_first_touch_s": 1.934
+      },
+      {
+        "seed": 16000100,
+        "layout": 7,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "fall",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.712,
+        "candidate_first_touch_s": 1.83
+      },
+      {
+        "seed": 16000200,
+        "layout": 8,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.244,
+        "candidate_first_touch_s": 1.268
+      },
+      {
+        "seed": 16000302,
+        "layout": 9,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "out",
+        "goal_change": -1,
+        "parent_first_touch_s": 1.524,
+        "candidate_first_touch_s": 1.268
+      },
+      {
+        "seed": 16000401,
+        "layout": 10,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "fall",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.84,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16000500,
+        "layout": 11,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "evaluation_horizon",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": null,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16000601,
+        "layout": 1,
+        "distance": 0.4,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.3980000000000001,
+        "candidate_first_touch_s": 1.4020000000000001
+      },
+      {
+        "seed": 16000700,
+        "layout": 3,
+        "distance": 0.4,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.1420000000000001,
+        "candidate_first_touch_s": 1.166
+      },
+      {
+        "seed": 16000800,
+        "layout": 4,
+        "distance": 0.4,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "fall",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.226,
+        "candidate_first_touch_s": 1.282
+      },
+      {
+        "seed": 16000901,
+        "layout": 12,
+        "distance": 1.5,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "goal",
+        "goal_change": 1,
+        "parent_first_touch_s": 2.928,
+        "candidate_first_touch_s": 2.988
+      },
+      {
+        "seed": 16001001,
+        "layout": 14,
+        "distance": 1.5,
+        "heading": 0.0,
+        "parent": "out",
+        "candidate": "fall",
+        "goal_change": 0,
+        "parent_first_touch_s": 3.3040000000000003,
+        "candidate_first_touch_s": 3.262
+      },
+      {
+        "seed": 16001100,
+        "layout": 16,
+        "distance": 1.5,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "fall",
+        "goal_change": 0,
+        "parent_first_touch_s": 3.116,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16001200,
+        "layout": 18,
+        "distance": 3.0,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "fall",
+        "goal_change": -1,
+        "parent_first_touch_s": 4.414,
+        "candidate_first_touch_s": 4.434
+      },
+      {
+        "seed": 16001300,
+        "layout": 20,
+        "distance": 3.0,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "fall",
+        "goal_change": -1,
+        "parent_first_touch_s": 3.912,
+        "candidate_first_touch_s": 4.378
+      },
+      {
+        "seed": 16001401,
+        "layout": 23,
+        "distance": 3.0,
+        "heading": 60.0,
+        "parent": "fall",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 4.49,
+        "candidate_first_touch_s": 4.744
+      },
+      {
+        "seed": 16001501,
+        "layout": 7,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "out",
+        "goal_change": -1,
+        "parent_first_touch_s": 1.99,
+        "candidate_first_touch_s": 1.92
+      },
+      {
+        "seed": 16001602,
+        "layout": 8,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.252,
+        "candidate_first_touch_s": 1.268
+      },
+      {
+        "seed": 16001700,
+        "layout": 11,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "evaluation_horizon",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": null,
+        "candidate_first_touch_s": null
+      }
+    ]
+  },
+  "mpc-full": {
+    "summary": {
+      "n": 18,
+      "goals": 2,
+      "contacts": 12,
+      "effective": 11,
+      "falls": 3,
+      "outs": 8,
+      "timeouts": 5,
+      "score": 3.6805555555555554,
+      "by_distance": {
+        "0.4": {
+          "n": 3,
+          "goals": 1,
+          "contacts": 1,
+          "effective": 1,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 2,
+          "score": 5.0
+        },
+        "0.8": {
+          "n": 9,
+          "goals": 0,
+          "contacts": 6,
+          "effective": 5,
+          "falls": 1,
+          "outs": 5,
+          "timeouts": 3,
+          "score": 2.361111111111111
+        },
+        "1.5": {
+          "n": 3,
+          "goals": 0,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 2,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 2.5
+        },
+        "3.0": {
+          "n": 3,
+          "goals": 1,
+          "contacts": 3,
+          "effective": 3,
+          "falls": 0,
+          "outs": 2,
+          "timeouts": 0,
+          "score": 7.5
+        }
+      }
+    },
+    "rescues": 0,
+    "losses": 5,
+    "episodes": [
+      {
+        "seed": 16000001,
+        "layout": 6,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.792,
+        "candidate_first_touch_s": 1.826
+      },
+      {
+        "seed": 16000100,
+        "layout": 7,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.712,
+        "candidate_first_touch_s": 1.812
+      },
+      {
+        "seed": 16000200,
+        "layout": 8,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "out",
+        "goal_change": -1,
+        "parent_first_touch_s": 1.244,
+        "candidate_first_touch_s": 1.31
+      },
+      {
+        "seed": 16000302,
+        "layout": 9,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "out",
+        "goal_change": -1,
+        "parent_first_touch_s": 1.524,
+        "candidate_first_touch_s": 1.42
+      },
+      {
+        "seed": 16000401,
+        "layout": 10,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.84,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16000500,
+        "layout": 11,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "evaluation_horizon",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": null,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16000601,
+        "layout": 1,
+        "distance": 0.4,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "evaluation_horizon",
+        "goal_change": -1,
+        "parent_first_touch_s": 1.3980000000000001,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16000700,
+        "layout": 3,
+        "distance": 0.4,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.1420000000000001,
+        "candidate_first_touch_s": 1.1380000000000001
+      },
+      {
+        "seed": 16000800,
+        "layout": 4,
+        "distance": 0.4,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.226,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16000901,
+        "layout": 12,
+        "distance": 1.5,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 2.928,
+        "candidate_first_touch_s": 3.654
+      },
+      {
+        "seed": 16001001,
+        "layout": 14,
+        "distance": 1.5,
+        "heading": 0.0,
+        "parent": "out",
+        "candidate": "fall",
+        "goal_change": 0,
+        "parent_first_touch_s": 3.3040000000000003,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16001100,
+        "layout": 16,
+        "distance": 1.5,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "fall",
+        "goal_change": 0,
+        "parent_first_touch_s": 3.116,
+        "candidate_first_touch_s": 3.934
+      },
+      {
+        "seed": 16001200,
+        "layout": 18,
+        "distance": 3.0,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 4.414,
+        "candidate_first_touch_s": 4.906
+      },
+      {
+        "seed": 16001300,
+        "layout": 20,
+        "distance": 3.0,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "out",
+        "goal_change": -1,
+        "parent_first_touch_s": 3.912,
+        "candidate_first_touch_s": 4.744
+      },
+      {
+        "seed": 16001401,
+        "layout": 23,
+        "distance": 3.0,
+        "heading": 60.0,
+        "parent": "fall",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 4.49,
+        "candidate_first_touch_s": 5.264
+      },
+      {
+        "seed": 16001501,
+        "layout": 7,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "fall",
+        "goal_change": -1,
+        "parent_first_touch_s": 1.99,
+        "candidate_first_touch_s": 1.796
+      },
+      {
+        "seed": 16001602,
+        "layout": 8,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.252,
+        "candidate_first_touch_s": 1.304
+      },
+      {
+        "seed": 16001700,
+        "layout": 11,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "evaluation_horizon",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": null,
+        "candidate_first_touch_s": null
+      }
+    ]
+  },
+  "mpc-small": {
+    "summary": {
+      "n": 18,
+      "goals": 5,
+      "contacts": 13,
+      "effective": 13,
+      "falls": 4,
+      "outs": 4,
+      "timeouts": 5,
+      "score": 5.833333333333333,
+      "by_distance": {
+        "0.4": {
+          "n": 3,
+          "goals": 1,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 1,
+          "outs": 0,
+          "timeouts": 1,
+          "score": 6.25
+        },
+        "0.8": {
+          "n": 9,
+          "goals": 1,
+          "contacts": 6,
+          "effective": 6,
+          "falls": 1,
+          "outs": 4,
+          "timeouts": 3,
+          "score": 3.75
+        },
+        "1.5": {
+          "n": 3,
+          "goals": 2,
+          "contacts": 2,
+          "effective": 2,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 1,
+          "score": 10.0
+        },
+        "3.0": {
+          "n": 3,
+          "goals": 1,
+          "contacts": 3,
+          "effective": 3,
+          "falls": 2,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 7.5
+        }
+      }
+    },
+    "rescues": 3,
+    "losses": 5,
+    "episodes": [
+      {
+        "seed": 16000001,
+        "layout": 6,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.792,
+        "candidate_first_touch_s": 1.724
+      },
+      {
+        "seed": 16000100,
+        "layout": 7,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.712,
+        "candidate_first_touch_s": 1.6580000000000001
+      },
+      {
+        "seed": 16000200,
+        "layout": 8,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.244,
+        "candidate_first_touch_s": 1.272
+      },
+      {
+        "seed": 16000302,
+        "layout": 9,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "evaluation_horizon",
+        "goal_change": -1,
+        "parent_first_touch_s": 1.524,
+        "candidate_first_touch_s": 2.218
+      },
+      {
+        "seed": 16000401,
+        "layout": 10,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "fall",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.84,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16000500,
+        "layout": 11,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "evaluation_horizon",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": null,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16000601,
+        "layout": 1,
+        "distance": 0.4,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "evaluation_horizon",
+        "goal_change": -1,
+        "parent_first_touch_s": 1.3980000000000001,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16000700,
+        "layout": 3,
+        "distance": 0.4,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.1420000000000001,
+        "candidate_first_touch_s": 1.1400000000000001
+      },
+      {
+        "seed": 16000800,
+        "layout": 4,
+        "distance": 0.4,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "fall",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.226,
+        "candidate_first_touch_s": 1.496
+      },
+      {
+        "seed": 16000901,
+        "layout": 12,
+        "distance": 1.5,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "goal",
+        "goal_change": 1,
+        "parent_first_touch_s": 2.928,
+        "candidate_first_touch_s": 3.158
+      },
+      {
+        "seed": 16001001,
+        "layout": 14,
+        "distance": 1.5,
+        "heading": 0.0,
+        "parent": "out",
+        "candidate": "goal",
+        "goal_change": 1,
+        "parent_first_touch_s": 3.3040000000000003,
+        "candidate_first_touch_s": 3.34
+      },
+      {
+        "seed": 16001100,
+        "layout": 16,
+        "distance": 1.5,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": 3.116,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16001200,
+        "layout": 18,
+        "distance": 3.0,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "fall",
+        "goal_change": -1,
+        "parent_first_touch_s": 4.414,
+        "candidate_first_touch_s": 4.344
+      },
+      {
+        "seed": 16001300,
+        "layout": 20,
+        "distance": 3.0,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "fall",
+        "goal_change": -1,
+        "parent_first_touch_s": 3.912,
+        "candidate_first_touch_s": 4.53
+      },
+      {
+        "seed": 16001401,
+        "layout": 23,
+        "distance": 3.0,
+        "heading": 60.0,
+        "parent": "fall",
+        "candidate": "goal",
+        "goal_change": 1,
+        "parent_first_touch_s": 4.49,
+        "candidate_first_touch_s": 5.0120000000000005
+      },
+      {
+        "seed": 16001501,
+        "layout": 7,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "out",
+        "goal_change": -1,
+        "parent_first_touch_s": 1.99,
+        "candidate_first_touch_s": 1.692
+      },
+      {
+        "seed": 16001602,
+        "layout": 8,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.252,
+        "candidate_first_touch_s": 1.258
+      },
+      {
+        "seed": 16001700,
+        "layout": 11,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "evaluation_horizon",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": null,
+        "candidate_first_touch_s": null
+      }
+    ]
+  },
+  "tilt-anticipate": {
+    "summary": {
+      "n": 18,
+      "goals": 6,
+      "contacts": 15,
+      "effective": 14,
+      "falls": 4,
+      "outs": 5,
+      "timeouts": 3,
+      "score": 6.805555555555555,
+      "by_distance": {
+        "0.4": {
+          "n": 3,
+          "goals": 2,
+          "contacts": 3,
+          "effective": 3,
+          "falls": 1,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 11.25
+        },
+        "0.8": {
+          "n": 9,
+          "goals": 2,
+          "contacts": 6,
+          "effective": 6,
+          "falls": 1,
+          "outs": 3,
+          "timeouts": 3,
+          "score": 5.0
+        },
+        "1.5": {
+          "n": 3,
+          "goals": 2,
+          "contacts": 3,
+          "effective": 3,
+          "falls": 0,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 11.25
+        },
+        "3.0": {
+          "n": 3,
+          "goals": 0,
+          "contacts": 3,
+          "effective": 2,
+          "falls": 2,
+          "outs": 1,
+          "timeouts": 0,
+          "score": 3.3333333333333335
+        }
+      }
+    },
+    "rescues": 2,
+    "losses": 3,
+    "episodes": [
+      {
+        "seed": 16000001,
+        "layout": 6,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.792,
+        "candidate_first_touch_s": 1.808
+      },
+      {
+        "seed": 16000100,
+        "layout": 7,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.712,
+        "candidate_first_touch_s": 1.668
+      },
+      {
+        "seed": 16000200,
+        "layout": 8,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.244,
+        "candidate_first_touch_s": 1.25
+      },
+      {
+        "seed": 16000302,
+        "layout": 9,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "evaluation_horizon",
+        "goal_change": -1,
+        "parent_first_touch_s": 1.524,
+        "candidate_first_touch_s": 1.8800000000000001
+      },
+      {
+        "seed": 16000401,
+        "layout": 10,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "fall",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.84,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16000500,
+        "layout": 11,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "evaluation_horizon",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": null,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16000601,
+        "layout": 1,
+        "distance": 0.4,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.3980000000000001,
+        "candidate_first_touch_s": 1.424
+      },
+      {
+        "seed": 16000700,
+        "layout": 3,
+        "distance": 0.4,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.1420000000000001,
+        "candidate_first_touch_s": 1.1500000000000001
+      },
+      {
+        "seed": 16000800,
+        "layout": 4,
+        "distance": 0.4,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "fall",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.226,
+        "candidate_first_touch_s": 1.222
+      },
+      {
+        "seed": 16000901,
+        "layout": 12,
+        "distance": 1.5,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "goal",
+        "goal_change": 1,
+        "parent_first_touch_s": 2.928,
+        "candidate_first_touch_s": 2.948
+      },
+      {
+        "seed": 16001001,
+        "layout": 14,
+        "distance": 1.5,
+        "heading": 0.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 3.3040000000000003,
+        "candidate_first_touch_s": 3.254
+      },
+      {
+        "seed": 16001100,
+        "layout": 16,
+        "distance": 1.5,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "goal",
+        "goal_change": 1,
+        "parent_first_touch_s": 3.116,
+        "candidate_first_touch_s": 3.184
+      },
+      {
+        "seed": 16001200,
+        "layout": 18,
+        "distance": 3.0,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "fall",
+        "goal_change": -1,
+        "parent_first_touch_s": 4.414,
+        "candidate_first_touch_s": 4.448
+      },
+      {
+        "seed": 16001300,
+        "layout": 20,
+        "distance": 3.0,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "fall",
+        "goal_change": -1,
+        "parent_first_touch_s": 3.912,
+        "candidate_first_touch_s": 4.53
+      },
+      {
+        "seed": 16001401,
+        "layout": 23,
+        "distance": 3.0,
+        "heading": 60.0,
+        "parent": "fall",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 4.49,
+        "candidate_first_touch_s": 6.048
+      },
+      {
+        "seed": 16001501,
+        "layout": 7,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.99,
+        "candidate_first_touch_s": 1.9180000000000001
+      },
+      {
+        "seed": 16001602,
+        "layout": 8,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.252,
+        "candidate_first_touch_s": 1.254
+      },
+      {
+        "seed": 16001700,
+        "layout": 11,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "evaluation_horizon",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": null,
+        "candidate_first_touch_s": null
+      }
+    ]
+  },
+  "tilt-anticipate-small": {
+    "summary": {
+      "n": 18,
+      "goals": 7,
+      "contacts": 16,
+      "effective": 15,
+      "falls": 3,
+      "outs": 5,
+      "timeouts": 3,
+      "score": 7.638888888888889,
+      "by_distance": {
+        "0.4": {
+          "n": 3,
+          "goals": 3,
+          "contacts": 3,
+          "effective": 3,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        },
+        "0.8": {
+          "n": 9,
+          "goals": 1,
+          "contacts": 7,
+          "effective": 7,
+          "falls": 0,
+          "outs": 5,
+          "timeouts": 3,
+          "score": 4.166666666666667
+        },
+        "1.5": {
+          "n": 3,
+          "goals": 3,
+          "contacts": 3,
+          "effective": 3,
+          "falls": 0,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 15.0
+        },
+        "3.0": {
+          "n": 3,
+          "goals": 0,
+          "contacts": 3,
+          "effective": 2,
+          "falls": 3,
+          "outs": 0,
+          "timeouts": 0,
+          "score": 3.3333333333333335
+        }
+      }
+    },
+    "rescues": 4,
+    "losses": 4,
+    "episodes": [
+      {
+        "seed": 16000001,
+        "layout": 6,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.792,
+        "candidate_first_touch_s": 1.798
+      },
+      {
+        "seed": 16000100,
+        "layout": 7,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.712,
+        "candidate_first_touch_s": 1.716
+      },
+      {
+        "seed": 16000200,
+        "layout": 8,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.244,
+        "candidate_first_touch_s": 1.244
+      },
+      {
+        "seed": 16000302,
+        "layout": 9,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "out",
+        "goal_change": -1,
+        "parent_first_touch_s": 1.524,
+        "candidate_first_touch_s": 1.522
+      },
+      {
+        "seed": 16000401,
+        "layout": 10,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.84,
+        "candidate_first_touch_s": null
+      },
+      {
+        "seed": 16000500,
+        "layout": 11,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "evaluation_horizon",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": null,
+        "candidate_first_touch_s": 7.694
+      },
+      {
+        "seed": 16000601,
+        "layout": 1,
+        "distance": 0.4,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.3980000000000001,
+        "candidate_first_touch_s": 1.4000000000000001
+      },
+      {
+        "seed": 16000700,
+        "layout": 3,
+        "distance": 0.4,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "goal",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.1420000000000001,
+        "candidate_first_touch_s": 1.1420000000000001
+      },
+      {
+        "seed": 16000800,
+        "layout": 4,
+        "distance": 0.4,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "goal",
+        "goal_change": 1,
+        "parent_first_touch_s": 1.226,
+        "candidate_first_touch_s": 1.216
+      },
+      {
+        "seed": 16000901,
+        "layout": 12,
+        "distance": 1.5,
+        "heading": -60.0,
+        "parent": "out",
+        "candidate": "goal",
+        "goal_change": 1,
+        "parent_first_touch_s": 2.928,
+        "candidate_first_touch_s": 2.996
+      },
+      {
+        "seed": 16001001,
+        "layout": 14,
+        "distance": 1.5,
+        "heading": 0.0,
+        "parent": "out",
+        "candidate": "goal",
+        "goal_change": 1,
+        "parent_first_touch_s": 3.3040000000000003,
+        "candidate_first_touch_s": 3.274
+      },
+      {
+        "seed": 16001100,
+        "layout": 16,
+        "distance": 1.5,
+        "heading": 60.0,
+        "parent": "out",
+        "candidate": "goal",
+        "goal_change": 1,
+        "parent_first_touch_s": 3.116,
+        "candidate_first_touch_s": 3.248
+      },
+      {
+        "seed": 16001200,
+        "layout": 18,
+        "distance": 3.0,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "fall",
+        "goal_change": -1,
+        "parent_first_touch_s": 4.414,
+        "candidate_first_touch_s": 4.402
+      },
+      {
+        "seed": 16001300,
+        "layout": 20,
+        "distance": 3.0,
+        "heading": 0.0,
+        "parent": "goal",
+        "candidate": "fall",
+        "goal_change": -1,
+        "parent_first_touch_s": 3.912,
+        "candidate_first_touch_s": 4.636
+      },
+      {
+        "seed": 16001401,
+        "layout": 23,
+        "distance": 3.0,
+        "heading": 60.0,
+        "parent": "fall",
+        "candidate": "fall",
+        "goal_change": 0,
+        "parent_first_touch_s": 4.49,
+        "candidate_first_touch_s": 4.642
+      },
+      {
+        "seed": 16001501,
+        "layout": 7,
+        "distance": 0.8,
+        "heading": -60.0,
+        "parent": "goal",
+        "candidate": "out",
+        "goal_change": -1,
+        "parent_first_touch_s": 1.99,
+        "candidate_first_touch_s": 1.768
+      },
+      {
+        "seed": 16001602,
+        "layout": 8,
+        "distance": 0.8,
+        "heading": 0.0,
+        "parent": "out",
+        "candidate": "out",
+        "goal_change": 0,
+        "parent_first_touch_s": 1.252,
+        "candidate_first_touch_s": 1.248
+      },
+      {
+        "seed": 16001700,
+        "layout": 11,
+        "distance": 0.8,
+        "heading": 60.0,
+        "parent": "evaluation_horizon",
+        "candidate": "evaluation_horizon",
+        "goal_change": 0,
+        "parent_first_touch_s": null,
+        "candidate_first_touch_s": null
+      }
+    ]
+  }
+}

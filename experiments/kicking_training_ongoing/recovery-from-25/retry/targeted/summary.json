@@ -1,0 +1,38 @@
+{
+  "total": {
+    "starts": 48,
+    "touches": 47,
+    "goals": 28,
+    "falls": 11,
+    "genuine_reattempts": 0,
+    "scoring_reattempts": 0
+  },
+  "groups": {
+    "0.8m_+60": {
+      "starts": 16,
+      "touches": 16,
+      "goals": 11,
+      "falls": 4,
+      "genuine_reattempts": 0,
+      "scoring_reattempts": 0
+    },
+    "other_0.8m": {
+      "starts": 16,
+      "touches": 16,
+      "goals": 10,
+      "falls": 1,
+      "genuine_reattempts": 0,
+      "scoring_reattempts": 0
+    },
+    "3m": {
+      "starts": 16,
+      "touches": 15,
+      "goals": 7,
+      "falls": 6,
+      "genuine_reattempts": 0,
+      "scoring_reattempts": 0
+    }
+  },
+  "trajectories": [],
+  "actor_sha256": "6664bd2485ea1ad72f53765d0147de7b346e58a19ca27c70cffb46324286cc0d"
+}

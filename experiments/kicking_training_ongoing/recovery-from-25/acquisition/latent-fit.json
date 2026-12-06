@@ -1,0 +1,54 @@
+{
+  "source_sha": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "seeds": 112,
+  "holdout_seeds": [
+    3670001,
+    3670007,
+    3670016,
+    3670021,
+    3670051,
+    3670060,
+    3680003,
+    3757195,
+    3758490,
+    3763034,
+    3765589,
+    3765788,
+    3768524,
+    3770725,
+    3773822,
+    3920816,
+    6884003,
+    6885002,
+    6886003,
+    11499111,
+    11530210,
+    11530511,
+    11530911
+  ],
+  "frames": 20261,
+  "train_active": 102,
+  "fit_epoch": 950,
+  "holdout_waist_errors": [
+    0.13640470802783966,
+    0.035798441618680954,
+    0.00010036055027740076
+  ],
+  "calibration_episodes": 203,
+  "active_latent_frames": 98,
+  "latent_norm": 14.75525188446045,
+  "families": {
+    "latent-soft": {
+      "factor": 0.65,
+      "sha256": "df663018d56b7e623913c386a8b8fe62d0a7adaead2bd8f925c4e76a70778a1e"
+    },
+    "latent-full": {
+      "factor": 1.0,
+      "sha256": "66e63058d70b4c588430dfb1d0398a14de4a7a5d079dfa5c00ce2447d3c92850"
+    },
+    "latent-strong": {
+      "factor": 1.32,
+      "sha256": "10ccf95a896eaaefd8b915f6643a723dbe96a063c0e37f0c80ed36e048daff2c"
+    }
+  }
+}

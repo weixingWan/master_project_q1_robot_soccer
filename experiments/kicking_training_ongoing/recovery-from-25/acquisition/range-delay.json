@@ -1,0 +1,11 @@
+{
+  "sha256": "4ab09fa303cee4b4ca087ac4638ddb472a3b151475603a7e19e071dde8e6fb6e",
+  "source": "798146afb8d39cbaf29d7877a9fb6407dcb81a6885f418e03458ac7c3c005ca4",
+  "lag": 49,
+  "forward_tilt_threshold": 0.035,
+  "pretransfer_score_penalty": 9.0,
+  "direction": [
+    0.8660254,
+    -0.5
+  ]
+}

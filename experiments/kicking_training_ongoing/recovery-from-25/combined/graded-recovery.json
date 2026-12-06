@@ -1,0 +1,67 @@
+{
+  "parent": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "sha256": "ff1979d9e38cf2e0367a99f536c2017c9f2d06a96d2827618cf961ea496d9f80",
+  "sources": [
+    {
+      "file": "combined/launch-search.pt",
+      "sha256": "6664bd2485ea1ad72f53765d0147de7b346e58a19ca27c70cffb46324286cc0d",
+      "coefficient": 1.0,
+      "tensors": {
+        "encoder.0.weight": {
+          "changed": 79000,
+          "overlap": 0
+        },
+        "encoder.0.bias": {
+          "changed": 20,
+          "overlap": 0
+        },
+        "encoder.2.weight": {
+          "changed": 123386,
+          "overlap": 0
+        },
+        "encoder.2.bias": {
+          "changed": 127,
+          "overlap": 0
+        },
+        "encoder.4.weight": {
+          "changed": 4809,
+          "overlap": 0
+        },
+        "encoder.4.bias": {
+          "changed": 63,
+          "overlap": 0
+        }
+      }
+    },
+    {
+      "file": "continuation/linear.pt",
+      "sha256": "63b6691ac7a78a620c9b3b489cf8e14ba7de60e67a9dcc86ee44a5867d84028c",
+      "coefficient": 0.25,
+      "tensors": {
+        "decoder.2.weight": {
+          "changed": 256,
+          "overlap": 0
+        },
+        "decoder.2.bias": {
+          "changed": 1,
+          "overlap": 0
+        }
+      }
+    },
+    {
+      "file": "retry/retry-linear-soft.pt",
+      "sha256": "db6f89253a9ac4f6c84bf01213aa26b37ab022730783fe3321db0abaae0c44dc",
+      "coefficient": 0.25,
+      "tensors": {
+        "decoder.6.weight": {
+          "changed": 2816,
+          "overlap": 0
+        },
+        "decoder.6.bias": {
+          "changed": 22,
+          "overlap": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "utc": "2026-12-06T05:42:21.875243+00:00",
+  "parent": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "winner": "causal-recovery",
+  "winner_sha256": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79",
+  "scores": [
+    {
+      "tag": "causal-recovery",
+      "actor": "combined/causal-recovery.pt",
+      "sha256": "b9736b637fc232cb95c7b428d1f5022c1dd11c36f7f1bcb22fbff6a09b6acd79",
+      "common": [
+        18,
+        4,
+        5
+      ],
+      "confirm": [
+        25,
+        3,
+        4
+      ],
+      "rank": [
+        43,
+        7,
+        -9
+      ]
+    },
+    {
+      "tag": "launch-search",
+      "actor": "combined/launch-search.pt",
+      "sha256": "6664bd2485ea1ad72f53765d0147de7b346e58a19ca27c70cffb46324286cc0d",
+      "common": [
+        18,
+        5,
+        4
+      ],
+      "confirm": [
+        24,
+        3,
+        7
+      ],
+      "rank": [
+        42,
+        8,
+        -11
+      ]
+    },
+    {
+      "tag": "settling",
+      "actor": "continuation/bounded.pt",
+      "sha256": "5caf7a39ae9a16d83c5aa78c0be1c749a694caeb2d0c040bbc8b60f0d11f39c5",
+      "common": [
+        15,
+        0,
+        2
+      ],
+      "confirm": [
+        21,
+        0,
+        2
+      ],
+      "rank": [
+        36,
+        0,
+        -4
+      ]
+    }
+  ]
+}

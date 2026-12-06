@@ -1,0 +1,159 @@
+{
+  "total": 17,
+  "episodes": [
+    {
+      "seed": 13600000,
+      "arm": "approach",
+      "layout": 6,
+      "file": "13600000.npz",
+      "bytes": 2392656,
+      "uncorrected_terminal": "out",
+      "duration_s": 16.04
+    },
+    {
+      "seed": 13600201,
+      "arm": "release",
+      "layout": 8,
+      "file": "13600201.npz",
+      "bytes": 1635186,
+      "uncorrected_terminal": "fall",
+      "duration_s": 10.94
+    },
+    {
+      "seed": 13600800,
+      "arm": "retry",
+      "layout": 8,
+      "file": "13600800.npz",
+      "bytes": 1710401,
+      "uncorrected_terminal": "fall",
+      "duration_s": 11.4
+    },
+    {
+      "seed": 13600901,
+      "arm": "approach",
+      "layout": 9,
+      "file": "13600901.npz",
+      "bytes": 2916722,
+      "uncorrected_terminal": "out",
+      "duration_s": 19.400000000000002
+    },
+    {
+      "seed": 13601200,
+      "arm": "approach",
+      "layout": 6,
+      "file": "13601200.npz",
+      "bytes": 846366,
+      "uncorrected_terminal": "out",
+      "duration_s": 5.64
+    },
+    {
+      "seed": 13601400,
+      "arm": "approach",
+      "layout": 8,
+      "file": "13601400.npz",
+      "bytes": 2008136,
+      "uncorrected_terminal": "out",
+      "duration_s": 13.38
+    },
+    {
+      "seed": 13601501,
+      "arm": "approach",
+      "layout": 9,
+      "file": "13601501.npz",
+      "bytes": 1302592,
+      "uncorrected_terminal": "out",
+      "duration_s": 8.700000000000001
+    },
+    {
+      "seed": 13601800,
+      "arm": "approach",
+      "layout": 6,
+      "file": "13601800.npz",
+      "bytes": 1062337,
+      "uncorrected_terminal": "out",
+      "duration_s": 7.08
+    },
+    {
+      "seed": 13800600,
+      "arm": "approach",
+      "layout": 6,
+      "file": "13800600.npz",
+      "bytes": 959054,
+      "uncorrected_terminal": "out",
+      "duration_s": 6.4
+    },
+    {
+      "seed": 13800800,
+      "arm": "release",
+      "layout": 8,
+      "file": "13800800.npz",
+      "bytes": 2715366,
+      "uncorrected_terminal": "fall",
+      "duration_s": 18.14
+    },
+    {
+      "seed": 13801900,
+      "arm": "retry",
+      "layout": 19,
+      "file": "13801900.npz",
+      "bytes": 1436732,
+      "uncorrected_terminal": "out",
+      "duration_s": 9.66
+    },
+    {
+      "seed": 13802101,
+      "arm": "approach",
+      "layout": 21,
+      "file": "13802101.npz",
+      "bytes": 1746410,
+      "uncorrected_terminal": "out",
+      "duration_s": 11.76
+    },
+    {
+      "seed": 13804200,
+      "arm": "approach",
+      "layout": 18,
+      "file": "13804200.npz",
+      "bytes": 1395157,
+      "uncorrected_terminal": "fall",
+      "duration_s": 9.38
+    },
+    {
+      "seed": 13804300,
+      "arm": "approach",
+      "layout": 19,
+      "file": "13804300.npz",
+      "bytes": 1236453,
+      "uncorrected_terminal": "fall",
+      "duration_s": 8.34
+    },
+    {
+      "seed": 13804400,
+      "arm": "approach",
+      "layout": 20,
+      "file": "13804400.npz",
+      "bytes": 1434350,
+      "uncorrected_terminal": "out",
+      "duration_s": 9.64
+    },
+    {
+      "seed": 13804500,
+      "arm": "brace",
+      "layout": 21,
+      "file": "13804500.npz",
+      "bytes": 1309622,
+      "uncorrected_terminal": "fall",
+      "duration_s": 8.82
+    },
+    {
+      "seed": 13804600,
+      "arm": "approach",
+      "layout": 22,
+      "file": "13804600.npz",
+      "bytes": 1442906,
+      "uncorrected_terminal": "fall",
+      "duration_s": 9.68
+    }
+  ],
+  "source": "instructor EpisodeBuilder; full native rollout; training only; privileged timing of demonstrator is never used by submitted actor"
+}

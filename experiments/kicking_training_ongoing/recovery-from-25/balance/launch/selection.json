@@ -1,0 +1,49 @@
+{
+  "best": "brace-yaw",
+  "training": {
+    "soft-brace": {
+      "n": 12,
+      "goals": 3,
+      "contacts": 11,
+      "effective": 10,
+      "falls": 3,
+      "outs": 5,
+      "timeouts": 1,
+      "score": 6.145833333333333,
+      "near_goals": 1
+    },
+    "brace": {
+      "n": 12,
+      "goals": 4,
+      "contacts": 12,
+      "effective": 12,
+      "falls": 2,
+      "outs": 6,
+      "timeouts": 0,
+      "score": 7.5,
+      "near_goals": 1
+    },
+    "brace-yaw": {
+      "n": 12,
+      "goals": 6,
+      "contacts": 11,
+      "effective": 10,
+      "falls": 2,
+      "outs": 3,
+      "timeouts": 1,
+      "score": 8.958333333333334,
+      "near_goals": 2
+    }
+  },
+  "reference": {
+    "n": 12,
+    "goals": 6,
+    "contacts": 11,
+    "effective": 11,
+    "falls": 1,
+    "outs": 4,
+    "timeouts": 1,
+    "score": 9.0625,
+    "near_goals": 2
+  }
+}

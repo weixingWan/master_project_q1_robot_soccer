@@ -1,0 +1,23 @@
+{
+  "winner": "retry-linear",
+  "parent": {
+    "n": 24,
+    "goals": 10,
+    "falls": 4,
+    "foot_contacts": 21,
+    "repeated_before_goal": 6,
+    "repeat_verified_goals": 1,
+    "weak_first": 9,
+    "weak_first_repeat_goals": 1
+  },
+  "candidate": {
+    "n": 24,
+    "goals": 9,
+    "falls": 5,
+    "foot_contacts": 20,
+    "repeated_before_goal": 4,
+    "repeat_verified_goals": 1,
+    "weak_first": 9,
+    "weak_first_repeat_goals": 1
+  }
+}

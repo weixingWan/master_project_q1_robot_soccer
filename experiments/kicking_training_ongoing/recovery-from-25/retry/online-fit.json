@@ -1,0 +1,23 @@
+{
+  "parent": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "models": {
+    "retry-matched": "87dbb0e259690cfd8b640a9e1f0ef4621628a83c27c6657e6fbd94679604b58b",
+    "retry-matched-soft": "5427058e9a71216b8a8468fd14c84e9fafcd0d3adc9933be3cb978b75303d52e"
+  },
+  "verified_training_rescues": 1,
+  "unique_rescued_starts": 1,
+  "rescues": [
+    {
+      "seed": 16200500,
+      "start": 80,
+      "end": 479,
+      "mode": "search",
+      "bouts": 2
+    }
+  ],
+  "native_control_frames": 5318,
+  "correction_frames": 400,
+  "parent_train_error": 0.007542058825492859,
+  "corrected_train_error": 0.003653222694993019,
+  "control_rms": 0.002131517743691802
+}

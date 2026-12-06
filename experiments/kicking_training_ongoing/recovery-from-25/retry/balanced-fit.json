@@ -1,0 +1,314 @@
+{
+  "parent": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "artifact_sha": "6ac61c98aeb931d3fa6203a7aa6f485a107c146294c2ab0bb1f54c9600275284",
+  "episodes": 41,
+  "layout_counts": {
+    "0": 2,
+    "1": 2,
+    "4": 8,
+    "5": 8,
+    "6": 7,
+    "7": 1,
+    "8": 4,
+    "9": 1,
+    "10": 1,
+    "11": 3,
+    "12": 3,
+    "13": 1
+  },
+  "training_frames": 3456,
+  "early_controls": 2947,
+  "strength": 0.6443214225643226,
+  "anchor95_change": 0.012,
+  "validation_goal_rmse_parent": 0.04368319151783146,
+  "validation_goal_rmse_fit": 0.037170902814615055,
+  "episodes_consumed": [
+    {
+      "seed": 3768304,
+      "layout": 0,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3768304.npz"
+    },
+    {
+      "seed": 3759544,
+      "layout": 0,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3759544.npz"
+    },
+    {
+      "seed": 3770481,
+      "layout": 1,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3770481.npz"
+    },
+    {
+      "seed": 3752425,
+      "layout": 1,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3752425.npz"
+    },
+    {
+      "seed": 3750164,
+      "layout": 4,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3750164.npz"
+    },
+    {
+      "seed": 3760564,
+      "layout": 4,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3760564.npz"
+    },
+    {
+      "seed": 3773444,
+      "layout": 4,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3773444.npz"
+    },
+    {
+      "seed": 3772644,
+      "layout": 4,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3772644.npz"
+    },
+    {
+      "seed": 3765548,
+      "layout": 4,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3765548.npz"
+    },
+    {
+      "seed": 3150308,
+      "layout": 4,
+      "training": false,
+      "frames": 96,
+      "source": "kicking-two-stage/q1-kicking-two-stage-20261205-132641/online/3150308.npz"
+    },
+    {
+      "seed": 3764228,
+      "layout": 4,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3764228.npz"
+    },
+    {
+      "seed": 3759964,
+      "layout": 4,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3759964.npz"
+    },
+    {
+      "seed": 3757165,
+      "layout": 5,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3757165.npz"
+    },
+    {
+      "seed": 3764429,
+      "layout": 5,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3764429.npz"
+    },
+    {
+      "seed": 3766589,
+      "layout": 5,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3766589.npz"
+    },
+    {
+      "seed": 3760925,
+      "layout": 5,
+      "training": false,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3760925.npz"
+    },
+    {
+      "seed": 3759965,
+      "layout": 5,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3759965.npz"
+    },
+    {
+      "seed": 3761285,
+      "layout": 5,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3761285.npz"
+    },
+    {
+      "seed": 3773349,
+      "layout": 5,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3773349.npz"
+    },
+    {
+      "seed": 3760389,
+      "layout": 5,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3760389.npz"
+    },
+    {
+      "seed": 3767726,
+      "layout": 6,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3767726.npz"
+    },
+    {
+      "seed": 3760246,
+      "layout": 6,
+      "training": false,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3760246.npz"
+    },
+    {
+      "seed": 3751286,
+      "layout": 6,
+      "training": false,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3751286.npz"
+    },
+    {
+      "seed": 3758190,
+      "layout": 6,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3758190.npz"
+    },
+    {
+      "seed": 3754406,
+      "layout": 6,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3754406.npz"
+    },
+    {
+      "seed": 3771686,
+      "layout": 6,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3771686.npz"
+    },
+    {
+      "seed": 3250070,
+      "layout": 6,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3250070.npz"
+    },
+    {
+      "seed": 3757727,
+      "layout": 7,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3757727.npz"
+    },
+    {
+      "seed": 3758512,
+      "layout": 8,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3758512.npz"
+    },
+    {
+      "seed": 3757888,
+      "layout": 8,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3757888.npz"
+    },
+    {
+      "seed": 3765552,
+      "layout": 8,
+      "training": false,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3765552.npz"
+    },
+    {
+      "seed": 3771312,
+      "layout": 8,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3771312.npz"
+    },
+    {
+      "seed": 3770113,
+      "layout": 9,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3770113.npz"
+    },
+    {
+      "seed": 3670010,
+      "layout": 10,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-full-goal-20261206/approach/screen/early-runup/3670010.npz"
+    },
+    {
+      "seed": 3771555,
+      "layout": 11,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3771555.npz"
+    },
+    {
+      "seed": 3771211,
+      "layout": 11,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3771211.npz"
+    },
+    {
+      "seed": 3767115,
+      "layout": 11,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-assessment-collection/online/3767115.npz"
+    },
+    {
+      "seed": 3150652,
+      "layout": 12,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-goals-only/q1-kicking-two-stage-20261205-144222/online/3150652.npz"
+    },
+    {
+      "seed": 3670052,
+      "layout": 12,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-full-goal-20261206/native/screen/settle/3670052.npz"
+    },
+    {
+      "seed": 3000636,
+      "layout": 12,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-full/q1-robot-supermimic-20261205-111627/online/3000636.npz"
+    },
+    {
+      "seed": 3150053,
+      "layout": 13,
+      "training": true,
+      "frames": 96,
+      "source": "kicking-two-stage/q1-kicking-two-stage-20261205-132641/online/3150053.npz"
+    }
+  ]
+}

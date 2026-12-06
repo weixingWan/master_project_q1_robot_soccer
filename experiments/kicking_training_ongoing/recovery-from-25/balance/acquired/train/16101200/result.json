@@ -1,0 +1,16 @@
+{
+  "seed": 16101200,
+  "layout": 10,
+  "arms": {
+    "base": {
+      "cause": "goal",
+      "steps": 3460,
+      "first": 2.24,
+      "post": 7.415334174932902,
+      "goal": true,
+      "max_predicted_tilt": 0.6599142974831199,
+      "speed": 0.7465234854225082,
+      "release_error_deg": 35.75711125212932
+    }
+  }
+}

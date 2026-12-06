@@ -1,0 +1,256 @@
+{
+  "retry-fit": {
+    "retry-phase": {
+      "n": 24,
+      "goals": 9,
+      "falls": 10,
+      "foot_contacts": 22,
+      "repeated_before_goal": 2,
+      "repeat_verified_goals": 1,
+      "weak_first": 8,
+      "weak_first_repeat_goals": 1,
+      "gained": [
+        16200800,
+        16201800,
+        16202001,
+        16202100
+      ],
+      "lost": [
+        16200403,
+        16201000,
+        16201500
+      ],
+      "possible_long_retry_scoring_seeds": []
+    },
+    "parent": {
+      "n": 24,
+      "goals": 8,
+      "falls": 7,
+      "foot_contacts": 21,
+      "repeated_before_goal": 4,
+      "repeat_verified_goals": 2,
+      "weak_first": 10,
+      "weak_first_repeat_goals": 2,
+      "gained": [],
+      "lost": [],
+      "possible_long_retry_scoring_seeds": []
+    },
+    "retry-linear": {
+      "n": 24,
+      "goals": 7,
+      "falls": 6,
+      "foot_contacts": 20,
+      "repeated_before_goal": 5,
+      "repeat_verified_goals": 2,
+      "weak_first": 7,
+      "weak_first_repeat_goals": 2,
+      "gained": [
+        16201300,
+        16201600,
+        16201800,
+        16201901
+      ],
+      "lost": [
+        16200403,
+        16200901,
+        16201000,
+        16201500,
+        16202200
+      ],
+      "possible_long_retry_scoring_seeds": []
+    },
+    "retry-linear-soft": {
+      "n": 24,
+      "goals": 11,
+      "falls": 6,
+      "foot_contacts": 20,
+      "repeated_before_goal": 3,
+      "repeat_verified_goals": 1,
+      "weak_first": 4,
+      "weak_first_repeat_goals": 0,
+      "gained": [
+        16200800,
+        16201600,
+        16201800,
+        16201901,
+        16202001,
+        16202100
+      ],
+      "lost": [
+        16200403,
+        16201000,
+        16201200
+      ],
+      "possible_long_retry_scoring_seeds": []
+    },
+    "retry-phase-soft": {
+      "n": 24,
+      "goals": 12,
+      "falls": 2,
+      "foot_contacts": 21,
+      "repeated_before_goal": 5,
+      "repeat_verified_goals": 1,
+      "weak_first": 6,
+      "weak_first_repeat_goals": 1,
+      "gained": [
+        16200600,
+        16200800,
+        16201100,
+        16201600,
+        16201800,
+        16202001
+      ],
+      "lost": [
+        16200403,
+        16201000
+      ],
+      "possible_long_retry_scoring_seeds": []
+    }
+  },
+  "retry-check": {
+    "parent": {
+      "n": 24,
+      "goals": 10,
+      "falls": 4,
+      "foot_contacts": 21,
+      "repeated_before_goal": 6,
+      "repeat_verified_goals": 1,
+      "weak_first": 9,
+      "weak_first_repeat_goals": 1,
+      "gained": [],
+      "lost": [],
+      "possible_long_retry_scoring_seeds": []
+    },
+    "retry-linear": {
+      "n": 24,
+      "goals": 9,
+      "falls": 5,
+      "foot_contacts": 20,
+      "repeated_before_goal": 4,
+      "repeat_verified_goals": 1,
+      "weak_first": 9,
+      "weak_first_repeat_goals": 1,
+      "gained": [
+        16250407,
+        16250806,
+        16251407,
+        16252000
+      ],
+      "lost": [
+        16250106,
+        16250206,
+        16250900,
+        16251623,
+        16252309
+      ],
+      "possible_long_retry_scoring_seeds": [
+        16251407
+      ]
+    },
+    "retry-phase-soft": {
+      "n": 24,
+      "goals": 14,
+      "falls": 2,
+      "foot_contacts": 21,
+      "repeated_before_goal": 4,
+      "repeat_verified_goals": 3,
+      "weak_first": 9,
+      "weak_first_repeat_goals": 3,
+      "gained": [
+        16250712,
+        16250806,
+        16251407,
+        16251502,
+        16252000,
+        16252109,
+        16252205
+      ],
+      "lost": [
+        16250106,
+        16250900,
+        16251310
+      ],
+      "possible_long_retry_scoring_seeds": [
+        16252109
+      ]
+    }
+  },
+  "retry-more": {
+    "retry-matched-soft": {
+      "n": 24,
+      "goals": 14,
+      "falls": 2,
+      "foot_contacts": 23,
+      "repeated_before_goal": 6,
+      "repeat_verified_goals": 3,
+      "weak_first": 8,
+      "weak_first_repeat_goals": 3,
+      "gained": [
+        16270001
+      ],
+      "lost": [
+        16271700
+      ],
+      "possible_long_retry_scoring_seeds": [
+        16272000
+      ]
+    },
+    "parent": {
+      "n": 24,
+      "goals": 14,
+      "falls": 3,
+      "foot_contacts": 22,
+      "repeated_before_goal": 4,
+      "repeat_verified_goals": 3,
+      "weak_first": 5,
+      "weak_first_repeat_goals": 3,
+      "gained": [],
+      "lost": [],
+      "possible_long_retry_scoring_seeds": [
+        16272000,
+        16271800
+      ]
+    }
+  },
+  "retry-balanced": {
+    "parent": {
+      "n": 24,
+      "goals": 10,
+      "falls": 6,
+      "foot_contacts": 22,
+      "repeated_before_goal": 3,
+      "repeat_verified_goals": 1,
+      "weak_first": 10,
+      "weak_first_repeat_goals": 1,
+      "gained": [],
+      "lost": [],
+      "possible_long_retry_scoring_seeds": [
+        16285506
+      ]
+    },
+    "retry-balanced": {
+      "n": 24,
+      "goals": 5,
+      "falls": 3,
+      "foot_contacts": 21,
+      "repeated_before_goal": 4,
+      "repeat_verified_goals": 1,
+      "weak_first": 9,
+      "weak_first_repeat_goals": 1,
+      "gained": [
+        16285801
+      ],
+      "lost": [
+        16285506,
+        16286212,
+        16286421,
+        16286813,
+        16286902,
+        16287000
+      ],
+      "possible_long_retry_scoring_seeds": [
+        16287304
+      ]
+    }
+  }
+}

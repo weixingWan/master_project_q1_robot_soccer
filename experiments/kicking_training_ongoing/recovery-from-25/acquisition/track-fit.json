@@ -1,0 +1,7 @@
+{
+  "sha256": "a88073bc1d056684af0c20e90d4300732330f0a70a602897f33cb4abd4bdf8c4",
+  "source": "798146afb8d39cbaf29d7877a9fb6407dcb81a6885f418e03458ac7c3c005ca4",
+  "right_ball_tracking_window_s": 0.24,
+  "tracking_gain": 0.5,
+  "target_lateral_deadband_m": 0.17
+}

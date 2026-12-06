@@ -1,0 +1,44 @@
+{
+  "seed": 16100600,
+  "layout": 10,
+  "arms": {
+    "base": {
+      "cause": "fall",
+      "steps": 1470,
+      "first": 2.234,
+      "post": 2.2968469896579693,
+      "goal": false,
+      "max_predicted_tilt": 0.8199153202006904,
+      "speed": 5.464943617793823,
+      "release_error_deg": -18.63820725384565
+    },
+    "rotateL": {
+      "cause": "fall",
+      "steps": 1220,
+      "first": 2.25,
+      "post": 0.20323233756162118,
+      "goal": false,
+      "max_predicted_tilt": 0.8254041700339784,
+      "speed": 1.2527814469606753,
+      "release_error_deg": -3.760671126272299
+    },
+    "rotateR": {
+      "cause": "fall",
+      "steps": 1060,
+      "first": null,
+      "post": 0.0,
+      "goal": false,
+      "max_predicted_tilt": 0.5680491030677205
+    },
+    "support": {
+      "cause": "out",
+      "steps": 3870,
+      "first": 2.262,
+      "post": 2.9351658623559844,
+      "goal": false,
+      "max_predicted_tilt": 0.49858470945430095,
+      "speed": 1.2977294477536583,
+      "release_error_deg": -39.494612908515535
+    }
+  }
+}

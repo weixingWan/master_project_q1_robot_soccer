@@ -1,0 +1,62 @@
+{
+  "mixed": {
+    "episodes": 40,
+    "goals": 23,
+    "goals_without_second_bout": 22,
+    "misses": 17,
+    "failure_causes": {
+      "evaluation_horizon": 2,
+      "fall": 8,
+      "out": 7
+    },
+    "release_by_outcome": {
+      "evaluation_horizon": {
+        "episodes": 2,
+        "observed_release": 0,
+        "median_horizontal_first_release_m_s": null
+      },
+      "fall": {
+        "episodes": 8,
+        "observed_release": 6,
+        "median_horizontal_first_release_m_s": 0.2888187902285594
+      },
+      "goal": {
+        "episodes": 23,
+        "observed_release": 23,
+        "median_horizontal_first_release_m_s": 4.781693888289839
+      },
+      "out": {
+        "episodes": 7,
+        "observed_release": 7,
+        "median_horizontal_first_release_m_s": 1.5676569487966185
+      }
+    }
+  },
+  "close": {
+    "episodes": 24,
+    "goals": 13,
+    "goals_without_second_bout": 13,
+    "misses": 11,
+    "failure_causes": {
+      "out": 10,
+      "fall": 1
+    },
+    "release_by_outcome": {
+      "fall": {
+        "episodes": 1,
+        "observed_release": 1,
+        "median_horizontal_first_release_m_s": 1.1441986792741372
+      },
+      "goal": {
+        "episodes": 13,
+        "observed_release": 13,
+        "median_horizontal_first_release_m_s": 6.790153427514914
+      },
+      "out": {
+        "episodes": 10,
+        "observed_release": 10,
+        "median_horizontal_first_release_m_s": 4.031764819626119
+      }
+    }
+  }
+}

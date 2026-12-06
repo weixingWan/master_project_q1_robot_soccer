@@ -1,0 +1,40 @@
+{
+  "all": {
+    "n": 8,
+    "frozen": {
+      "goals": 4,
+      "contact": 7,
+      "falls": 1,
+      "effective": 7,
+      "mean_score": 8.90625
+    },
+    "candidate": {
+      "goals": 5,
+      "contact": 8,
+      "falls": 2,
+      "effective": 8,
+      "mean_score": 10.78125
+    },
+    "rescues": 2,
+    "losses": 1
+  },
+  "far +60": {
+    "n": 8,
+    "frozen": {
+      "goals": 4,
+      "contact": 7,
+      "falls": 1,
+      "effective": 7,
+      "mean_score": 8.90625
+    },
+    "candidate": {
+      "goals": 5,
+      "contact": 8,
+      "falls": 2,
+      "effective": 8,
+      "mean_score": 10.78125
+    },
+    "rescues": 2,
+    "losses": 1
+  }
+}

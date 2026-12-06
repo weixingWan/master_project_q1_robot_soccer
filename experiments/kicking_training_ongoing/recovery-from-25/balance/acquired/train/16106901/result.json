@@ -1,0 +1,26 @@
+{
+  "seed": 16106901,
+  "layout": 11,
+  "arms": {
+    "base": {
+      "cause": "out",
+      "steps": 10130,
+      "first": 2.2560000000000002,
+      "post": 1.9030054785791277,
+      "goal": false,
+      "max_predicted_tilt": 0.4853708978192309,
+      "speed": 0.6576246363243222,
+      "release_error_deg": -42.13360465951881
+    },
+    "rotateL": {
+      "cause": "goal",
+      "steps": 8100,
+      "first": 2.224,
+      "post": 5.699620168026788,
+      "goal": true,
+      "max_predicted_tilt": 0.5648039581880153,
+      "speed": 0.8073311735442184,
+      "release_error_deg": -10.424239046143228
+    }
+  }
+}

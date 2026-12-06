@@ -1,0 +1,13 @@
+{
+  "seed": 16611004,
+  "layout": 10,
+  "success": false,
+  "terminal": "evaluation_horizon",
+  "weak_first": false,
+  "first_touch_s": null,
+  "attempts": [],
+  "first_sustained_sighting_s": null,
+  "sustained_by_2s": false,
+  "panel": "close",
+  "sha256": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c"
+}

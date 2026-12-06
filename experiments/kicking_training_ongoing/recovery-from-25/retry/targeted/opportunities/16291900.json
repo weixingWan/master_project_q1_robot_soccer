@@ -1,0 +1,19 @@
+{
+  "seed": 16291900,
+  "layout": 22,
+  "group": "3m",
+  "cause": "evaluation_horizon",
+  "goal": false,
+  "any_touch": false,
+  "before_goal_bouts": {
+    "0.1": 0,
+    "0.3": 0
+  },
+  "release": null,
+  "opportunities": {},
+  "before_next_bout": null,
+  "slow": null,
+  "rolling": null,
+  "fast": null,
+  "any_speed": null
+}

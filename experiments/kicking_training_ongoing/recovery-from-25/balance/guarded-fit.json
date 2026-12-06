@@ -1,0 +1,7 @@
+{
+  "training_starts": 24,
+  "eligible_physical_improvements": 56,
+  "preservation_frames": 3107,
+  "rms_change_on_preservation": 0.005896730348467827,
+  "rms_change_on_physical_improvements": 0.025293421000242233
+}

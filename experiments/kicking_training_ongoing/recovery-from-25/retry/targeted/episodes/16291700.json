@@ -1,0 +1,54 @@
+{
+  "task": "kicking",
+  "case_id": "private",
+  "seed": 16291700,
+  "initial_conditions": {
+    "base_case": {
+      "distance": 0.8,
+      "heading_degrees": 60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ]
+    },
+    "position_offset_xy_m": [
+      0.013821157408704645,
+      0.015327823151958367
+    ],
+    "yaw_offset_deg": -0.7919537499643878,
+    "robot_xy": [
+      -1.7861773691199643,
+      0.016863255325235364
+    ],
+    "ball_xy": [
+      -0.9861788425912954,
+      0.015327823151958367
+    ]
+  },
+  "success": true,
+  "verified_success": true,
+  "effective_kick": true,
+  "reached_ball": true,
+  "goal": true,
+  "fall": false,
+  "timeout": false,
+  "out_of_bounds": false,
+  "terminal_cause": "goal",
+  "failure_reason": null,
+  "first_touch_s": 2.294,
+  "completion_time_s": 5.46,
+  "initial_distance_to_goal_m": 7.98619355187535,
+  "max_goal_progress_m": 7.670720973723464,
+  "post_touch_progress_m": 7.621300865612907,
+  "progress": 1.0,
+  "steps": 2730,
+  "foot_contact_bouts": 1,
+  "goal_line_crossing_s": 4.468,
+  "secondary_contacts": [],
+  "strict_reapproach": false,
+  "split": "train",
+  "layout": 10,
+  "group": "0.8m_+60",
+  "actor_sha256": "6664bd2485ea1ad72f53765d0147de7b346e58a19ca27c70cffb46324286cc0d",
+  "trajectory": null
+}

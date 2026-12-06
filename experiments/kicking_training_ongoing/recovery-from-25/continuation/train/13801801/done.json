@@ -1,0 +1,15 @@
+{
+  "seed": 13801801,
+  "layout": 18,
+  "snapshot_step": 1930,
+  "records": {
+    "parent": {
+      "cause": "goal",
+      "steps": 4100,
+      "first": 4.2700000000000005,
+      "goal": true,
+      "post": 6.909550056850495,
+      "max_progress": 6.910077303798533
+    }
+  }
+}

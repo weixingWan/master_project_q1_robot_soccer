@@ -1,0 +1,257 @@
+{
+  "seeds": 24,
+  "per_start_clock": [
+    {
+      "seed": 16010000,
+      "first_interior_step": 5,
+      "last_interior_step": 37,
+      "peak_pulse": 0.40976444287862335
+    },
+    {
+      "seed": 16010100,
+      "first_interior_step": 5,
+      "last_interior_step": 29,
+      "peak_pulse": 0.4074963199565118
+    },
+    {
+      "seed": 16010200,
+      "first_interior_step": 5,
+      "last_interior_step": 38,
+      "peak_pulse": 0.4098160824067198
+    },
+    {
+      "seed": 16010302,
+      "first_interior_step": 5,
+      "last_interior_step": 38,
+      "peak_pulse": 0.4090813048858924
+    },
+    {
+      "seed": 16010401,
+      "first_interior_step": 5,
+      "last_interior_step": 835,
+      "peak_pulse": 0.4061217887459449
+    },
+    {
+      "seed": 16010500,
+      "first_interior_step": 5,
+      "last_interior_step": 29,
+      "peak_pulse": 0.40929559046168246
+    },
+    {
+      "seed": 16010600,
+      "first_interior_step": 5,
+      "last_interior_step": 29,
+      "peak_pulse": 0.4093293015896408
+    },
+    {
+      "seed": 16010700,
+      "first_interior_step": 5,
+      "last_interior_step": 235,
+      "peak_pulse": 0.40972822519065366
+    },
+    {
+      "seed": 16010800,
+      "first_interior_step": 5,
+      "last_interior_step": 38,
+      "peak_pulse": 0.4093177528160938
+    },
+    {
+      "seed": 16010900,
+      "first_interior_step": 5,
+      "last_interior_step": 30,
+      "peak_pulse": 0.4093293015896408
+    },
+    {
+      "seed": 16011000,
+      "first_interior_step": 5,
+      "last_interior_step": 38,
+      "peak_pulse": 0.4069356217603529
+    },
+    {
+      "seed": 16011100,
+      "first_interior_step": 5,
+      "last_interior_step": 1818,
+      "peak_pulse": 0.40974677839625834
+    },
+    {
+      "seed": 16011200,
+      "first_interior_step": 5,
+      "last_interior_step": 31,
+      "peak_pulse": 0.4093293015896408
+    },
+    {
+      "seed": 16011300,
+      "first_interior_step": 5,
+      "last_interior_step": 249,
+      "peak_pulse": 0.4098077065516253
+    },
+    {
+      "seed": 16011400,
+      "first_interior_step": 5,
+      "last_interior_step": 38,
+      "peak_pulse": 0.40880630253699923
+    },
+    {
+      "seed": 16011500,
+      "first_interior_step": 5,
+      "last_interior_step": 30,
+      "peak_pulse": 0.4093293015896408
+    },
+    {
+      "seed": 16011600,
+      "first_interior_step": 5,
+      "last_interior_step": 38,
+      "peak_pulse": 0.4037122292854028
+    },
+    {
+      "seed": 16011700,
+      "first_interior_step": 5,
+      "last_interior_step": 38,
+      "peak_pulse": 0.4016309254470898
+    },
+    {
+      "seed": 16011800,
+      "first_interior_step": 5,
+      "last_interior_step": 1048,
+      "peak_pulse": 0.40697438903961175
+    },
+    {
+      "seed": 16011901,
+      "first_interior_step": 5,
+      "last_interior_step": 37,
+      "peak_pulse": 0.4035456487141024
+    },
+    {
+      "seed": 16012000,
+      "first_interior_step": 5,
+      "last_interior_step": 396,
+      "peak_pulse": 0.40920664864522804
+    },
+    {
+      "seed": 16012100,
+      "first_interior_step": 5,
+      "last_interior_step": 37,
+      "peak_pulse": 0.4089737916426613
+    },
+    {
+      "seed": 16012201,
+      "first_interior_step": 5,
+      "last_interior_step": 29,
+      "peak_pulse": 0.40169516171407527
+    },
+    {
+      "seed": 16012300,
+      "first_interior_step": 5,
+      "last_interior_step": 29,
+      "peak_pulse": 0.40721513723041036
+    }
+  ],
+  "by_phase": {
+    "all": {
+      "frames": 21238,
+      "clock_min": 0.0,
+      "clock_max": 1.0,
+      "bit_identical_all_arms": 20247,
+      "max_raw_difference": 0.13999994099140167,
+      "max_bounded_joint_difference_degrees": 7.219264919667004,
+      "physically_identical_frames": 20247
+    },
+    "start": {
+      "frames": 144,
+      "clock_min": 0.8585433959960938,
+      "clock_max": 1.0,
+      "bit_identical_all_arms": 0,
+      "max_raw_difference": 0.042677879333496094,
+      "max_bounded_joint_difference_degrees": 2.200736469449591,
+      "physically_identical_frames": 0
+    },
+    "transition": {
+      "frames": 816,
+      "clock_min": 0.0,
+      "clock_max": 0.9684001207351685,
+      "bit_identical_all_arms": 134,
+      "max_raw_difference": 0.13999994099140167,
+      "max_bounded_joint_difference_degrees": 7.219264919667004,
+      "physically_identical_frames": 134
+    },
+    "mature": {
+      "frames": 20278,
+      "clock_min": 0.0,
+      "clock_max": 0.0595516562461853,
+      "bit_identical_all_arms": 20113,
+      "max_raw_difference": 0.05243787169456482,
+      "max_bounded_joint_difference_degrees": 2.7040223735365654,
+      "physically_identical_frames": 20113
+    }
+  },
+  "unmodified_tensors": [
+    "encoder.0.weight",
+    "encoder.0.bias",
+    "encoder.2.weight",
+    "encoder.2.bias",
+    "encoder.4.weight",
+    "encoder.4.bias",
+    "decoder.0.weight",
+    "decoder.0.bias",
+    "decoder.2.weight",
+    "decoder.2.bias",
+    "decoder.4.weight",
+    "decoder.4.bias",
+    "decoder.6.bias"
+  ],
+  "only_modified_columns": [
+    104,
+    32
+  ],
+  "mature_by_actor": {
+    "soft-brace": {
+      "frames": 20278,
+      "bitwise_identical": 20113,
+      "joint_command_identical": 20113,
+      "max_abs_raw": 0.024346157908439636,
+      "max_joint_degrees": 1.2554399958671187,
+      "within_1e6_raw": 20131,
+      "within_001_degree": 20156,
+      "degree_percentiles": [
+        0.0,
+        0.0,
+        0.0,
+        0.006391020812985627,
+        0.7435761647783805
+      ]
+    },
+    "brace": {
+      "frames": 20278,
+      "bitwise_identical": 20113,
+      "joint_command_identical": 20113,
+      "max_abs_raw": 0.05243787169456482,
+      "max_joint_degrees": 2.7040223735365654,
+      "within_1e6_raw": 20122,
+      "within_001_degree": 20155,
+      "degree_percentiles": [
+        0.0,
+        0.0,
+        0.0,
+        0.013764210022014391,
+        1.6015486160360877
+      ]
+    },
+    "brace-yaw": {
+      "frames": 20278,
+      "bitwise_identical": 20113,
+      "joint_command_identical": 20113,
+      "max_abs_raw": 0.03558284044265747,
+      "max_joint_degrees": 2.1245918130349963,
+      "within_1e6_raw": 20129,
+      "within_001_degree": 20156,
+      "degree_percentiles": [
+        0.0,
+        0.0,
+        0.0,
+        0.010815604550715192,
+        1.2583605181642004
+      ]
+    }
+  },
+  "batch_size": 1
+}

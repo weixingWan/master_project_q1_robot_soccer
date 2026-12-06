@@ -1,0 +1,39 @@
+{
+  "seed": 16291600,
+  "layout": 20,
+  "group": "3m",
+  "cause": "out",
+  "goal": false,
+  "any_touch": true,
+  "before_goal_bouts": {
+    "0.1": 1,
+    "0.3": 1
+  },
+  "release": {
+    "t_s": 4.366,
+    "speed_m_s": 0.5006300707957655,
+    "abs_heading_error_deg": 76.55455535968375
+  },
+  "opportunities": {
+    "0.75m_0.25mps": null,
+    "0.75m_0.5mps": null,
+    "0.75m_0.75mps": 4.866,
+    "0.75m_1.5mps": 4.866,
+    "0.75m_3mps": 4.866,
+    "1m_0.25mps": null,
+    "1m_0.5mps": null,
+    "1m_0.75mps": 4.866,
+    "1m_1.5mps": 4.866,
+    "1m_3mps": 4.866,
+    "1.5m_0.25mps": null,
+    "1.5m_0.5mps": null,
+    "1.5m_0.75mps": 4.866,
+    "1.5m_1.5mps": 4.866,
+    "1.5m_3mps": 4.866
+  },
+  "before_next_bout": 4.866,
+  "slow": null,
+  "rolling": 4.866,
+  "fast": null,
+  "any_speed": 4.866
+}

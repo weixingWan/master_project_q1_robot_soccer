@@ -1,0 +1,15 @@
+{
+  "base": "/home/wan/Downloads/robotkicking/linux-kicking-training/logs/kicking-recovery-from25/acquisition/latent-strong.pt",
+  "rescues": 3,
+  "legal_gate_features": "second decoder hidden layer, 256",
+  "reserved_lanes": [
+    113,
+    119
+  ],
+  "reconstruction_rms": 0.0009203496156260371,
+  "training_positive_frames": 33,
+  "positive_gate_rmse": 0.026768594980239868,
+  "preservation_gate_rms": 0.0066128442995250225,
+  "max_prefix_gate": 0.12564706802368164,
+  "samples": 3503
+}

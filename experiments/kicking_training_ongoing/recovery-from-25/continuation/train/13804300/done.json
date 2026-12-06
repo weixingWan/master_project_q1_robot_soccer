@@ -1,0 +1,55 @@
+{
+  "seed": 13804300,
+  "layout": 19,
+  "snapshot_step": 1920,
+  "records": {
+    "parent": {
+      "cause": "fall",
+      "steps": 15150,
+      "first": 4.256,
+      "goal": false,
+      "post": 4.719706359565959,
+      "max_progress": 4.8192833344740125
+    },
+    "approach": {
+      "cause": "goal",
+      "steps": 4170,
+      "first": 4.252,
+      "goal": true,
+      "post": 4.880978149912739,
+      "max_progress": 4.95389818249158
+    },
+    "brace": {
+      "cause": "out",
+      "steps": 3670,
+      "first": 4.242,
+      "goal": false,
+      "post": 4.503301343901746,
+      "max_progress": 4.572289607810456
+    },
+    "retry": {
+      "cause": "fall",
+      "steps": 14950,
+      "first": 4.256,
+      "goal": false,
+      "post": 4.719706359565801,
+      "max_progress": 4.819283334473854
+    },
+    "release": {
+      "cause": "goal",
+      "steps": 3530,
+      "first": 4.258,
+      "goal": true,
+      "post": 5.022483044254683,
+      "max_progress": 5.122546403316208
+    },
+    "recover": {
+      "cause": "fall",
+      "steps": 19950,
+      "first": 4.256,
+      "goal": false,
+      "post": 4.719706359566902,
+      "max_progress": 4.819283334474956
+    }
+  }
+}

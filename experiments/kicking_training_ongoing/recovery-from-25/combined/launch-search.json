@@ -1,0 +1,24 @@
+{
+  "parent": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "projected_launch": "979239e59b85c5a6a4739f02f26ffbe315b739c2ed067347b0557b25a985f25d",
+  "search_actor": "050d4c5673d28fb7272262cf7e09f52fe7d1a3836f5825cf7848599dda2b3508",
+  "search_source": "acquisition/anchor-strong.pt",
+  "training_seeds": 81,
+  "held_out_frames": 730,
+  "isolated_compression_action_rms": 5.7864568248078285e-08,
+  "search_ports": [
+    [],
+    [
+      55,
+      58
+    ]
+  ],
+  "new_ports": [
+    [],
+    [
+      113,
+      23
+    ]
+  ],
+  "sha256": "6664bd2485ea1ad72f53765d0147de7b346e58a19ca27c70cffb46324286cc0d"
+}

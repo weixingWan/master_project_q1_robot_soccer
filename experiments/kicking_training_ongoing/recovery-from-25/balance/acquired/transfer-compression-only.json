@@ -1,0 +1,80 @@
+[
+  {
+    "seed": 16100000,
+    "layout": 10,
+    "original": "out",
+    "demonstrator": "goal",
+    "student": "out",
+    "student_first_touch_s": 2.308,
+    "parent_first_touch_s": 2.164,
+    "expected_bridge_start": 1.864,
+    "first_trigger_s": null,
+    "pre_event_peak": 0.0065486133098602295,
+    "pulse_peak": 0.08741441369056702
+  },
+  {
+    "seed": 16100104,
+    "layout": 11,
+    "original": "goal",
+    "demonstrator": "goal",
+    "student": "goal",
+    "student_first_touch_s": 2.5020000000000002,
+    "parent_first_touch_s": 2.176,
+    "expected_bridge_start": 1.8760000000000001,
+    "first_trigger_s": null,
+    "pre_event_peak": 0.0044696033000946045,
+    "pulse_peak": 0.11373859643936157
+  },
+  {
+    "seed": 16101200,
+    "layout": 10,
+    "original": "goal",
+    "demonstrator": "goal",
+    "student": "out",
+    "student_first_touch_s": 2.184,
+    "parent_first_touch_s": 2.24,
+    "expected_bridge_start": 1.9400000000000002,
+    "first_trigger_s": null,
+    "pre_event_peak": 0.02181592583656311,
+    "pulse_peak": 0.09058022499084473
+  },
+  {
+    "seed": 16101300,
+    "layout": 11,
+    "original": "out",
+    "demonstrator": "goal",
+    "student": "goal",
+    "student_first_touch_s": 2.226,
+    "parent_first_touch_s": 2.208,
+    "expected_bridge_start": 1.9080000000000001,
+    "first_trigger_s": null,
+    "pre_event_peak": 0.0047071874141693115,
+    "pulse_peak": 0.11014392971992493
+  },
+  {
+    "seed": 16106400,
+    "layout": 10,
+    "original": "goal",
+    "demonstrator": "goal",
+    "student": "fall",
+    "student_first_touch_s": 2.306,
+    "parent_first_touch_s": 2.282,
+    "expected_bridge_start": 1.982,
+    "first_trigger_s": null,
+    "pre_event_peak": 0.02058577537536621,
+    "pulse_peak": 0.04814028739929199
+  },
+  {
+    "seed": 16106901,
+    "layout": 11,
+    "original": "out",
+    "demonstrator": "goal",
+    "student": "out",
+    "student_first_touch_s": 2.186,
+    "parent_first_touch_s": 2.2560000000000002,
+    "expected_bridge_start": 1.9560000000000002,
+    "first_trigger_s": 1.92,
+    "pre_event_peak": 0.07210654020309448,
+    "pulse_peak": 0.20711550116539001
+  }
+]

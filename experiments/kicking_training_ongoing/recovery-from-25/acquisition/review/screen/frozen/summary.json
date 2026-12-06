@@ -1,0 +1,52 @@
+{
+  "n": 16,
+  "goals": 3,
+  "contacts": 10,
+  "effective": 10,
+  "falls": 2,
+  "outs": 5,
+  "timeouts": 6,
+  "score": 4.453125,
+  "by_distance": {
+    "0.4": {
+      "n": 2,
+      "goals": 1,
+      "contacts": 2,
+      "effective": 2,
+      "falls": 0,
+      "outs": 1,
+      "timeouts": 0,
+      "score": 9.375
+    },
+    "0.8": {
+      "n": 8,
+      "goals": 0,
+      "contacts": 4,
+      "effective": 4,
+      "falls": 2,
+      "outs": 1,
+      "timeouts": 5,
+      "score": 1.875
+    },
+    "1.5": {
+      "n": 3,
+      "goals": 2,
+      "contacts": 3,
+      "effective": 3,
+      "falls": 0,
+      "outs": 1,
+      "timeouts": 0,
+      "score": 11.25
+    },
+    "3.0": {
+      "n": 3,
+      "goals": 0,
+      "contacts": 1,
+      "effective": 1,
+      "falls": 0,
+      "outs": 2,
+      "timeouts": 1,
+      "score": 1.25
+    }
+  }
+}

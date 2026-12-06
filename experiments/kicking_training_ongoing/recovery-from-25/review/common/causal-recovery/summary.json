@@ -1,0 +1,54 @@
+{
+  "all": {
+    "n": 36,
+    "goals": 18,
+    "contacts": 34,
+    "falls": 6,
+    "postcontact_falls": 5,
+    "retries": 1,
+    "goals_after_retry": 0,
+    "weak": 3,
+    "weak_retry_goals": 0,
+    "sighted_1s": 33,
+    "score": 9.166666666666666
+  },
+  "close_right": {
+    "n": 8,
+    "goals": 4,
+    "contacts": 8,
+    "falls": 1,
+    "postcontact_falls": 1,
+    "retries": 0,
+    "goals_after_retry": 0,
+    "weak": 0,
+    "weak_retry_goals": 0,
+    "sighted_1s": 8,
+    "score": 9.375
+  },
+  "far_right": {
+    "n": 4,
+    "goals": 2,
+    "contacts": 4,
+    "falls": 0,
+    "postcontact_falls": 0,
+    "retries": 0,
+    "goals_after_retry": 0,
+    "weak": 1,
+    "weak_retry_goals": 0,
+    "sighted_1s": 4,
+    "score": 9.375
+  },
+  "close": {
+    "n": 16,
+    "goals": 8,
+    "contacts": 16,
+    "falls": 1,
+    "postcontact_falls": 1,
+    "retries": 0,
+    "goals_after_retry": 0,
+    "weak": 0,
+    "weak_retry_goals": 0,
+    "sighted_1s": 16,
+    "score": 9.375
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "mixed": {
+    "replayed": 11,
+    "close_right": 4,
+    "right_sustained_by_2s": 4,
+    "physically_distinct_retries": 0,
+    "verified_retry_goals": 0,
+    "weak_first_distinct_retry_goals": 0
+  },
+  "close": {
+    "replayed": 8,
+    "close_right": 8,
+    "right_sustained_by_2s": 8,
+    "physically_distinct_retries": 0,
+    "verified_retry_goals": 0,
+    "weak_first_distinct_retry_goals": 0
+  }
+}

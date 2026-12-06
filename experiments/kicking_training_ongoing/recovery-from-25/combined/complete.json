@@ -1,0 +1,83 @@
+{
+  "parent": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "sha256": "f4155d5bcc525a4215dc6b2a796ee65757b8074052692710013fa78b2f59f160",
+  "sources": [
+    {
+      "file": "combined/launch-search.pt",
+      "sha256": "6664bd2485ea1ad72f53765d0147de7b346e58a19ca27c70cffb46324286cc0d",
+      "coefficient": 1.0,
+      "tensors": {
+        "encoder.0.weight": {
+          "changed": 79000,
+          "overlap": 0
+        },
+        "encoder.0.bias": {
+          "changed": 20,
+          "overlap": 0
+        },
+        "encoder.2.weight": {
+          "changed": 123386,
+          "overlap": 0
+        },
+        "encoder.2.bias": {
+          "changed": 127,
+          "overlap": 0
+        },
+        "encoder.4.weight": {
+          "changed": 4809,
+          "overlap": 0
+        },
+        "encoder.4.bias": {
+          "changed": 63,
+          "overlap": 0
+        }
+      }
+    },
+    {
+      "file": "continuation/bounded.pt",
+      "sha256": "5caf7a39ae9a16d83c5aa78c0be1c749a694caeb2d0c040bbc8b60f0d11f39c5",
+      "coefficient": 1.0,
+      "tensors": {
+        "decoder.0.weight": {
+          "changed": 1144,
+          "overlap": 0
+        },
+        "decoder.0.bias": {
+          "changed": 8,
+          "overlap": 0
+        },
+        "decoder.2.weight": {
+          "changed": 65288,
+          "overlap": 0
+        },
+        "decoder.2.bias": {
+          "changed": 255,
+          "overlap": 0
+        }
+      }
+    },
+    {
+      "file": "retry/retry-phase-soft.pt",
+      "sha256": "b135e9ef7ba4069bb77f5e02d38640eeba4ccf6f8b4088337f028f6a30daa749",
+      "coefficient": 1.0,
+      "tensors": {
+        "decoder.4.weight": {
+          "changed": 2048,
+          "overlap": 0
+        },
+        "decoder.4.bias": {
+          "changed": 8,
+          "overlap": 0
+        },
+        "decoder.6.weight": {
+          "changed": 2816,
+          "overlap": 0
+        },
+        "decoder.6.bias": {
+          "changed": 22,
+          "overlap": 0
+        }
+      }
+    }
+  ]
+}

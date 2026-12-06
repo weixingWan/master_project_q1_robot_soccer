@@ -1,0 +1,38 @@
+{
+  "encoder.2.weight": {
+    "count": 2048,
+    "rows": [
+      55,
+      58
+    ],
+    "shape": [
+      128,
+      1024
+    ]
+  },
+  "encoder.2.bias": {
+    "count": 2,
+    "rows": [
+      55,
+      58
+    ],
+    "shape": [
+      128
+    ]
+  },
+  "encoder.4.weight": {
+    "count": 621,
+    "rows": "dense",
+    "shape": [
+      64,
+      128
+    ]
+  },
+  "encoder.4.bias": {
+    "count": 63,
+    "rows": "dense",
+    "shape": [
+      64
+    ]
+  }
+}

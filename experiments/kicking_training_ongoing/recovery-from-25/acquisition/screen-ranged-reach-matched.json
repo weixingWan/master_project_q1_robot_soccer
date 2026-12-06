@@ -1,0 +1,97 @@
+{
+  "all": {
+    "n": 16,
+    "frozen": {
+      "goals": 3,
+      "contact": 10,
+      "falls": 2,
+      "effective": 10,
+      "mean_score": 4.453125
+    },
+    "candidate": {
+      "goals": 6,
+      "contact": 14,
+      "falls": 1,
+      "effective": 13,
+      "mean_score": 7.421875
+    },
+    "rescues": 4,
+    "losses": 1
+  },
+  "close +60": {
+    "n": 6,
+    "frozen": {
+      "goals": 0,
+      "contact": 2,
+      "falls": 1,
+      "effective": 2,
+      "mean_score": 1.25
+    },
+    "candidate": {
+      "goals": 2,
+      "contact": 6,
+      "falls": 0,
+      "effective": 6,
+      "mean_score": 7.5
+    },
+    "rescues": 2,
+    "losses": 0
+  },
+  "far +60": {
+    "n": 2,
+    "frozen": {
+      "goals": 0,
+      "contact": 0,
+      "falls": 0,
+      "effective": 0,
+      "mean_score": 0.0
+    },
+    "candidate": {
+      "goals": 0,
+      "contact": 2,
+      "falls": 1,
+      "effective": 1,
+      "mean_score": 3.125
+    },
+    "rescues": 0,
+    "losses": 0
+  },
+  "medium +60": {
+    "n": 2,
+    "frozen": {
+      "goals": 1,
+      "contact": 2,
+      "falls": 0,
+      "effective": 2,
+      "mean_score": 9.375
+    },
+    "candidate": {
+      "goals": 2,
+      "contact": 2,
+      "falls": 0,
+      "effective": 2,
+      "mean_score": 15.0
+    },
+    "rescues": 1,
+    "losses": 0
+  },
+  "other": {
+    "n": 6,
+    "frozen": {
+      "goals": 2,
+      "contact": 6,
+      "falls": 1,
+      "effective": 6,
+      "mean_score": 7.5
+    },
+    "candidate": {
+      "goals": 2,
+      "contact": 4,
+      "falls": 0,
+      "effective": 4,
+      "mean_score": 6.25
+    },
+    "rescues": 1,
+    "losses": 1
+  }
+}

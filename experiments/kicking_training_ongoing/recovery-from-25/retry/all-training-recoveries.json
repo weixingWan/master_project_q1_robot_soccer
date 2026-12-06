@@ -1,0 +1,2231 @@
+{
+  "sources": {
+    "prior218": 218,
+    "collection2692": 2692,
+    "coverage": 17,
+    "later_online": 307,
+    "additional": 26,
+    "archived": 129
+  },
+  "total_episodes": 3389,
+  "unique_seeds": 3099,
+  "base_pool": 2910,
+  "identified": 124,
+  "unique_identified_seeds": 113,
+  "prior_fit": 50,
+  "training_pool_by_layout": {
+    "0": 235,
+    "1": 94,
+    "2": 882,
+    "3": 1012,
+    "4": 89,
+    "5": 53,
+    "6": 147,
+    "7": 32,
+    "8": 10,
+    "9": 6,
+    "10": 48,
+    "11": 53,
+    "12": 23,
+    "13": 6,
+    "14": 3,
+    "15": 4,
+    "16": 3,
+    "17": 1,
+    "18": 272,
+    "19": 372,
+    "20": 10,
+    "21": 8,
+    "22": 15,
+    "23": 11
+  },
+  "identified_by_layout": {
+    "0": 2,
+    "1": 2,
+    "2": 0,
+    "3": 0,
+    "4": 84,
+    "5": 12,
+    "6": 7,
+    "7": 1,
+    "8": 4,
+    "9": 1,
+    "10": 1,
+    "11": 3,
+    "12": 5,
+    "13": 2,
+    "14": 0,
+    "15": 0,
+    "16": 0,
+    "17": 0,
+    "18": 0,
+    "19": 0,
+    "20": 0,
+    "21": 0,
+    "22": 0,
+    "23": 0
+  },
+  "additional_by_layout": {
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 53,
+    "5": 5,
+    "6": 7,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 4,
+    "13": 2,
+    "14": 0,
+    "15": 0,
+    "16": 0,
+    "17": 0,
+    "18": 0,
+    "19": 0,
+    "20": 0,
+    "21": 0,
+    "22": 0,
+    "23": 0
+  },
+  "additional_in_base_pool_by_layout": {
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 42,
+    "5": 3,
+    "6": 6,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 2,
+    "13": 1,
+    "14": 0,
+    "15": 0,
+    "16": 0,
+    "17": 0,
+    "18": 0,
+    "19": 0,
+    "20": 0,
+    "21": 0,
+    "22": 0,
+    "23": 0
+  },
+  "criteria": ">=500ms conservatively free of logged contact, >=0.10m extra horizontal clearance and >=0.20 m/s changed horizontal ball velocity on subsequent contact before goal crossing. Stored control-frame physics traces.",
+  "rows": [
+    {
+      "source": "prior218",
+      "seed": 3000004,
+      "layout": 4,
+      "path": "kicking-full/q1-robot-supermimic-20261205-111627/online/3000004.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 70,
+          "next_bout_frame": 2174,
+          "release_s": 42.08,
+          "extra_separation_m": 0.9080302143897605,
+          "velocity_change_m_s": 5.4152473037776
+        }
+      ]
+    },
+    {
+      "source": "prior218",
+      "seed": 3000124,
+      "layout": 4,
+      "path": "kicking-wide/q1-robot-supermimic-20261205-103145/online/3000124.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 94,
+          "next_bout_frame": 823,
+          "release_s": 14.58,
+          "extra_separation_m": 1.5345417501698009,
+          "velocity_change_m_s": 5.060777763484431
+        }
+      ]
+    },
+    {
+      "source": "prior218",
+      "seed": 3000244,
+      "layout": 4,
+      "path": "kicking-full/q1-robot-supermimic-20261205-111627/online/3000244.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 69,
+          "next_bout_frame": 2096,
+          "release_s": 40.54,
+          "extra_separation_m": 3.4748272395203315,
+          "velocity_change_m_s": 3.747604392445924
+        }
+      ]
+    },
+    {
+      "source": "prior218",
+      "seed": 3000636,
+      "layout": 12,
+      "path": "kicking-full/q1-robot-supermimic-20261205-111627/online/3000636.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 650,
+          "next_bout_frame": 2423,
+          "release_s": 35.46,
+          "extra_separation_m": 4.073369424288115,
+          "velocity_change_m_s": 7.7993770684437465
+        }
+      ]
+    },
+    {
+      "source": "prior218",
+      "seed": 3150053,
+      "layout": 13,
+      "path": "kicking-two-stage/q1-kicking-two-stage-20261205-132641/online/3150053.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 705,
+          "next_bout_frame": 1558,
+          "release_s": 17.06,
+          "extra_separation_m": 2.243698038828615,
+          "velocity_change_m_s": 6.0250448651473345
+        }
+      ]
+    },
+    {
+      "source": "prior218",
+      "seed": 3150069,
+      "layout": 5,
+      "path": "kicking-two-stage/q1-kicking-two-stage-20261205-132641/online/3150069.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 70,
+          "next_bout_frame": 1408,
+          "release_s": 26.76,
+          "extra_separation_m": 1.863173392151444,
+          "velocity_change_m_s": 5.666114862289484
+        }
+      ]
+    },
+    {
+      "source": "prior218",
+      "seed": 3150308,
+      "layout": 4,
+      "path": "kicking-two-stage/q1-kicking-two-stage-20261205-132641/online/3150308.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 84,
+          "next_bout_frame": 2018,
+          "release_s": 38.68,
+          "extra_separation_m": 3.8467316059376055,
+          "velocity_change_m_s": 7.148092446492523
+        }
+      ]
+    },
+    {
+      "source": "prior218",
+      "seed": 3150588,
+      "layout": 4,
+      "path": "kicking-two-stage/q1-kicking-two-stage-20261205-132641/online/3150588.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 71,
+          "next_bout_frame": 1389,
+          "release_s": 26.36,
+          "extra_separation_m": 1.7686123011418664,
+          "velocity_change_m_s": 3.327851307774466
+        }
+      ]
+    },
+    {
+      "source": "prior218",
+      "seed": 3150604,
+      "layout": 4,
+      "path": "kicking-two-stage/q1-kicking-two-stage-20261205-132641/online/3150604.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 98,
+          "next_bout_frame": 1092,
+          "release_s": 19.88,
+          "extra_separation_m": 1.438988857801385,
+          "velocity_change_m_s": 5.89675789615151
+        }
+      ]
+    },
+    {
+      "source": "prior218",
+      "seed": 3150652,
+      "layout": 12,
+      "path": "kicking-goals-only/q1-kicking-two-stage-20261205-144222/online/3150652.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 692,
+          "next_bout_frame": 2525,
+          "release_s": 36.660000000000004,
+          "extra_separation_m": 2.0539060963950933,
+          "velocity_change_m_s": 5.596713750940623
+        }
+      ]
+    },
+    {
+      "source": "prior218",
+      "seed": 3150908,
+      "layout": 4,
+      "path": "kicking-expanded-training/q1-kicking-two-stage-20261205-154238/online/3150908.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 82,
+          "next_bout_frame": 1207,
+          "release_s": 22.5,
+          "extra_separation_m": 1.0169351816461687,
+          "velocity_change_m_s": 7.662335027431051
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3750084,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3750084.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 119,
+          "next_bout_frame": 1402,
+          "release_s": 25.66,
+          "extra_separation_m": 1.4994022338919129,
+          "velocity_change_m_s": 5.578381135107342
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3750164,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3750164.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 94,
+          "next_bout_frame": 1737,
+          "release_s": 32.86,
+          "extra_separation_m": 3.230296419593107,
+          "velocity_change_m_s": 5.047967175334159
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3751004,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3751004.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 84,
+          "next_bout_frame": 1169,
+          "release_s": 21.7,
+          "extra_separation_m": 2.0974393816975963,
+          "velocity_change_m_s": 3.7205749984853322
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3751286,
+      "layout": 6,
+      "path": "kicking-assessment-collection/online/3751286.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 474,
+          "next_bout_frame": 895,
+          "release_s": 8.42,
+          "extra_separation_m": 0.9468284911443997,
+          "velocity_change_m_s": 3.461708627211942
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3751684,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3751684.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 94,
+          "next_bout_frame": 843,
+          "release_s": 14.98,
+          "extra_separation_m": 0.7953260510140573,
+          "velocity_change_m_s": 6.19819785447547
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3752404,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3752404.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 70,
+          "next_bout_frame": 1529,
+          "release_s": 29.18,
+          "extra_separation_m": 2.737367136889733,
+          "velocity_change_m_s": 3.4944706890317874
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3752564,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3752564.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 94,
+          "next_bout_frame": 802,
+          "release_s": 14.16,
+          "extra_separation_m": 1.1634043822082836,
+          "velocity_change_m_s": 6.645871086799991
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3752425,
+      "layout": 1,
+      "path": "kicking-assessment-collection/online/3752425.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 577,
+          "next_bout_frame": 2148,
+          "release_s": 31.42,
+          "extra_separation_m": 2.5972489583121874,
+          "velocity_change_m_s": 6.751663197834946
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3754388,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3754388.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 73,
+          "next_bout_frame": 1083,
+          "release_s": 20.2,
+          "extra_separation_m": 2.0676570449096845,
+          "velocity_change_m_s": 3.8409166004165973
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3754406,
+      "layout": 6,
+      "path": "kicking-assessment-collection/online/3754406.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 527,
+          "next_bout_frame": 1804,
+          "release_s": 25.54,
+          "extra_separation_m": 1.629158955331862,
+          "velocity_change_m_s": 6.170200160623273
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3755204,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3755204.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 70,
+          "next_bout_frame": 1238,
+          "release_s": 23.36,
+          "extra_separation_m": 1.7972404802868702,
+          "velocity_change_m_s": 8.032640363243745
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3755028,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3755028.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 94,
+          "next_bout_frame": 639,
+          "release_s": 10.9,
+          "extra_separation_m": 1.0476830942223336,
+          "velocity_change_m_s": 5.020144479195996
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3755684,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3755684.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 94,
+          "next_bout_frame": 1907,
+          "release_s": 36.26,
+          "extra_separation_m": 2.6978155245923126,
+          "velocity_change_m_s": 4.872057570592202
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3755924,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3755924.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 102,
+          "next_bout_frame": 633,
+          "release_s": 10.620000000000001,
+          "extra_separation_m": 0.8517836455044779,
+          "velocity_change_m_s": 7.577927917150869
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3755964,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3755964.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 71,
+          "next_bout_frame": 1312,
+          "release_s": 24.82,
+          "extra_separation_m": 1.3111543753457084,
+          "velocity_change_m_s": 4.0059900194617555
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3755748,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3755748.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 77,
+          "next_bout_frame": 2090,
+          "release_s": 40.26,
+          "extra_separation_m": 0.667680067325074,
+          "velocity_change_m_s": 5.5090053517734505
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3756204,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3756204.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 75,
+          "next_bout_frame": 2816,
+          "release_s": 54.82,
+          "extra_separation_m": 4.164172934583707,
+          "velocity_change_m_s": 8.644816477436839
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3756444,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3756444.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 84,
+          "next_bout_frame": 1506,
+          "release_s": 28.44,
+          "extra_separation_m": 1.7618265104139526,
+          "velocity_change_m_s": 5.533712817484083
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3756468,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3756468.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 75,
+          "next_bout_frame": 1988,
+          "release_s": 38.26,
+          "extra_separation_m": 1.5426742806777827,
+          "velocity_change_m_s": 5.369284911985369
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3757165,
+      "layout": 5,
+      "path": "kicking-assessment-collection/online/3757165.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 1315,
+          "next_bout_frame": 2757,
+          "release_s": 28.84,
+          "extra_separation_m": 3.2981723114297337,
+          "velocity_change_m_s": 6.0603418159276785
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3757727,
+      "layout": 7,
+      "path": "kicking-assessment-collection/online/3757727.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 466,
+          "next_bout_frame": 1767,
+          "release_s": 26.02,
+          "extra_separation_m": 0.9803804764310415,
+          "velocity_change_m_s": 6.582141542203554
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3757888,
+      "layout": 8,
+      "path": "kicking-assessment-collection/online/3757888.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 69,
+          "next_bout_frame": 2508,
+          "release_s": 48.78,
+          "extra_separation_m": 2.1539257328212544,
+          "velocity_change_m_s": 6.380151078102863
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3758084,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3758084.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 76,
+          "next_bout_frame": 2438,
+          "release_s": 47.24,
+          "extra_separation_m": 3.803536866018443,
+          "velocity_change_m_s": 3.1070118794442765
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3758512,
+      "layout": 8,
+      "path": "kicking-assessment-collection/online/3758512.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 68,
+          "next_bout_frame": 2507,
+          "release_s": 48.78,
+          "extra_separation_m": 4.662076458872123,
+          "velocity_change_m_s": 6.559391473671856
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3758190,
+      "layout": 6,
+      "path": "kicking-assessment-collection/online/3758190.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 474,
+          "next_bout_frame": 1084,
+          "release_s": 12.200000000000001,
+          "extra_separation_m": 0.7205875456560684,
+          "velocity_change_m_s": 0.8700919810636362
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3758588,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3758588.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 229,
+          "next_bout_frame": 1046,
+          "release_s": 16.34,
+          "extra_separation_m": 2.519324810704637,
+          "velocity_change_m_s": 5.035999855417942
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3759124,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3759124.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 76,
+          "next_bout_frame": 2022,
+          "release_s": 38.92,
+          "extra_separation_m": 3.844985909196253,
+          "velocity_change_m_s": 5.357113072153907
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3759965,
+      "layout": 5,
+      "path": "kicking-assessment-collection/online/3759965.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 1267,
+          "next_bout_frame": 2650,
+          "release_s": 27.66,
+          "extra_separation_m": 2.0641568828541232,
+          "velocity_change_m_s": 5.2718874002777625
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3759544,
+      "layout": 0,
+      "path": "kicking-assessment-collection/online/3759544.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 632,
+          "next_bout_frame": 1685,
+          "release_s": 21.06,
+          "extra_separation_m": 1.3600080794760239,
+          "velocity_change_m_s": 5.461914808246592
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3759548,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3759548.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 94,
+          "next_bout_frame": 1585,
+          "release_s": 29.82,
+          "extra_separation_m": 0.9576128538749794,
+          "velocity_change_m_s": 6.996704736054003
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3759964,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3759964.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 84,
+          "next_bout_frame": 1458,
+          "release_s": 27.48,
+          "extra_separation_m": 2.1954407569123764,
+          "velocity_change_m_s": 7.391311749211624
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3760164,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3760164.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 81,
+          "next_bout_frame": 1190,
+          "release_s": 22.18,
+          "extra_separation_m": 0.7059532527489181,
+          "velocity_change_m_s": 6.1276525548615
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3760204,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3760204.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 92,
+          "next_bout_frame": 1860,
+          "release_s": 35.36,
+          "extra_separation_m": 3.5043382321245433,
+          "velocity_change_m_s": 4.0044839740268765
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3760389,
+      "layout": 5,
+      "path": "kicking-assessment-collection/online/3760389.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 397,
+          "next_bout_frame": 2245,
+          "release_s": 36.96,
+          "extra_separation_m": 3.2947570393492223,
+          "velocity_change_m_s": 6.4795958969505065
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3760564,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3760564.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 89,
+          "next_bout_frame": 1657,
+          "release_s": 31.36,
+          "extra_separation_m": 2.2317178395738653,
+          "velocity_change_m_s": 6.359285440678603
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3760925,
+      "layout": 5,
+      "path": "kicking-assessment-collection/online/3760925.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 1158,
+          "next_bout_frame": 2176,
+          "release_s": 20.36,
+          "extra_separation_m": 2.928951917110229,
+          "velocity_change_m_s": 4.946205989710248
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3760388,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3760388.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 69,
+          "next_bout_frame": 2332,
+          "release_s": 45.26,
+          "extra_separation_m": 3.0917849201812464,
+          "velocity_change_m_s": 5.587474022662307
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3760684,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3760684.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 98,
+          "next_bout_frame": 1039,
+          "release_s": 18.82,
+          "extra_separation_m": 0.6939318772183295,
+          "velocity_change_m_s": 6.446860044433909
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3760246,
+      "layout": 6,
+      "path": "kicking-assessment-collection/online/3760246.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 487,
+          "next_bout_frame": 2519,
+          "release_s": 40.64,
+          "extra_separation_m": 3.548281634645888,
+          "velocity_change_m_s": 7.115493870889361
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3760924,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3760924.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 69,
+          "next_bout_frame": 1586,
+          "release_s": 30.34,
+          "extra_separation_m": 2.5865694994434874,
+          "velocity_change_m_s": 5.4833396461502675
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3761285,
+      "layout": 5,
+      "path": "kicking-assessment-collection/online/3761285.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 1486,
+          "next_bout_frame": 2406,
+          "release_s": 18.400000000000002,
+          "extra_separation_m": 2.207146213553246,
+          "velocity_change_m_s": 7.42427004432718
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3761164,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3761164.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 1573,
+          "next_bout_frame": 2601,
+          "release_s": 20.56,
+          "extra_separation_m": 2.4667344059728302,
+          "velocity_change_m_s": 0.7025842154031494
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3761364,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3761364.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 95,
+          "next_bout_frame": 1137,
+          "release_s": 20.84,
+          "extra_separation_m": 2.5782758146264197,
+          "velocity_change_m_s": 3.7877611471986854
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3762068,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3762068.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 72,
+          "next_bout_frame": 1504,
+          "release_s": 28.64,
+          "extra_separation_m": 3.7536179289032696,
+          "velocity_change_m_s": 3.6689083368311586
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3762148,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3762148.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 73,
+          "next_bout_frame": 1872,
+          "release_s": 35.980000000000004,
+          "extra_separation_m": 3.8861030627974213,
+          "velocity_change_m_s": 7.229724411435351
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3763228,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3763228.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 280,
+          "next_bout_frame": 1744,
+          "release_s": 29.28,
+          "extra_separation_m": 3.3482954511854057,
+          "velocity_change_m_s": 1.1030353629199
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3763924,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3763924.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 93,
+          "next_bout_frame": 1179,
+          "release_s": 21.72,
+          "extra_separation_m": 3.159744419069653,
+          "velocity_change_m_s": 4.358560044883321
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3764429,
+      "layout": 5,
+      "path": "kicking-assessment-collection/online/3764429.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 84,
+          "next_bout_frame": 1074,
+          "release_s": 19.8,
+          "extra_separation_m": 0.7584875427269577,
+          "velocity_change_m_s": 7.134363304406132
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3764228,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3764228.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 71,
+          "next_bout_frame": 2622,
+          "release_s": 51.02,
+          "extra_separation_m": 2.097334418046952,
+          "velocity_change_m_s": 6.79250464432916
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3765404,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3765404.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 106,
+          "next_bout_frame": 1955,
+          "release_s": 36.980000000000004,
+          "extra_separation_m": 1.6722181156066291,
+          "velocity_change_m_s": 6.162667230209446
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3765524,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3765524.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 70,
+          "next_bout_frame": 1998,
+          "release_s": 38.56,
+          "extra_separation_m": 3.632385691096744,
+          "velocity_change_m_s": 4.639605418668574
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3765428,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3765428.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 85,
+          "next_bout_frame": 1490,
+          "release_s": 28.1,
+          "extra_separation_m": 2.807561100558994,
+          "velocity_change_m_s": 6.285496519427335
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3765552,
+      "layout": 8,
+      "path": "kicking-assessment-collection/online/3765552.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 68,
+          "next_bout_frame": 1933,
+          "release_s": 37.300000000000004,
+          "extra_separation_m": 1.8125007485960531,
+          "velocity_change_m_s": 5.500511415756195
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3765548,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3765548.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 81,
+          "next_bout_frame": 778,
+          "release_s": 13.94,
+          "extra_separation_m": 1.6398786192237214,
+          "velocity_change_m_s": 8.431294807947724
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3765788,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3765788.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 93,
+          "next_bout_frame": 1822,
+          "release_s": 34.58,
+          "extra_separation_m": 2.80081721097216,
+          "velocity_change_m_s": 5.524627686270844
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3766589,
+      "layout": 5,
+      "path": "kicking-assessment-collection/online/3766589.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 426,
+          "next_bout_frame": 2376,
+          "release_s": 39.0,
+          "extra_separation_m": 3.3811901855466155,
+          "velocity_change_m_s": 8.091788442512275
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3766324,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3766324.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 85,
+          "next_bout_frame": 847,
+          "release_s": 15.24,
+          "extra_separation_m": 0.8670665936968683,
+          "velocity_change_m_s": 7.161856728149234
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3766028,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3766028.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 80,
+          "next_bout_frame": 1834,
+          "release_s": 35.08,
+          "extra_separation_m": 1.9213551262512274,
+          "velocity_change_m_s": 4.1415013148541435
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3766404,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3766404.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 68,
+          "next_bout_frame": 1801,
+          "release_s": 34.660000000000004,
+          "extra_separation_m": 2.3283994588232204,
+          "velocity_change_m_s": 3.9293449213643905
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3766484,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3766484.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 80,
+          "next_bout_frame": 994,
+          "release_s": 18.28,
+          "extra_separation_m": 1.429675727937949,
+          "velocity_change_m_s": 6.393144318544188
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3766228,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3766228.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 86,
+          "next_bout_frame": 717,
+          "release_s": 12.620000000000001,
+          "extra_separation_m": 0.8198441340511982,
+          "velocity_change_m_s": 5.574647740345945
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3767115,
+      "layout": 11,
+      "path": "kicking-assessment-collection/online/3767115.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 546,
+          "next_bout_frame": 2423,
+          "release_s": 37.54,
+          "extra_separation_m": 2.7366922136576393,
+          "velocity_change_m_s": 5.17598348133897
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3766884,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3766884.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 100,
+          "next_bout_frame": 1922,
+          "release_s": 36.44,
+          "extra_separation_m": 2.1874079863759284,
+          "velocity_change_m_s": 5.94693420109714
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3767204,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3767204.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 85,
+          "next_bout_frame": 705,
+          "release_s": 12.4,
+          "extra_separation_m": 1.0140784232591504,
+          "velocity_change_m_s": 5.353314214776304
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3767804,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3767804.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 69,
+          "next_bout_frame": 1635,
+          "release_s": 31.32,
+          "extra_separation_m": 1.9319755215342562,
+          "velocity_change_m_s": 4.330571656673282
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3767628,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3767628.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 93,
+          "next_bout_frame": 848,
+          "release_s": 15.1,
+          "extra_separation_m": 1.2969080789780365,
+          "velocity_change_m_s": 5.689542131171583
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3768084,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3768084.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 83,
+          "next_bout_frame": 753,
+          "release_s": 13.4,
+          "extra_separation_m": 1.5988149962805502,
+          "velocity_change_m_s": 2.968241181830898
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3768304,
+      "layout": 0,
+      "path": "kicking-assessment-collection/online/3768304.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 448,
+          "next_bout_frame": 1301,
+          "release_s": 17.06,
+          "extra_separation_m": 1.0426957382879658,
+          "velocity_change_m_s": 4.617374871865581
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3768188,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3768188.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 94,
+          "next_bout_frame": 1362,
+          "release_s": 25.36,
+          "extra_separation_m": 2.7724368663272276,
+          "velocity_change_m_s": 4.143101895534324
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3768524,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3768524.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 177,
+          "next_bout_frame": 2608,
+          "release_s": 48.620000000000005,
+          "extra_separation_m": 1.1647453903164493,
+          "velocity_change_m_s": 6.410920737099928
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3767726,
+      "layout": 6,
+      "path": "kicking-assessment-collection/online/3767726.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 506,
+          "next_bout_frame": 2311,
+          "release_s": 36.1,
+          "extra_separation_m": 1.4062250159534058,
+          "velocity_change_m_s": 5.2818295341441415
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3768468,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3768468.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 69,
+          "next_bout_frame": 1628,
+          "release_s": 31.18,
+          "extra_separation_m": 3.409020252424889,
+          "velocity_change_m_s": 6.728005988316598
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3769164,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3769164.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 82,
+          "next_bout_frame": 1571,
+          "release_s": 29.78,
+          "extra_separation_m": 1.5718175409393493,
+          "velocity_change_m_s": 6.068130035099385
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3770113,
+      "layout": 9,
+      "path": "kicking-assessment-collection/online/3770113.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 51,
+          "next_bout_frame": 1519,
+          "release_s": 29.36,
+          "extra_separation_m": 2.664629626188983,
+          "velocity_change_m_s": 7.553790747494569
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3770364,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3770364.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 80,
+          "next_bout_frame": 1492,
+          "release_s": 28.240000000000002,
+          "extra_separation_m": 2.525637111185114,
+          "velocity_change_m_s": 3.7730277329346804
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3770725,
+      "layout": 5,
+      "path": "kicking-assessment-collection/online/3770725.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 444,
+          "next_bout_frame": 2216,
+          "release_s": 35.44,
+          "extra_separation_m": 4.268895432374961,
+          "velocity_change_m_s": 7.386737440662446
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3770548,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3770548.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 93,
+          "next_bout_frame": 1191,
+          "release_s": 21.96,
+          "extra_separation_m": 2.364513787751827,
+          "velocity_change_m_s": 7.473345890402326
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3770588,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3770588.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 80,
+          "next_bout_frame": 1326,
+          "release_s": 24.92,
+          "extra_separation_m": 2.1428149210907117,
+          "velocity_change_m_s": 6.730216743169646
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3771555,
+      "layout": 11,
+      "path": "kicking-assessment-collection/online/3771555.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 493,
+          "next_bout_frame": 1600,
+          "release_s": 22.14,
+          "extra_separation_m": 2.7271702811872327,
+          "velocity_change_m_s": 5.188719710572611
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3771211,
+      "layout": 11,
+      "path": "kicking-assessment-collection/online/3771211.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 499,
+          "next_bout_frame": 1308,
+          "release_s": 16.18,
+          "extra_separation_m": 2.5877343817067135,
+          "velocity_change_m_s": 4.356985242941349
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3771312,
+      "layout": 8,
+      "path": "kicking-assessment-collection/online/3771312.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 69,
+          "next_bout_frame": 2711,
+          "release_s": 52.84,
+          "extra_separation_m": 3.363891521046974,
+          "velocity_change_m_s": 6.847130376601687
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3770481,
+      "layout": 1,
+      "path": "kicking-assessment-collection/online/3770481.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 571,
+          "next_bout_frame": 1726,
+          "release_s": 23.1,
+          "extra_separation_m": 0.9635831431142388,
+          "velocity_change_m_s": 4.7364932266553765
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3772044,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3772044.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 1315,
+          "next_bout_frame": 2436,
+          "release_s": 22.42,
+          "extra_separation_m": 1.266351368523118,
+          "velocity_change_m_s": 7.564693672743685
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3771668,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3771668.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 83,
+          "next_bout_frame": 1490,
+          "release_s": 28.14,
+          "extra_separation_m": 1.106331564021225,
+          "velocity_change_m_s": 5.422597188227707
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3772444,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3772444.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 72,
+          "next_bout_frame": 2659,
+          "release_s": 51.74,
+          "extra_separation_m": 3.2969197828025374,
+          "velocity_change_m_s": 4.200747306971409
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3772644,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3772644.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 86,
+          "next_bout_frame": 2094,
+          "release_s": 40.160000000000004,
+          "extra_separation_m": 0.869569944373078,
+          "velocity_change_m_s": 6.384072212123255
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3772764,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3772764.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 101,
+          "next_bout_frame": 777,
+          "release_s": 13.52,
+          "extra_separation_m": 0.7247599403929491,
+          "velocity_change_m_s": 7.231519833237651
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3772148,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3772148.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 84,
+          "next_bout_frame": 624,
+          "release_s": 10.8,
+          "extra_separation_m": 0.9711362905605216,
+          "velocity_change_m_s": 6.417453615060893
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3771686,
+      "layout": 6,
+      "path": "kicking-assessment-collection/online/3771686.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 452,
+          "next_bout_frame": 1668,
+          "release_s": 24.32,
+          "extra_separation_m": 2.6618201563345454,
+          "velocity_change_m_s": 4.159879084947252
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3773444,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3773444.npz",
+      "baseline_pool": true,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 73,
+          "next_bout_frame": 1453,
+          "release_s": 27.6,
+          "extra_separation_m": 2.465335212646489,
+          "velocity_change_m_s": 5.926030012408913
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3773844,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3773844.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 190,
+          "next_bout_frame": 1898,
+          "release_s": 34.160000000000004,
+          "extra_separation_m": 1.9298411754612284,
+          "velocity_change_m_s": 6.814264860825405
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3773349,
+      "layout": 5,
+      "path": "kicking-assessment-collection/online/3773349.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 88,
+          "next_bout_frame": 1739,
+          "release_s": 33.02,
+          "extra_separation_m": 2.59967643770596,
+          "velocity_change_m_s": 3.218399302369105
+        }
+      ]
+    },
+    {
+      "source": "collection2692",
+      "seed": 3773468,
+      "layout": 4,
+      "path": "kicking-assessment-collection/online/3773468.npz",
+      "baseline_pool": true,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 75,
+          "next_bout_frame": 1871,
+          "release_s": 35.92,
+          "extra_separation_m": 2.5294230393628707,
+          "velocity_change_m_s": 6.516717342532553
+        }
+      ]
+    },
+    {
+      "source": "later_online",
+      "seed": 3000004,
+      "layout": 4,
+      "path": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3000004.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 70,
+          "next_bout_frame": 2174,
+          "release_s": 42.08,
+          "extra_separation_m": 0.9080302143897605,
+          "velocity_change_m_s": 5.4152473037776
+        }
+      ]
+    },
+    {
+      "source": "later_online",
+      "seed": 3000124,
+      "layout": 4,
+      "path": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3000124.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 94,
+          "next_bout_frame": 823,
+          "release_s": 14.58,
+          "extra_separation_m": 1.5345417501698009,
+          "velocity_change_m_s": 5.060777763484431
+        }
+      ]
+    },
+    {
+      "source": "later_online",
+      "seed": 3000244,
+      "layout": 4,
+      "path": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3000244.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 69,
+          "next_bout_frame": 2096,
+          "release_s": 40.54,
+          "extra_separation_m": 3.4748272395203315,
+          "velocity_change_m_s": 3.747604392445924
+        }
+      ]
+    },
+    {
+      "source": "later_online",
+      "seed": 3000636,
+      "layout": 12,
+      "path": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3000636.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 650,
+          "next_bout_frame": 2423,
+          "release_s": 35.46,
+          "extra_separation_m": 4.073369424288115,
+          "velocity_change_m_s": 7.7993770684437465
+        }
+      ]
+    },
+    {
+      "source": "later_online",
+      "seed": 3150053,
+      "layout": 13,
+      "path": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3150053.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 705,
+          "next_bout_frame": 1558,
+          "release_s": 17.06,
+          "extra_separation_m": 2.243698038828615,
+          "velocity_change_m_s": 6.0250448651473345
+        }
+      ]
+    },
+    {
+      "source": "later_online",
+      "seed": 3150069,
+      "layout": 5,
+      "path": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3150069.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 70,
+          "next_bout_frame": 1408,
+          "release_s": 26.76,
+          "extra_separation_m": 1.863173392151444,
+          "velocity_change_m_s": 5.666114862289484
+        }
+      ]
+    },
+    {
+      "source": "later_online",
+      "seed": 3150308,
+      "layout": 4,
+      "path": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3150308.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 84,
+          "next_bout_frame": 2018,
+          "release_s": 38.68,
+          "extra_separation_m": 3.8467316059376055,
+          "velocity_change_m_s": 7.148092446492523
+        }
+      ]
+    },
+    {
+      "source": "later_online",
+      "seed": 3150588,
+      "layout": 4,
+      "path": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3150588.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 71,
+          "next_bout_frame": 1389,
+          "release_s": 26.36,
+          "extra_separation_m": 1.7686123011418664,
+          "velocity_change_m_s": 3.327851307774466
+        }
+      ]
+    },
+    {
+      "source": "later_online",
+      "seed": 3150604,
+      "layout": 4,
+      "path": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3150604.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 98,
+          "next_bout_frame": 1092,
+          "release_s": 19.88,
+          "extra_separation_m": 1.438988857801385,
+          "velocity_change_m_s": 5.89675789615151
+        }
+      ]
+    },
+    {
+      "source": "later_online",
+      "seed": 3150652,
+      "layout": 12,
+      "path": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3150652.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 692,
+          "next_bout_frame": 2525,
+          "release_s": 36.660000000000004,
+          "extra_separation_m": 2.0539060963950933,
+          "velocity_change_m_s": 5.596713750940623
+        }
+      ]
+    },
+    {
+      "source": "later_online",
+      "seed": 3150908,
+      "layout": 4,
+      "path": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3150908.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 82,
+          "next_bout_frame": 1207,
+          "release_s": 22.5,
+          "extra_separation_m": 1.0169351816461687,
+          "velocity_change_m_s": 7.662335027431051
+        }
+      ]
+    },
+    {
+      "source": "later_online",
+      "seed": 3250028,
+      "layout": 4,
+      "path": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3250028.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 77,
+          "next_bout_frame": 1112,
+          "release_s": 20.7,
+          "extra_separation_m": 0.8410506425069784,
+          "velocity_change_m_s": 6.641477612278497
+        }
+      ]
+    },
+    {
+      "source": "later_online",
+      "seed": 3250070,
+      "layout": 6,
+      "path": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3250070.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 662,
+          "next_bout_frame": 2140,
+          "release_s": 29.560000000000002,
+          "extra_separation_m": 0.7645119898876878,
+          "velocity_change_m_s": 4.771309927755567
+        }
+      ]
+    },
+    {
+      "source": "later_online",
+      "seed": 3250364,
+      "layout": 4,
+      "path": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3250364.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 101,
+          "next_bout_frame": 1898,
+          "release_s": 35.94,
+          "extra_separation_m": 3.062735137784741,
+          "velocity_change_m_s": 3.6073752842621767
+        }
+      ]
+    },
+    {
+      "source": "later_online",
+      "seed": 3250365,
+      "layout": 5,
+      "path": "kicking-fresh-70-training/q1-kicking-two-stage-20261205-161327/online/3250365.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 993,
+          "next_bout_frame": 2485,
+          "release_s": 29.84,
+          "extra_separation_m": 1.9482365506680823,
+          "velocity_change_m_s": 4.106493031804836
+        }
+      ]
+    },
+    {
+      "source": "additional",
+      "seed": 3580004,
+      "layout": 4,
+      "path": "kicking-training-audit-20261205-2216/side-demonstrations/online/3580004-teacher.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 385,
+          "next_bout_frame": 1614,
+          "release_s": 24.580000000000002,
+          "extra_separation_m": 2.952594798229107,
+          "velocity_change_m_s": 3.058350290457008
+        }
+      ]
+    },
+    {
+      "source": "additional",
+      "seed": 3560044,
+      "layout": 4,
+      "path": "kicking-training-audit-20261205-2216/rescued-goals/3560044.npz",
+      "baseline_pool": false,
+      "in_prior_fit": false,
+      "retries": [
+        {
+          "end_bout_frame": 84,
+          "next_bout_frame": 1751,
+          "release_s": 33.34,
+          "extra_separation_m": 2.2792156470969496,
+          "velocity_change_m_s": 6.570300417650286
+        }
+      ]
+    },
+    {
+      "source": "archived",
+      "seed": 3670052,
+      "layout": 12,
+      "path": "kicking-full-goal-20261206/native/screen/settle/3670052.npz",
+      "baseline_pool": false,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 250,
+          "next_bout_frame": 811,
+          "release_s": 11.22,
+          "extra_separation_m": 0.7499917617804917,
+          "velocity_change_m_s": 7.652463960267493
+        }
+      ]
+    },
+    {
+      "source": "archived",
+      "seed": 3670010,
+      "layout": 10,
+      "path": "kicking-full-goal-20261206/approach/screen/early-runup/3670010.npz",
+      "baseline_pool": false,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 459,
+          "next_bout_frame": 1456,
+          "release_s": 19.94,
+          "extra_separation_m": 3.8769795877981013,
+          "velocity_change_m_s": 2.9127015442993045
+        }
+      ]
+    },
+    {
+      "source": "archived",
+      "seed": 3680044,
+      "layout": 4,
+      "path": "kicking-full-goal-20261206/native/launchdata/settle/3680044.npz",
+      "baseline_pool": false,
+      "in_prior_fit": true,
+      "retries": [
+        {
+          "end_bout_frame": 93,
+          "next_bout_frame": 2464,
+          "release_s": 47.42,
+          "extra_separation_m": 2.89786356864121,
+          "velocity_change_m_s": 3.8764333122876264
+        }
+      ]
+    }
+  ]
+}
