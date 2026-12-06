@@ -1,0 +1,248 @@
+{
+  "candidate": {
+    "winner": "two mid-range strike specialists",
+    "sha256": "fa597b756863607769f3f5f5fe5a0fa23d2b2c5380d2ce2ac1831f619edacc6e",
+    "module_sha256": "547aa8abd6227497c3f6d3abe52035bbe877a4c8835f00da4f0ac609e4db2f4a",
+    "parent": "fbb35cc8f7d4a85c5577e5ebc50684b0f32e3890cf6088e944f6d8fcea5cb8f4",
+    "parent_module_sha256": "6c8089c31af94840e9c264288e958fb7f4475e7429a843363931c34e48acd97f",
+    "frozen_utc": "2026-12-06T08:26:50.998888+00:00",
+    "mixed_registered_utc": "2026-12-06T08:34:39.433368+00:00",
+    "original_freeze_sha256": "286dcebab767ef14e9c957ed68692d7719cd8bd43e0849ee101787c905cbc981",
+    "panels": {
+      "mid-mixed-a": 34520000,
+      "mid-mixed-b": 34570000
+    },
+    "selection_rule": "Advance for the teacher assessment if pooled mixed goals at least tie the parent and the targeted cohort shows a gain."
+  },
+  "panels": {
+    "Targeted training-partition confirmation": {
+      "parent": {
+        "n": 48,
+        "goals": 41,
+        "first": 40,
+        "upright_goals": 41,
+        "upright_first": 40,
+        "falls": 0,
+        "touches": 47,
+        "mean_progress": 0.9479166666666666,
+        "score": 13.28125
+      },
+      "challenger": {
+        "n": 48,
+        "goals": 48,
+        "first": 48,
+        "upright_goals": 46,
+        "upright_first": 46,
+        "falls": 0,
+        "touches": 48,
+        "mean_progress": 1.0,
+        "score": 15.0
+      },
+      "paired": {
+        "goals": {
+          "gained": 7,
+          "lost": 0
+        },
+        "upright_first": {
+          "gained": 8,
+          "lost": 2
+        },
+        "falls": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "Guard starts": {
+      "parent": {
+        "n": 16,
+        "goals": 15,
+        "first": 14,
+        "upright_goals": 15,
+        "upright_first": 14,
+        "falls": 0,
+        "touches": 15,
+        "mean_progress": 0.9375,
+        "score": 14.0625
+      },
+      "challenger": {
+        "n": 16,
+        "goals": 15,
+        "first": 14,
+        "upright_goals": 15,
+        "upright_first": 14,
+        "falls": 0,
+        "touches": 15,
+        "mean_progress": 0.9375,
+        "score": 14.0625
+      },
+      "paired": {
+        "goals": {
+          "gained": 0,
+          "lost": 0
+        },
+        "upright_first": {
+          "gained": 0,
+          "lost": 0
+        },
+        "falls": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "Fresh mixed A": {
+      "parent": {
+        "n": 40,
+        "goals": 34,
+        "first": 34,
+        "upright_goals": 34,
+        "upright_first": 34,
+        "falls": 2,
+        "touches": 38,
+        "mean_progress": 0.925,
+        "score": 13.125
+      },
+      "challenger": {
+        "n": 40,
+        "goals": 36,
+        "first": 36,
+        "upright_goals": 36,
+        "upright_first": 36,
+        "falls": 2,
+        "touches": 38,
+        "mean_progress": 0.9375,
+        "score": 13.6875
+      },
+      "paired": {
+        "goals": {
+          "gained": 2,
+          "lost": 0
+        },
+        "upright_first": {
+          "gained": 2,
+          "lost": 0
+        },
+        "falls": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "Fresh mixed B": {
+      "parent": {
+        "n": 40,
+        "goals": 36,
+        "first": 33,
+        "upright_goals": 36,
+        "upright_first": 33,
+        "falls": 1,
+        "touches": 39,
+        "mean_progress": 0.95625,
+        "score": 13.78125
+      },
+      "challenger": {
+        "n": 40,
+        "goals": 37,
+        "first": 35,
+        "upright_goals": 37,
+        "upright_first": 35,
+        "falls": 0,
+        "touches": 39,
+        "mean_progress": 0.9625,
+        "score": 14.0625
+      },
+      "paired": {
+        "goals": {
+          "gained": 1,
+          "lost": 0
+        },
+        "upright_first": {
+          "gained": 2,
+          "lost": 0
+        },
+        "falls": {
+          "gained": 0,
+          "lost": 1
+        }
+      }
+    },
+    "Pooled fresh mixed": {
+      "parent": {
+        "n": 80,
+        "goals": 70,
+        "first": 67,
+        "upright_goals": 70,
+        "upright_first": 67,
+        "falls": 3,
+        "touches": 77,
+        "mean_progress": 0.940625,
+        "score": 13.453125
+      },
+      "challenger": {
+        "n": 80,
+        "goals": 73,
+        "first": 71,
+        "upright_goals": 73,
+        "upright_first": 71,
+        "falls": 2,
+        "touches": 77,
+        "mean_progress": 0.95,
+        "score": 13.875
+      },
+      "paired": {
+        "goals": {
+          "gained": 3,
+          "lost": 0
+        },
+        "upright_first": {
+          "gained": 4,
+          "lost": 0
+        },
+        "falls": {
+          "gained": 0,
+          "lost": 1
+        }
+      }
+    },
+    "Teacher 40": {
+      "parent": {
+        "n": 40,
+        "goals": 36,
+        "first": 36,
+        "upright_goals": 36,
+        "upright_first": 36,
+        "falls": 1,
+        "touches": 40,
+        "mean_progress": 0.975,
+        "score": 13.875
+      },
+      "challenger": {
+        "n": 40,
+        "goals": 37,
+        "first": 37,
+        "upright_goals": 37,
+        "upright_first": 37,
+        "falls": 1,
+        "touches": 40,
+        "mean_progress": 0.98125,
+        "score": 14.15625
+      },
+      "paired": {
+        "goals": {
+          "gained": 1,
+          "lost": 0
+        },
+        "upright_first": {
+          "gained": 1,
+          "lost": 0
+        },
+        "falls": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    }
+  },
+  "interventions_in_fresh_mixed": 14
+}

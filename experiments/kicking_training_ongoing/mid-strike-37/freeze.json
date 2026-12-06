@@ -1,0 +1,831 @@
+{
+  "sha256": "fa597b756863607769f3f5f5fe5a0fa23d2b2c5380d2ce2ac1831f619edacc6e",
+  "module_sha256": "547aa8abd6227497c3f6d3abe52035bbe877a4c8835f00da4f0ac609e4db2f4a",
+  "parent": "fbb35cc8f7d4a85c5577e5ebc50684b0f32e3890cf6088e944f6d8fcea5cb8f4",
+  "regions": {
+    "3": {
+      "baseline": {
+        "cfg": {
+          "kind": "parent"
+        },
+        "first": 15,
+        "merit": 13.228913307673178,
+        "changed": 0
+      },
+      "chosen": {
+        "cfg": {
+          "kind": "local",
+          "band": 2.2,
+          "risk": 0.2,
+          "margin": 0.1,
+          "floor": 0.26
+        },
+        "first": 16,
+        "merit": 15.32632594551357,
+        "changed": 14
+      },
+      "training": [
+        {
+          "cfg": {
+            "kind": "parent"
+          },
+          "first": 15,
+          "merit": 13.228913307673178,
+          "changed": 0
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 0
+          },
+          "first": 12,
+          "merit": 8.772979630766494,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 1
+          },
+          "first": 11,
+          "merit": 7.38902754519702,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 2
+          },
+          "first": 13,
+          "merit": 6.569061442264637,
+          "changed": 6
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 3
+          },
+          "first": 16,
+          "merit": 14.719202066079582,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 4
+          },
+          "first": 15,
+          "merit": 12.721008579092127,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 5
+          },
+          "first": 16,
+          "merit": 14.179067996378047,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 6
+          },
+          "first": 3,
+          "merit": -10.106407253788376,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 7
+          },
+          "first": 0,
+          "merit": -24.0,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 8
+          },
+          "first": 4,
+          "merit": -14.575803662796083,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 9
+          },
+          "first": 8,
+          "merit": -3.8890620091991503,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.2,
+            "margin": 0.015,
+            "floor": 0.26
+          },
+          "first": 15,
+          "merit": 12.934812111822877,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.2,
+            "margin": 0.015,
+            "floor": 0.51
+          },
+          "first": 15,
+          "merit": 12.934812111822877,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.2,
+            "margin": 0.1,
+            "floor": 0.26
+          },
+          "first": 15,
+          "merit": 12.771613929499335,
+          "changed": 13
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.2,
+            "margin": 0.1,
+            "floor": 0.51
+          },
+          "first": 15,
+          "merit": 12.771613929499335,
+          "changed": 13
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.6,
+            "margin": 0.015,
+            "floor": 0.26
+          },
+          "first": 15,
+          "merit": 12.934812111822877,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.6,
+            "margin": 0.015,
+            "floor": 0.51
+          },
+          "first": 15,
+          "merit": 12.934812111822877,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.6,
+            "margin": 0.1,
+            "floor": 0.26
+          },
+          "first": 15,
+          "merit": 12.771613929499335,
+          "changed": 13
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.6,
+            "margin": 0.1,
+            "floor": 0.51
+          },
+          "first": 15,
+          "merit": 12.771613929499335,
+          "changed": 13
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.2,
+            "margin": 0.015,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 15.32632594551357,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.2,
+            "margin": 0.015,
+            "floor": 0.51
+          },
+          "first": 16,
+          "merit": 15.32632594551357,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.2,
+            "margin": 0.1,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 15.32632594551357,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.2,
+            "margin": 0.1,
+            "floor": 0.51
+          },
+          "first": 16,
+          "merit": 15.32632594551357,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.6,
+            "margin": 0.015,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 14.79733151865058,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.6,
+            "margin": 0.015,
+            "floor": 0.51
+          },
+          "first": 16,
+          "merit": 14.79733151865058,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.6,
+            "margin": 0.1,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 15.32632594551357,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.6,
+            "margin": 0.1,
+            "floor": 0.51
+          },
+          "first": 16,
+          "merit": 15.32632594551357,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.2,
+            "margin": 0.015,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 14.79733151865058,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.2,
+            "margin": 0.015,
+            "floor": 0.51
+          },
+          "first": 16,
+          "merit": 14.79733151865058,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.2,
+            "margin": 0.1,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 15.32632594551357,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.2,
+            "margin": 0.1,
+            "floor": 0.51
+          },
+          "first": 16,
+          "merit": 15.32632594551357,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.6,
+            "margin": 0.015,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 14.79733151865058,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.6,
+            "margin": 0.015,
+            "floor": 0.51
+          },
+          "first": 16,
+          "merit": 14.79733151865058,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.6,
+            "margin": 0.1,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 15.32632594551357,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.6,
+            "margin": 0.1,
+            "floor": 0.51
+          },
+          "first": 16,
+          "merit": 15.32632594551357,
+          "changed": 14
+        }
+      ],
+      "starts": 16,
+      "archived_and_new_records": 344
+    },
+    "7": {
+      "baseline": {
+        "cfg": {
+          "kind": "parent"
+        },
+        "first": 9,
+        "merit": 3.9299528784301803,
+        "changed": 0
+      },
+      "chosen": {
+        "cfg": {
+          "kind": "local",
+          "band": 2.2,
+          "risk": 0.2,
+          "margin": 0.015,
+          "floor": 0.26
+        },
+        "first": 16,
+        "merit": 15.452313772757881,
+        "changed": 15
+      },
+      "training": [
+        {
+          "cfg": {
+            "kind": "parent"
+          },
+          "first": 9,
+          "merit": 3.9299528784301803,
+          "changed": 0
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 0
+          },
+          "first": 14,
+          "merit": 10.573750254875534,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 1
+          },
+          "first": 14,
+          "merit": 10.446001681907262,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 2
+          },
+          "first": 10,
+          "merit": 2.8644962092684816,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 3
+          },
+          "first": 11,
+          "merit": 6.707903999781885,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 4
+          },
+          "first": 13,
+          "merit": 7.946035108132433,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 5
+          },
+          "first": 11,
+          "merit": 6.087968609689884,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 6
+          },
+          "first": 0,
+          "merit": -24.0,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 7
+          },
+          "first": 0,
+          "merit": -24.0,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 8
+          },
+          "first": 0,
+          "merit": -24.0,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "fixed",
+            "index": 9
+          },
+          "first": 0,
+          "merit": -24.0,
+          "changed": 16
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.2,
+            "margin": 0.015,
+            "floor": 0.26
+          },
+          "first": 15,
+          "merit": 13.171855602695311,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.2,
+            "margin": 0.015,
+            "floor": 0.51
+          },
+          "first": 15,
+          "merit": 13.171855602695311,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.2,
+            "margin": 0.1,
+            "floor": 0.26
+          },
+          "first": 14,
+          "merit": 10.671855602695311,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.2,
+            "margin": 0.1,
+            "floor": 0.51
+          },
+          "first": 14,
+          "merit": 10.671855602695311,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.6,
+            "margin": 0.015,
+            "floor": 0.26
+          },
+          "first": 15,
+          "merit": 13.171855602695311,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.6,
+            "margin": 0.015,
+            "floor": 0.51
+          },
+          "first": 15,
+          "merit": 13.171855602695311,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.6,
+            "margin": 0.1,
+            "floor": 0.26
+          },
+          "first": 14,
+          "merit": 10.671855602695311,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 1.1,
+            "risk": 0.6,
+            "margin": 0.1,
+            "floor": 0.51
+          },
+          "first": 14,
+          "merit": 10.671855602695311,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.2,
+            "margin": 0.015,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 15.452313772757881,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.2,
+            "margin": 0.015,
+            "floor": 0.51
+          },
+          "first": 16,
+          "merit": 15.452313772757881,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.2,
+            "margin": 0.1,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 15.452313772757881,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.2,
+            "margin": 0.1,
+            "floor": 0.51
+          },
+          "first": 16,
+          "merit": 15.452313772757881,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.6,
+            "margin": 0.015,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 15.452313772757881,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.6,
+            "margin": 0.015,
+            "floor": 0.51
+          },
+          "first": 16,
+          "merit": 15.272381149106684,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.6,
+            "margin": 0.1,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 15.452313772757881,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 2.2,
+            "risk": 0.6,
+            "margin": 0.1,
+            "floor": 0.51
+          },
+          "first": 16,
+          "merit": 15.272381149106684,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.2,
+            "margin": 0.015,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 15.452313772757881,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.2,
+            "margin": 0.015,
+            "floor": 0.51
+          },
+          "first": 16,
+          "merit": 15.272381149106684,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.2,
+            "margin": 0.1,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 15.452313772757881,
+          "changed": 15
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.2,
+            "margin": 0.1,
+            "floor": 0.51
+          },
+          "first": 16,
+          "merit": 15.272381149106684,
+          "changed": 13
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.6,
+            "margin": 0.015,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 15.272381149106684,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.6,
+            "margin": 0.015,
+            "floor": 0.51
+          },
+          "first": 16,
+          "merit": 14.176334028464813,
+          "changed": 11
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.6,
+            "margin": 0.1,
+            "floor": 0.26
+          },
+          "first": 16,
+          "merit": 15.272381149106684,
+          "changed": 14
+        },
+        {
+          "cfg": {
+            "kind": "local",
+            "band": 3.8,
+            "risk": 0.6,
+            "margin": 0.1,
+            "floor": 0.51
+          },
+          "first": 14,
+          "merit": 12.535567524802204,
+          "changed": 9
+        }
+      ],
+      "starts": 16,
+      "archived_and_new_records": 340
+    }
+  }
+}

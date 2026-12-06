@@ -1,0 +1,67 @@
+{
+  "task": "kicking",
+  "case_id": "nominal-base",
+  "seed": 20261109,
+  "initial_conditions": {
+    "base_case": {
+      "distance": 0.8,
+      "heading_degrees": -60.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ]
+    },
+    "position_offset_xy_m": [
+      -0.016588553321601314,
+      0.04034381762529668
+    ],
+    "yaw_offset_deg": 4.943799147652342,
+    "robot_xy": [
+      -1.816578422922919,
+      0.044369800147239596
+    ],
+    "ball_xy": [
+      -1.0165885533216013,
+      0.04034381762529668
+    ]
+  },
+  "success": true,
+  "verified_success": true,
+  "effective_kick": true,
+  "reached_ball": true,
+  "goal": true,
+  "fall": false,
+  "timeout": false,
+  "out_of_bounds": false,
+  "terminal_cause": "goal",
+  "failure_reason": null,
+  "first_touch_s": 2.074,
+  "completion_time_s": 4.98,
+  "initial_distance_to_goal_m": 8.016690068654736,
+  "max_goal_progress_m": 7.53653038747187,
+  "post_touch_progress_m": 7.522772525519952,
+  "progress": 1.0,
+  "steps": 2490,
+  "layout": 6,
+  "first_strike": true,
+  "first_strike_030": true,
+  "sighted_2s": true,
+  "post_contact_fall": false,
+  "release": {
+    "speed": 7.2145658716508265,
+    "error_deg": 4.921277557121566,
+    "projected_y": 0.6597974264202646,
+    "on_target": true
+  },
+  "pre_tilt": 31.668989181518555,
+  "post_tilt": 27.17005729675293,
+  "upright_extra_2s": true,
+  "checkpoint": {
+    "checkpoint_path": "/home/wan/Downloads/robotkicking/linux-kicking-training/logs/kicking-mid-strikes/candidate/actor.pt",
+    "checkpoint_sha256": "fa597b756863607769f3f5f5fe5a0fa23d2b2c5380d2ce2ac1831f619edacc6e",
+    "policy_entry": "student_policy:load",
+    "policy_source_path": "/home/wan/Downloads/robotkicking/linux-kicking-training/logs/kicking-mid-strikes/candidate/student_policy.py",
+    "policy_source_sha256": "547aa8abd6227497c3f6d3abe52035bbe877a4c8835f00da4f0ac609e4db2f4a"
+  },
+  "episode": 6
+}

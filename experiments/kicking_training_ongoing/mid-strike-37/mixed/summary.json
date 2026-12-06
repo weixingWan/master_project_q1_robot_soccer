@@ -1,0 +1,119 @@
+{
+  "panels": {
+    "mid-mixed-a": {
+      "parent": {
+        "n": 40,
+        "goals": 34,
+        "first": 34,
+        "first030": 34,
+        "contact": 38,
+        "falls": 2,
+        "post_falls": 1,
+        "sighted": 36,
+        "on_target": 35,
+        "angle_median": 3.8856199576238017,
+        "score": 13.125,
+        "upright_goals": 34,
+        "upright_first": 34
+      },
+      "challenger": {
+        "n": 40,
+        "goals": 36,
+        "first": 36,
+        "first030": 36,
+        "contact": 38,
+        "falls": 2,
+        "post_falls": 1,
+        "sighted": 36,
+        "on_target": 37,
+        "angle_median": 2.8529841843981405,
+        "score": 13.6875,
+        "upright_goals": 36,
+        "upright_first": 36
+      }
+    },
+    "mid-mixed-b": {
+      "parent": {
+        "n": 40,
+        "goals": 36,
+        "first": 33,
+        "first030": 36,
+        "contact": 39,
+        "falls": 1,
+        "post_falls": 1,
+        "sighted": 36,
+        "on_target": 32,
+        "angle_median": 2.619769673388206,
+        "score": 13.78125,
+        "upright_goals": 36,
+        "upright_first": 33
+      },
+      "challenger": {
+        "n": 40,
+        "goals": 37,
+        "first": 35,
+        "first030": 37,
+        "contact": 39,
+        "falls": 0,
+        "post_falls": 0,
+        "sighted": 36,
+        "on_target": 33,
+        "angle_median": 2.781949022530814,
+        "score": 14.0625,
+        "upright_goals": 37,
+        "upright_first": 35
+      }
+    },
+    "pooled": {
+      "parent": {
+        "n": 80,
+        "goals": 70,
+        "first": 67,
+        "first030": 70,
+        "contact": 77,
+        "falls": 3,
+        "post_falls": 2,
+        "sighted": 72,
+        "on_target": 67,
+        "angle_median": 3.5657356445960136,
+        "score": 13.453125,
+        "upright_goals": 70,
+        "upright_first": 67
+      },
+      "challenger": {
+        "n": 80,
+        "goals": 73,
+        "first": 71,
+        "first030": 73,
+        "contact": 77,
+        "falls": 2,
+        "post_falls": 1,
+        "sighted": 72,
+        "on_target": 70,
+        "angle_median": 2.781949022530814,
+        "score": 13.875,
+        "upright_goals": 73,
+        "upright_first": 71
+      }
+    }
+  },
+  "paired": {
+    "verified_success": {
+      "gained": 3,
+      "lost": 0
+    },
+    "first_strike": {
+      "gained": 4,
+      "lost": 0
+    },
+    "upright_first": {
+      "gained": 4,
+      "lost": 0
+    },
+    "fall": {
+      "gained": 0,
+      "lost": 1
+    }
+  },
+  "completed_utc": "2026-12-06T08:41:22.671592+00:00"
+}

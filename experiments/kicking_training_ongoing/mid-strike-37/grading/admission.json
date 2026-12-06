@@ -1,0 +1,14 @@
+{
+  "admitted": true,
+  "utc": "2026-12-06T08:41:23.450968+00:00",
+  "candidate_sha256": "fa597b756863607769f3f5f5fe5a0fa23d2b2c5380d2ce2ac1831f619edacc6e",
+  "module_sha256": "547aa8abd6227497c3f6d3abe52035bbe877a4c8835f00da4f0ac609e4db2f4a",
+  "targeted_goals": [
+    41,
+    48
+  ],
+  "mixed_goals": [
+    70,
+    73
+  ]
+}

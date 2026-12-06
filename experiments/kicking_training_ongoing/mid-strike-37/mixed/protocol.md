@@ -1,0 +1,5 @@
+# Fresh mixed confirmation
+
+Two independent panels use the teacher’s course-frequency layout order and private hash-test partitions in the 34,520,000 and 34,570,000 seed bands. Each draw has 40 starts and the protected 36-goal actor and frozen specialist receive identical position and yaw perturbations. Both panels are disjoint from the teacher’s 40 and the 64 targeted and guard starts. The evaluator measures the first physical foot-ball contact bout and continues the candidate for two seconds after scored goals.
+
+The candidate archive contains byte-identical copies of the original checkpoint and Python policy. The frozen timestamp in the selection record comes from the original training freeze file’s modification time. The mixed registration timestamp records when the checkpoint, source hashes, evaluation bands and advancement rule were locked for this comparison. The teacher’s assessment is invoked only after the independent target group improves and the pooled mixed goals equal or exceed the protected actor. [Frozen receipt](../candidate/selection.json)

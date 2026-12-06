@@ -1,0 +1,217 @@
+{
+  "all": {
+    "parent": {
+      "n": 64,
+      "goals": 56,
+      "first": 54,
+      "first030": 56,
+      "contact": 62,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 62,
+      "on_target": 56,
+      "angle_median": 4.61973640422223,
+      "score": 13.4765625,
+      "upright_goals": 56,
+      "upright_first": 54
+    },
+    "specialist": {
+      "n": 64,
+      "goals": 63,
+      "first": 62,
+      "first030": 63,
+      "contact": 63,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 62,
+      "on_target": 62,
+      "angle_median": 3.181944934869549,
+      "score": 14.765625,
+      "upright_goals": 61,
+      "upright_first": 60
+    },
+    "paired": {
+      "goal": {
+        "gained": 7,
+        "lost": 0
+      },
+      "upright_first": {
+        "gained": 8,
+        "lost": 2
+      }
+    },
+    "changed": 44
+  },
+  "targets": {
+    "parent": {
+      "n": 48,
+      "goals": 41,
+      "first": 40,
+      "first030": 41,
+      "contact": 47,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 48,
+      "on_target": 42,
+      "angle_median": 4.729583336050199,
+      "score": 13.28125,
+      "upright_goals": 41,
+      "upright_first": 40
+    },
+    "specialist": {
+      "n": 48,
+      "goals": 48,
+      "first": 48,
+      "first030": 48,
+      "contact": 48,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 48,
+      "on_target": 48,
+      "angle_median": 3.09816364054324,
+      "score": 15.0,
+      "upright_goals": 46,
+      "upright_first": 46
+    },
+    "paired": {
+      "goal": {
+        "gained": 7,
+        "lost": 0
+      },
+      "upright_first": {
+        "gained": 8,
+        "lost": 2
+      }
+    },
+    "changed": 44
+  },
+  "08_minus": {
+    "parent": {
+      "n": 24,
+      "goals": 22,
+      "first": 22,
+      "first030": 22,
+      "contact": 24,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 24,
+      "on_target": 23,
+      "angle_median": 3.7657748620361584,
+      "score": 14.0625,
+      "upright_goals": 22,
+      "upright_first": 22
+    },
+    "specialist": {
+      "n": 24,
+      "goals": 24,
+      "first": 24,
+      "first030": 24,
+      "contact": 24,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 24,
+      "on_target": 24,
+      "angle_median": 2.701092183910384,
+      "score": 15.0,
+      "upright_goals": 22,
+      "upright_first": 22
+    },
+    "paired": {
+      "goal": {
+        "gained": 2,
+        "lost": 0
+      },
+      "upright_first": {
+        "gained": 2,
+        "lost": 2
+      }
+    },
+    "changed": 22
+  },
+  "15_straight": {
+    "parent": {
+      "n": 24,
+      "goals": 19,
+      "first": 18,
+      "first030": 19,
+      "contact": 23,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 24,
+      "on_target": 19,
+      "angle_median": 6.320399064518823,
+      "score": 12.5,
+      "upright_goals": 19,
+      "upright_first": 18
+    },
+    "specialist": {
+      "n": 24,
+      "goals": 24,
+      "first": 24,
+      "first030": 24,
+      "contact": 24,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 24,
+      "on_target": 24,
+      "angle_median": 4.1174627388724785,
+      "score": 15.0,
+      "upright_goals": 24,
+      "upright_first": 24
+    },
+    "paired": {
+      "goal": {
+        "gained": 5,
+        "lost": 0
+      },
+      "upright_first": {
+        "gained": 6,
+        "lost": 0
+      }
+    },
+    "changed": 22
+  },
+  "guards": {
+    "parent": {
+      "n": 16,
+      "goals": 15,
+      "first": 14,
+      "first030": 15,
+      "contact": 15,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 14,
+      "on_target": 14,
+      "angle_median": 4.273915440563776,
+      "score": 14.0625,
+      "upright_goals": 15,
+      "upright_first": 14
+    },
+    "specialist": {
+      "n": 16,
+      "goals": 15,
+      "first": 14,
+      "first030": 15,
+      "contact": 15,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 14,
+      "on_target": 14,
+      "angle_median": 4.273915440563776,
+      "score": 14.0625,
+      "upright_goals": 15,
+      "upright_first": 14
+    },
+    "paired": {
+      "goal": {
+        "gained": 0,
+        "lost": 0
+      },
+      "upright_first": {
+        "gained": 0,
+        "lost": 0
+      }
+    },
+    "changed": 0
+  }
+}

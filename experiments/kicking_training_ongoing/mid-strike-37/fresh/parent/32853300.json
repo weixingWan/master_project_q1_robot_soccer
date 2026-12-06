@@ -1,0 +1,62 @@
+{
+  "task": "kicking",
+  "case_id": "private",
+  "seed": 32853300,
+  "initial_conditions": {
+    "base_case": {
+      "distance": 1.5,
+      "heading_degrees": 0.0,
+      "ball_xy": [
+        -1.0,
+        0.0
+      ]
+    },
+    "position_offset_xy_m": [
+      -0.02223570303148335,
+      0.04000623333992654
+    ],
+    "yaw_offset_deg": 1.772679127596117,
+    "robot_xy": [
+      -2.522217051364423,
+      0.04748651764574279
+    ],
+    "ball_xy": [
+      -1.0222357030314833,
+      0.04000623333992654
+    ]
+  },
+  "success": true,
+  "verified_success": true,
+  "effective_kick": true,
+  "reached_ball": true,
+  "goal": true,
+  "fall": false,
+  "timeout": false,
+  "out_of_bounds": false,
+  "terminal_cause": "goal",
+  "failure_reason": null,
+  "first_touch_s": 3.818,
+  "completion_time_s": 6.1000000000000005,
+  "initial_distance_to_goal_m": 8.022335456318135,
+  "max_goal_progress_m": 7.161616359613135,
+  "post_touch_progress_m": 7.102414857986125,
+  "progress": 1.0,
+  "steps": 3050,
+  "layout": 14,
+  "first_strike": true,
+  "first_strike_030": true,
+  "sighted_2s": true,
+  "post_contact_fall": false,
+  "release": {
+    "speed": 8.584072665729995,
+    "error_deg": 5.24913162271504,
+    "projected_y": 0.6958381690049981,
+    "on_target": true
+  },
+  "pre_tilt": 29.586977005004883,
+  "post_tilt": 25.050273895263672,
+  "upright_extra_2s": true,
+  "chosen": 148,
+  "feedback_gain": 0.85,
+  "changed": false
+}
