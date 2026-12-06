@@ -1,0 +1,47 @@
+{
+  "all": {
+    "n": 40,
+    "goals": 37,
+    "first": 36,
+    "first030": 37,
+    "contact": 40,
+    "falls": 1,
+    "post_falls": 1,
+    "sighted": 36,
+    "on_target": 37,
+    "angle_median": 3.544588325025631,
+    "score": 14.15625,
+    "upright_goals": 37,
+    "upright_first": 36
+  },
+  "target": {
+    "n": 4,
+    "goals": 4,
+    "first": 4,
+    "first030": 4,
+    "contact": 4,
+    "falls": 0,
+    "post_falls": 0,
+    "sighted": 0,
+    "on_target": 4,
+    "angle_median": 2.6504800773297283,
+    "score": 15.0,
+    "upright_goals": 4,
+    "upright_first": 4
+  },
+  "mid_right": {
+    "n": 4,
+    "goals": 4,
+    "first": 4,
+    "first030": 4,
+    "contact": 4,
+    "falls": 0,
+    "post_falls": 0,
+    "sighted": 4,
+    "on_target": 4,
+    "angle_median": 7.5063557043353395,
+    "score": 15.0,
+    "upright_goals": 4,
+    "upright_first": 4
+  }
+}

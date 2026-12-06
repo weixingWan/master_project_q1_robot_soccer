@@ -1,0 +1,275 @@
+{
+  "identities": {
+    "protected30": "a55a344291037b52835aa6e6c05b8b2be9cedaa555797bd2cacc9d770fffe446",
+    "challenger": "fbb35cc8f7d4a85c5577e5ebc50684b0f32e3890cf6088e944f6d8fcea5cb8f4"
+  },
+  "official": {
+    "parent": {
+      "goals": 30,
+      "score": 12.09375,
+      "tiers": {
+        "0.0": 1,
+        "0.75": 9,
+        "1.0": 30
+      },
+      "fall": 2,
+      "diagnostics": {
+        "checkpoint": {
+          "checkpoint_path": "/home/wan/Downloads/robotkicking/linux-kicking-training/logs/kicking-close-from28/candidate/actor.pt",
+          "checkpoint_sha256": "a55a344291037b52835aa6e6c05b8b2be9cedaa555797bd2cacc9d770fffe446",
+          "policy_entry": "student_policy:load",
+          "policy_source_path": "/home/wan/Downloads/robotkicking/linux-kicking-training/logs/kicking-close-from28/candidate/student_policy.py",
+          "policy_source_sha256": "fc8614423fe34496300c139c6f80627d86d0f2338d830ed4c743cc6b1a45dd82"
+        },
+        "groups": {
+          "all": {
+            "n": 40,
+            "goals": 30,
+            "first": 25,
+            "first030": 30,
+            "contact": 39,
+            "falls": 2,
+            "post_falls": 2,
+            "sighted": 37,
+            "on_target": 32,
+            "angle_median": 5.666754326332935,
+            "score": 12.09375,
+            "upright_goals": 30,
+            "upright_first": 25
+          },
+          "target": {
+            "n": 4,
+            "goals": 3,
+            "first": 2,
+            "first030": 3,
+            "contact": 4,
+            "falls": 0,
+            "post_falls": 0,
+            "sighted": 1,
+            "on_target": 4,
+            "angle_median": 5.2678272256170615,
+            "score": 12.1875,
+            "upright_goals": 3,
+            "upright_first": 2
+          },
+          "next": {
+            "n": 4,
+            "goals": 2,
+            "first": 2,
+            "first030": 2,
+            "contact": 4,
+            "falls": 0,
+            "post_falls": 0,
+            "sighted": 4,
+            "on_target": 2,
+            "angle_median": 6.560828789732481,
+            "score": 9.375,
+            "upright_goals": 2,
+            "upright_first": 2
+          }
+        },
+        "replayed_episodes": 40,
+        "matched_all_official_fields": true
+      }
+    },
+    "challenger": {
+      "goals": 36,
+      "score": 13.875,
+      "tiers": {
+        "0.75": 4,
+        "1.0": 36
+      },
+      "fall": 1,
+      "diagnostics": {
+        "checkpoint": {
+          "checkpoint_path": "/home/wan/Downloads/robotkicking/linux-kicking-training/logs/kicking-flight-study/candidate/actor.pt",
+          "checkpoint_sha256": "fbb35cc8f7d4a85c5577e5ebc50684b0f32e3890cf6088e944f6d8fcea5cb8f4",
+          "policy_entry": "student_policy:load",
+          "policy_source_path": "/home/wan/Downloads/robotkicking/linux-kicking-training/logs/kicking-flight-study/candidate/student_policy.py",
+          "policy_source_sha256": "6c8089c31af94840e9c264288e958fb7f4475e7429a843363931c34e48acd97f"
+        },
+        "groups": {
+          "all": {
+            "n": 40,
+            "goals": 36,
+            "first": 36,
+            "first030": 36,
+            "contact": 40,
+            "falls": 1,
+            "post_falls": 1,
+            "sighted": 36,
+            "on_target": 37,
+            "angle_median": 3.0090335930903165,
+            "score": 13.875,
+            "upright_goals": 36,
+            "upright_first": 36
+          },
+          "target": {
+            "n": 4,
+            "goals": 4,
+            "first": 4,
+            "first030": 4,
+            "contact": 4,
+            "falls": 0,
+            "post_falls": 0,
+            "sighted": 1,
+            "on_target": 4,
+            "angle_median": 1.4862796492819959,
+            "score": 15.0,
+            "upright_goals": 4,
+            "upright_first": 4
+          },
+          "next": {
+            "n": 4,
+            "goals": 4,
+            "first": 4,
+            "first030": 4,
+            "contact": 4,
+            "falls": 0,
+            "post_falls": 0,
+            "sighted": 4,
+            "on_target": 3,
+            "angle_median": 5.662441769586794,
+            "score": 15.0,
+            "upright_goals": 4,
+            "upright_first": 4
+          }
+        },
+        "replayed_episodes": 40,
+        "matched_all_official_fields": true
+      }
+    }
+  },
+  "panels": {
+    "Fresh mixed A": {
+      "parent": {
+        "n": 40,
+        "goals": 24,
+        "first": 22,
+        "upright_first": 21,
+        "upright_goals": 23,
+        "touches": 38,
+        "falls": 6,
+        "post_contact_falls": 6,
+        "score": 10.28125
+      },
+      "challenger": {
+        "n": 40,
+        "goals": 34,
+        "first": 31,
+        "upright_first": 31,
+        "upright_goals": 34,
+        "touches": 39,
+        "falls": 2,
+        "post_contact_falls": 2,
+        "score": 13.21875
+      },
+      "gained_goals": 12,
+      "lost_goals": 2
+    },
+    "Fresh mixed B": {
+      "parent": {
+        "n": 40,
+        "goals": 24,
+        "first": 22,
+        "upright_first": 22,
+        "upright_goals": 24,
+        "touches": 39,
+        "falls": 2,
+        "post_contact_falls": 1,
+        "score": 10.40625
+      },
+      "challenger": {
+        "n": 40,
+        "goals": 37,
+        "first": 36,
+        "upright_first": 36,
+        "upright_goals": 37,
+        "touches": 40,
+        "falls": 1,
+        "post_contact_falls": 1,
+        "score": 14.15625
+      },
+      "gained_goals": 15,
+      "lost_goals": 2
+    },
+    "Pooled fresh mixed": {
+      "parent": {
+        "n": 80,
+        "goals": 48,
+        "first": 44,
+        "upright_first": 43,
+        "upright_goals": 47,
+        "touches": 77,
+        "falls": 8,
+        "post_contact_falls": 7,
+        "score": 10.34375
+      },
+      "challenger": {
+        "n": 80,
+        "goals": 71,
+        "first": 67,
+        "upright_first": 67,
+        "upright_goals": 71,
+        "touches": 79,
+        "falls": 3,
+        "post_contact_falls": 3,
+        "score": 13.6875
+      },
+      "gained_goals": 27,
+      "lost_goals": 4
+    },
+    "Targeted draw, 0.4 m and +60\u00b0": {
+      "parent": {
+        "n": 20,
+        "goals": 15,
+        "first": 11,
+        "upright_first": 11,
+        "upright_goals": 15,
+        "touches": 20,
+        "falls": 0,
+        "post_contact_falls": 0,
+        "score": 12.1875
+      },
+      "challenger": {
+        "n": 20,
+        "goals": 20,
+        "first": 20,
+        "upright_first": 20,
+        "upright_goals": 20,
+        "touches": 20,
+        "falls": 0,
+        "post_contact_falls": 0,
+        "score": 15.0
+      },
+      "gained_goals": 5,
+      "lost_goals": 0
+    },
+    "Targeted draw, 0.8 m and +60\u00b0": {
+      "parent": {
+        "n": 8,
+        "goals": 5,
+        "first": 5,
+        "upright_first": 5,
+        "upright_goals": 5,
+        "touches": 8,
+        "falls": 1,
+        "post_contact_falls": 1,
+        "score": 10.78125
+      },
+      "challenger": {
+        "n": 8,
+        "goals": 8,
+        "first": 8,
+        "upright_first": 8,
+        "upright_goals": 8,
+        "touches": 8,
+        "falls": 0,
+        "post_contact_falls": 0,
+        "score": 15.0
+      },
+      "gained_goals": 3,
+      "lost_goals": 0
+    }
+  }
+}
