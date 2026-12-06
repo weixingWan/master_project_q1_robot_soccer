@@ -1,6 +1,8 @@
 # Kicking study with a target of 40 verified goals and 15 points
 
-**The frozen Actor scored 25 verified goals in the instructor’s 40 episodes and earned 10.40625/15.** The teacher scored 8/40 and earned 3.46875/15. The previous best scored 9/40 and earned 3.84375/15. Compared on identical seeds, the new Actor recovered 20 misses from the previous best and lost four of its goals. It made 36 effective kicks and fell four times. Six episodes ended out of bounds and five reached the time limit. [Checkpoint](course-submission/actor.pt) · [Official JSON](course-submission/kicking.json) · [Official CSV](course-submission/kicking.csv)
+**Task Two submission withdrawn.** This branch records training experiments. The team has withdrawn its kicking submission and the earlier 25-goal course-submission package.
+
+**The frozen Actor scored 25 verified goals in the instructor’s 40 episodes and earned 10.40625/15.** The teacher scored 8/40 and earned 3.46875/15. The previous best scored 9/40 and earned 3.84375/15. Compared on identical seeds, the new Actor recovered 20 misses from the previous best and lost four of its goals. It made 36 effective kicks and fell four times. Six episodes ended out of bounds and five reached the time limit. 
 
 | Cohort | Teacher goals | Frozen Actor goals | Teacher score | Frozen Actor score |
 |---|---:|---:|---:|---:|
@@ -13,7 +15,7 @@ The extra 40 recovered 13 of the teacher’s misses and lost three of its goals.
 
 ![Teacher failures by distance and matched frozen Actor comparison](kicking-results.png)
 
-The short film shows two complete official episodes at normal speed. Episode 17 starts at 1.5 m with a +60° heading and scores. Episode 7 starts at 0.8 m with a −60° heading and sends the ball out. Both replays matched the original grader for the initial pose, perturbation, first-touch time, terminal event and physics step count. [Playable goal and miss](course-submission/goal-and-miss.mp4) · [Replay metadata](course-submission/goal-and-miss.json)
+The short film shows two complete official episodes at normal speed. Episode 17 starts at 1.5 m with a +60° heading and scores. Episode 7 starts at 0.8 m with a −60° heading and sends the ball out. Both replays matched the original grader for the initial pose, perturbation, first-touch time, terminal event and physics step count. 
 
 To reproduce the public assessment, run the following from the prepared instructor repository at the recorded revision, with `ACTOR_PATH` set to the supplied checkpoint.
 
@@ -89,7 +91,7 @@ On 24 matched seeds, all joint configurations and velocities matched exactly. Se
 | Learned launch plus direction cue on older frames | 9 | 17 | 3 |
 | Learned launch plus a half-strength direction cue | **14** | **22** | **1** |
 
-The selected checkpoint uses the instructor’s sensor stream and network architecture. The first learned part reads short-term changes in proprioception to reduce joint commands during launch. The second part blends an estimated search direction into the existing network weights. A half-strength blend preserved the strongest scoring behavior on this development panel. On a separate 24-start check with the historical sampler the same checkpoint scored 8 goals, had 21 contacts and fell 7 times. On the instructor-code development panel it scored all six starts at 1.5 m and none of six at 0.8 m. A follow-on striking experiment uses independent starts in the 0.8 m band. [Selection rule and model results](course-submission/selection.json)
+The selected checkpoint uses the instructor’s sensor stream and network architecture. The first learned part reads short-term changes in proprioception to reduce joint commands during launch. The second part blends an estimated search direction into the existing network weights. A half-strength blend preserved the strongest scoring behavior on this development panel. On a separate 24-start check with the historical sampler the same checkpoint scored 8 goals, had 21 contacts and fell 7 times. On the instructor-code development panel it scored all six starts at 1.5 m and none of six at 0.8 m. A follow-on striking experiment uses independent starts in the 0.8 m band. 
 
 The local library now indexes 129 complete training goals from 61 distinct perturbed starts across all 24 layouts. Several controllers scored on the same matched start. These are real trajectories for training and diagnosis. Deploying one policy that scores across all layouts still requires combining those skills. The metadata distinguishes every collecting controller and excludes the development confirmations and the official 40. [Training trajectory index](training-goals.json)
 
@@ -103,4 +105,4 @@ We also optimized a foot-placement adjustment directly against complete simulate
 
 As a separate ablation, a second learned launch mechanism scored 8/24 against its matched teacher’s 3/24 under the instructor’s episode code. Adding the selected direction correction to that different network produced 0/24. After changing the visual inputs, the startup action error rose from 0.024 to 0.188. Skills that work separately need a closed-loop test of their combination. [Ablation results](experiment-register.json)
 
-The official 40 are used only for reporting. A frozen submission is copied with its original grade JSON, CSV and checkpoint identity. The software revision for the grading environment is `a16664cc2ff785dac42943b9ce3b55958f51cd3d`. Diagnostic studies used the original physical model, controller limits, native timestep, field and goal.
+The official 40 are used only for reporting. The 25-goal checkpoint was retained locally as a historical experiment. The software revision for the grading environment is `a16664cc2ff785dac42943b9ce3b55958f51cd3d`. Diagnostic studies used the original physical model, controller limits, native timestep, field and goal.

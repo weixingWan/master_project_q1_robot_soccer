@@ -1,5 +1,7 @@
 # Kicking training progress
 
+**Task Two submission withdrawn.** This branch records training experiments. The team has withdrawn its kicking submission and the earlier 25-goal course-submission package.
+
 [Second training run](second-run/README.md)
 
 Training started from the instructor's `model_17800.pth` with seed 0 and the
