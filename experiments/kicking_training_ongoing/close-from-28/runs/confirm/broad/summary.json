@@ -1,0 +1,62 @@
+{
+  "all": {
+    "n": 48,
+    "goals": 25,
+    "first": 22,
+    "first030": 25,
+    "contact": 43,
+    "falls": 5,
+    "post_falls": 4,
+    "sighted": 35,
+    "on_target": 32,
+    "angle_median": 5.235186713676882,
+    "score": 9.166666666666666,
+    "upright_goals": 24,
+    "upright_first": 21
+  },
+  "target": {
+    "n": 12,
+    "goals": 6,
+    "first": 4,
+    "first030": 6,
+    "contact": 12,
+    "falls": 0,
+    "post_falls": 0,
+    "sighted": 1,
+    "on_target": 9,
+    "angle_median": 4.474226363228025,
+    "score": 9.375,
+    "upright_goals": 6,
+    "upright_first": 4
+  },
+  "other": {
+    "n": 36,
+    "goals": 19,
+    "first": 18,
+    "first030": 19,
+    "contact": 31,
+    "falls": 5,
+    "post_falls": 4,
+    "sighted": 34,
+    "on_target": 23,
+    "angle_median": 5.757562616709993,
+    "score": 9.097222222222221,
+    "upright_goals": 18,
+    "upright_first": 17
+  },
+  "next": {
+    "n": 4,
+    "goals": 1,
+    "first": 1,
+    "first030": 1,
+    "contact": 2,
+    "falls": 1,
+    "post_falls": 0,
+    "sighted": 2,
+    "on_target": 1,
+    "angle_median": 2.5439908999909986,
+    "score": 4.6875,
+    "upright_goals": 1,
+    "upright_first": 1
+  }
+}

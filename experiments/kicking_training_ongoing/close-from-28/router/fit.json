@@ -1,0 +1,9 @@
+{
+  "parent": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "pool": 106,
+  "first_kick_sources": 31,
+  "held_seeds": 15,
+  "frames": 3038,
+  "held_rmse": 0.028005339586148592,
+  "reg": 20.0
+}

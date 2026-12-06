@@ -1,0 +1,7 @@
+# Close-right first-kick training
+
+The read-only parent is the standard 28/40 student with SHA-256 `81ea414008e075fc1f38de693defa4a3b351a7ff21e39bfae313288bc77d6c4f`. Training, candidate selection and final evaluation use disjoint teacher-hash partitions. All deployment inputs are instructor-provided observations. No simulator state, case identifiers, seeds or official assessment outcomes select actions.
+
+Compare independently trained families on 40 validation starts covering all 24 layouts and 12 close-right starts. Advance the three strongest according to the sum of the close-right upright first-kick rate plus the verified goal rate on all other starts; break ties with the teacher score and fewer falls. Rank those finalists by the same rule using the pooled 40- and 48-start validation panels. A first kick has one foot-contact bout before the first goal-mouth crossing with an off-ball gap of 0.10 seconds. An upright first-kick goal additionally requires the original fall check to remain clear for two seconds after the scored goal. The instrumented run follows the original grader through goal termination.
+
+Freeze one candidate by content hash. Evaluate on two untouched course-frequency 40-start panels and a separate targeted draw of 20 starts at 0.4 m and +60° plus eight at 0.8 m and +60°. Run the teacher’s 40 with the frozen candidate. Retain the 28/40 checkpoint throughout. Treat an increase in target upright first-kick goals, pooled mixed goals and teacher score as evidence for promoting a new overall checkpoint.

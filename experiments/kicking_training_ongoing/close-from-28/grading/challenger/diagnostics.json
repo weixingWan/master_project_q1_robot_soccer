@@ -1,0 +1,58 @@
+{
+  "checkpoint": {
+    "checkpoint_path": "/home/wan/Downloads/robotkicking/linux-kicking-training/logs/kicking-close-from28/candidate/actor.pt",
+    "checkpoint_sha256": "a55a344291037b52835aa6e6c05b8b2be9cedaa555797bd2cacc9d770fffe446",
+    "policy_entry": "student_policy:load",
+    "policy_source_path": "/home/wan/Downloads/robotkicking/linux-kicking-training/logs/kicking-close-from28/candidate/student_policy.py",
+    "policy_source_sha256": "fc8614423fe34496300c139c6f80627d86d0f2338d830ed4c743cc6b1a45dd82"
+  },
+  "groups": {
+    "all": {
+      "n": 40,
+      "goals": 30,
+      "first": 25,
+      "first030": 30,
+      "contact": 39,
+      "falls": 2,
+      "post_falls": 2,
+      "sighted": 37,
+      "on_target": 32,
+      "angle_median": 5.666754326332935,
+      "score": 12.09375,
+      "upright_goals": 30,
+      "upright_first": 25
+    },
+    "target": {
+      "n": 4,
+      "goals": 3,
+      "first": 2,
+      "first030": 3,
+      "contact": 4,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 1,
+      "on_target": 4,
+      "angle_median": 5.2678272256170615,
+      "score": 12.1875,
+      "upright_goals": 3,
+      "upright_first": 2
+    },
+    "next": {
+      "n": 4,
+      "goals": 2,
+      "first": 2,
+      "first030": 2,
+      "contact": 4,
+      "falls": 0,
+      "post_falls": 0,
+      "sighted": 4,
+      "on_target": 2,
+      "angle_median": 6.560828789732481,
+      "score": 9.375,
+      "upright_goals": 2,
+      "upright_first": 2
+    }
+  },
+  "replayed_episodes": 40,
+  "matched_all_official_fields": true
+}

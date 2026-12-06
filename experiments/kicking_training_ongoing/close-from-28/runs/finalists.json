@@ -1,0 +1,97 @@
+{
+  "panels": [
+    "qualify"
+  ],
+  "ordered": [
+    {
+      "tag": "whole-demo",
+      "source": "whole/whole-demo.pt",
+      "sha256": "ee17108c54fd4a3451d10616d85f3caf307fe4ce0c06313b7b1085dbf52bff26",
+      "upright_first": 8,
+      "target_starts": 12,
+      "other_goals": 16,
+      "other_starts": 28,
+      "total_goals": 26,
+      "score": 10.9375,
+      "falls": 6,
+      "rank": [
+        1.2380952380952381,
+        10.9375,
+        -6
+      ]
+    },
+    {
+      "tag": "position",
+      "source": "router/selected-position.pt",
+      "sha256": "a55a344291037b52835aa6e6c05b8b2be9cedaa555797bd2cacc9d770fffe446",
+      "upright_first": 8,
+      "target_starts": 12,
+      "other_goals": 16,
+      "other_starts": 28,
+      "total_goals": 26,
+      "score": 10.90625,
+      "falls": 7,
+      "rank": [
+        1.2380952380952381,
+        10.90625,
+        -7
+      ]
+    },
+    {
+      "tag": "broad",
+      "source": "router/selected-broad.pt",
+      "sha256": "85ae731c2b6b7f11a86476fa80e9f30d3657e1bf19a2fa81f0ef15a73f93a9ef",
+      "upright_first": 8,
+      "target_starts": 12,
+      "other_goals": 14,
+      "other_starts": 28,
+      "total_goals": 24,
+      "score": 10.25,
+      "falls": 7,
+      "rank": [
+        1.1666666666666665,
+        10.25,
+        -7
+      ]
+    },
+    {
+      "tag": "bearing",
+      "source": "router/selected-bearing.pt",
+      "sha256": "4471880cb8735b1c1a991c71b446a08fdf6c356e80f953490a74b2a3acd792a2",
+      "upright_first": 8,
+      "target_starts": 12,
+      "other_goals": 13,
+      "other_starts": 28,
+      "total_goals": 23,
+      "score": 9.71875,
+      "falls": 3,
+      "rank": [
+        1.130952380952381,
+        9.71875,
+        -3
+      ]
+    },
+    {
+      "tag": "whole-center",
+      "source": "whole/whole-center.pt",
+      "sha256": "34da6a33ab8fc04f592d2221c749e3367affbc41419a8a0d2c1f9d4f754a4cb3",
+      "upright_first": 4,
+      "target_starts": 12,
+      "other_goals": 16,
+      "other_starts": 28,
+      "total_goals": 20,
+      "score": 9.25,
+      "falls": 6,
+      "rank": [
+        0.9047619047619047,
+        9.25,
+        -6
+      ]
+    }
+  ],
+  "finalists": [
+    "whole-demo",
+    "position",
+    "broad"
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "summary": {
+    "original": {
+      "starts": 6,
+      "first_kick": 5,
+      "goals": 5,
+      "contact": 6,
+      "falls": 0,
+      "saw_by_1.1s": 1,
+      "median_right_ankle_forward_cm_at_1s": 1.6751807536050036,
+      "median_right_ankle_to_ball_cm_at_original_touch": 20.37943156242705,
+      "median_left_ankle_forward_cm_at_1s": 1.2028454690803492
+    },
+    "starting": {
+      "starts": 6,
+      "first_kick": 0,
+      "goals": 0,
+      "contact": 0,
+      "falls": 2,
+      "saw_by_1.1s": 1,
+      "median_right_ankle_forward_cm_at_1s": 3.824960840661684,
+      "median_right_ankle_to_ball_cm_at_original_touch": 29.814985318140955,
+      "median_left_ankle_forward_cm_at_1s": 12.737357230695679
+    },
+    "split": {
+      "starts": 6,
+      "first_kick": 0,
+      "goals": 0,
+      "contact": 1,
+      "falls": 1,
+      "saw_by_1.1s": 1,
+      "median_right_ankle_forward_cm_at_1s": 3.216715454707002,
+      "median_right_ankle_to_ball_cm_at_original_touch": 30.53010632280776,
+      "median_left_ankle_forward_cm_at_1s": 14.34410731081772
+    }
+  },
+  "median_right_ankle_separation_cm": {
+    "0.4": 0.06416159232038625,
+    "0.58": 0.13866796324420422,
+    "0.72": 3.8405274450739104,
+    "0.82": 5.0876382636147905,
+    "1.0": 6.174251834918411
+  },
+  "median_protected_minus_original_waist_yaw_deg": {
+    "0.4": -0.03866171836853027,
+    "0.58": -2.3164769411087036,
+    "0.72": -44.2113995552063,
+    "0.82": -56.51199817657471,
+    "1.0": -48.344407081604004
+  },
+  "episodes": [
+    {
+      "seed": 21000000,
+      "layout": 4,
+      "original": {
+        "first_kick": true,
+        "goal": true,
+        "fall": false,
+        "touch_s": 1.068,
+        "right_ankle_to_ball_cm_at_original_touch": 21.61217304651366,
+        "saw_by_1.1s": false,
+        "right_ankle_forward_cm_at_1s": 3.417243832807768,
+        "left_ankle_forward_cm_at_1s": 3.566911411771556,
+        "waist_yaw_target_at_0.68s": 0.30096831917762756,
+        "waist_yaw_deg": {
+          "0.4": 4.095320224761963,
+          "0.58": 7.9438886642456055,
+          "0.72": 10.409573554992676,
+          "0.82": 18.749088287353516,
+          "1.0": 29.208473205566406
+        }
+      },
+      "starting": {
+        "first_kick": false,
+        "goal": false,
+        "fall": false,
+        "touch_s": null,
+        "right_ankle_to_ball_cm_at_original_touch": 26.93740238107707,
+        "saw_by_1.1s": false,
+        "right_ankle_forward_cm_at_1s": 6.609122051077336,
+        "left_ankle_forward_cm_at_1s": 15.3533346223445,
+        "waist_yaw_target_at_0.68s": -1.1487581729888916,
+        "waist_yaw_deg": {
+          "0.4": 4.045989513397217,
+          "0.58": 5.426008224487305,
+          "0.72": -33.70471954345703,
+          "0.82": -39.40496063232422,
+          "1.0": -31.702245712280273
+        }
+      },
+      "split": {
+        "first_kick": false,
+        "goal": false,
+        "fall": false,
+        "touch_s": null,
+        "right_ankle_to_ball_cm_at_original_touch": 29.231619176553856,
+        "saw_by_1.1s": false,
+        "right_ankle_forward_cm_at_1s": 4.190281893053659,
+        "left_ankle_forward_cm_at_1s": 16.780608069034642,
+        "waist_yaw_target_at_0.68s": -1.239746332168579,
+        "waist_yaw_deg": {
+          "0.4": 4.094781398773193,
+          "0.58": 6.352567195892334,
+          "0.72": -32.381107330322266,
+          "0.82": -40.55772018432617,
+          "1.0": -32.173072814941406
+        }
+      },
+      "right_ankle_separation_cm": {
+        "0.4": 0.12158687683880096,
+        "0.58": 0.3324796488314281,
+        "0.72": 5.553266634760453,
+        "0.82": 8.960566439843037,
+        "1.0": 4.653180344406612
+      }
+    },
+    {
+      "seed": 21000100,
+      "layout": 5,
+      "original": {
+        "first_kick": true,
+        "goal": true,
+        "fall": false,
+        "touch_s": 1.16,
+        "right_ankle_to_ball_cm_at_original_touch": 20.328035988113232,
+        "saw_by_1.1s": true,
+        "right_ankle_forward_cm_at_1s": -0.06688232559776078,
+        "left_ankle_forward_cm_at_1s": -1.1612204736108578,
+        "waist_yaw_target_at_0.68s": 0.29464954137802124,
+        "waist_yaw_deg": {
+          "0.4": 4.166014194488525,
+          "0.58": 8.328751564025879,
+          "0.72": 11.111190795898438,
+          "0.82": 14.574831008911133,
+          "1.0": 26.30034065246582
+        }
+      },
+      "starting": {
+        "first_kick": false,
+        "goal": false,
+        "fall": false,
+        "touch_s": null,
+        "right_ankle_to_ball_cm_at_original_touch": 29.659939329538087,
+        "saw_by_1.1s": true,
+        "right_ankle_forward_cm_at_1s": 3.5456828237307696,
+        "left_ankle_forward_cm_at_1s": 10.106187044663011,
+        "waist_yaw_target_at_0.68s": -1.277897596359253,
+        "waist_yaw_deg": {
+          "0.4": 4.166073799133301,
+          "0.58": 6.456896781921387,
+          "0.72": -33.19731521606445,
+          "0.82": -40.29511642456055,
+          "1.0": -31.772815704345703
+        }
+      },
+      "split": {
+        "first_kick": false,
+        "goal": false,
+        "fall": false,
+        "touch_s": null,
+        "right_ankle_to_ball_cm_at_original_touch": 30.808167864270853,
+        "saw_by_1.1s": true,
+        "right_ankle_forward_cm_at_1s": 2.1943849711718046,
+        "left_ankle_forward_cm_at_1s": 13.28572264958025,
+        "waist_yaw_target_at_0.68s": -1.3310120105743408,
+        "waist_yaw_deg": {
+          "0.4": 4.1657819747924805,
+          "0.58": 5.996087074279785,
+          "0.72": -31.567537307739258,
+          "0.82": -40.592838287353516,
+          "1.0": -32.781105041503906
+        }
+      },
+      "right_ankle_separation_cm": {
+        "0.4": 0.00013054115509208102,
+        "0.58": 0.11173845825311932,
+        "0.72": 3.455674626097787,
+        "0.82": 4.744302183692259,
+        "1.0": 4.0092508873019845
+      }
+    },
+    {
+      "seed": 21000600,
+      "layout": 4,
+      "original": {
+        "first_kick": false,
+        "goal": false,
+        "fall": false,
+        "touch_s": 1.28,
+        "right_ankle_to_ball_cm_at_original_touch": 20.43082713674087,
+        "saw_by_1.1s": false,
+        "right_ankle_forward_cm_at_1s": -1.0076544130664566,
+        "left_ankle_forward_cm_at_1s": 13.234806873909971,
+        "waist_yaw_target_at_0.68s": -0.02984181046485901,
+        "waist_yaw_deg": {
+          "0.4": 3.856226921081543,
+          "0.58": 4.784564018249512,
+          "0.72": -0.41463083028793335,
+          "0.82": 3.2833774089813232,
+          "1.0": 10.742391586303711
+        }
+      },
+      "starting": {
+        "first_kick": false,
+        "goal": false,
+        "fall": true,
+        "touch_s": null,
+        "right_ankle_to_ball_cm_at_original_touch": 29.97003130674382,
+        "saw_by_1.1s": false,
+        "right_ankle_forward_cm_at_1s": 4.104238857592598,
+        "left_ankle_forward_cm_at_1s": 12.652985135296666,
+        "waist_yaw_target_at_0.68s": -1.0478742122650146,
+        "waist_yaw_deg": {
+          "0.4": 3.8282341957092285,
+          "0.58": 3.641676425933838,
+          "0.72": -35.7952880859375,
+          "0.82": -38.6175537109375,
+          "1.0": -32.293243408203125
+        }
+      },
+      "split": {
+        "first_kick": false,
+        "goal": false,
+        "fall": true,
+        "touch_s": null,
+        "right_ankle_to_ball_cm_at_original_touch": 33.64348894881207,
+        "saw_by_1.1s": false,
+        "right_ankle_forward_cm_at_1s": 3.2585179107056508,
+        "left_ankle_forward_cm_at_1s": 15.402491972055188,
+        "waist_yaw_target_at_0.68s": -1.364227533340454,
+        "waist_yaw_deg": {
+          "0.4": 3.8520684242248535,
+          "0.58": 3.3819873332977295,
+          "0.72": -34.64625930786133,
+          "0.82": -40.047119140625,
+          "1.0": -32.292945861816406
+        }
+      },
+      "right_ankle_separation_cm": {
+        "0.4": 0.05741529678117873,
+        "0.58": 0.11927552876839877,
+        "0.72": 4.225380264050034,
+        "0.82": 5.430974343537323,
+        "1.0": 6.1551684467934
+      }
+    },
+    {
+      "seed": 21000700,
+      "layout": 5,
+      "original": {
+        "first_kick": true,
+        "goal": true,
+        "fall": false,
+        "touch_s": 1.038,
+        "right_ankle_to_ball_cm_at_original_touch": 17.061848617996514,
+        "saw_by_1.1s": false,
+        "right_ankle_forward_cm_at_1s": 13.637718980444003,
+        "left_ankle_forward_cm_at_1s": -1.9656644637028806,
+        "waist_yaw_target_at_0.68s": 0.79655921459198,
+        "waist_yaw_deg": {
+          "0.4": 4.5187225341796875,
+          "0.58": 11.526448249816895,
+          "0.72": 26.246782302856445,
+          "0.82": 34.91103744506836,
+          "1.0": -15.84138011932373
+        }
+      },
+      "starting": {
+        "first_kick": false,
+        "goal": false,
+        "fall": true,
+        "touch_s": null,
+        "right_ankle_to_ball_cm_at_original_touch": 29.215184450260868,
+        "saw_by_1.1s": false,
+        "right_ankle_forward_cm_at_1s": 4.408528080074491,
+        "left_ankle_forward_cm_at_1s": 12.981222416643181,
+        "waist_yaw_target_at_0.68s": -1.1783487796783447,
+        "waist_yaw_deg": {
+          "0.4": 4.5384321212768555,
+          "0.58": 9.16049575805664,
+          "0.72": -28.028823852539062,
+          "0.82": -39.0841064453125,
+          "1.0": -31.686325073242188
+        }
+      },
+      "split": {
+        "first_kick": false,
+        "goal": false,
+        "fall": false,
+        "touch_s": 1.28,
+        "right_ankle_to_ball_cm_at_original_touch": 23.73402806021802,
+        "saw_by_1.1s": false,
+        "right_ankle_forward_cm_at_1s": 5.625992978466179,
+        "left_ankle_forward_cm_at_1s": 0.00564433969874531,
+        "waist_yaw_target_at_0.68s": -0.8809583783149719,
+        "waist_yaw_deg": {
+          "0.4": 4.5189528465271,
+          "0.58": 8.295967102050781,
+          "0.72": -23.710224151611328,
+          "0.82": -35.274024963378906,
+          "1.0": -35.7532844543457
+        }
+      },
+      "right_ankle_separation_cm": {
+        "0.4": 0.004236161784516693,
+        "0.58": 0.24466510385710835,
+        "0.72": 2.7080616517622254,
+        "0.82": 3.360257499564994,
+        "1.0": 10.198690710466135
+      }
+    },
+    {
+      "seed": 21001000,
+      "layout": 4,
+      "original": {
+        "first_kick": true,
+        "goal": true,
+        "fall": false,
+        "touch_s": 1.184,
+        "right_ankle_to_ball_cm_at_original_touch": 20.852681132410762,
+        "saw_by_1.1s": false,
+        "right_ankle_forward_cm_at_1s": -2.246244591583328,
+        "left_ankle_forward_cm_at_1s": 9.325566250656879,
+        "waist_yaw_target_at_0.68s": 0.16578342020511627,
+        "waist_yaw_deg": {
+          "0.4": 3.8615269660949707,
+          "0.58": 6.1594414710998535,
+          "0.72": 5.769110202789307,
+          "0.82": 12.648991584777832,
+          "1.0": 21.949871063232422
+        }
+      },
+      "starting": {
+        "first_kick": false,
+        "goal": false,
+        "fall": false,
+        "touch_s": null,
+        "right_ankle_to_ball_cm_at_original_touch": 31.461251583869977,
+        "saw_by_1.1s": false,
+        "right_ankle_forward_cm_at_1s": 2.439284637302463,
+        "left_ankle_forward_cm_at_1s": 12.821729326094694,
+        "waist_yaw_target_at_0.68s": -0.7438840866088867,
+        "waist_yaw_deg": {
+          "0.4": 3.6319921016693115,
+          "0.58": 3.8924400806427,
+          "0.72": -31.930286407470703,
+          "0.82": -37.153831481933594,
+          "1.0": -31.70330810546875
+        }
+      },
+      "split": {
+        "first_kick": false,
+        "goal": false,
+        "fall": false,
+        "touch_s": null,
+        "right_ankle_to_ball_cm_at_original_touch": 31.15111799142751,
+        "saw_by_1.1s": false,
+        "right_ankle_forward_cm_at_1s": 3.1749129987083533,
+        "left_ankle_forward_cm_at_1s": 16.118084016789016,
+        "waist_yaw_target_at_0.68s": -1.323620319366455,
+        "waist_yaw_deg": {
+          "0.4": 3.8591511249542236,
+          "0.58": 5.1889729499816895,
+          "0.72": -33.59572982788086,
+          "0.82": -40.577693939208984,
+          "1.0": -32.378265380859375
+        }
+      },
+      "right_ankle_separation_cm": {
+        "0.4": 0.2643420648836677,
+        "0.58": 0.14373190091002475,
+        "0.72": 4.623990345263248,
+        "0.82": 6.3665236433387475,
+        "1.0": 6.193335223043421
+      }
+    },
+    {
+      "seed": 21001101,
+      "layout": 5,
+      "original": {
+        "first_kick": true,
+        "goal": true,
+        "fall": false,
+        "touch_s": 1.086,
+        "right_ankle_to_ball_cm_at_original_touch": 19.280143176927623,
+        "saw_by_1.1s": false,
+        "right_ankle_forward_cm_at_1s": 10.360877861462873,
+        "left_ankle_forward_cm_at_1s": -4.3273523251763315,
+        "waist_yaw_target_at_0.68s": 0.6458556056022644,
+        "waist_yaw_deg": {
+          "0.4": 4.254691123962402,
+          "0.58": 10.21299934387207,
+          "0.72": 20.959821701049805,
+          "0.82": 31.955080032348633,
+          "1.0": 1.2084676027297974
+        }
+      },
+      "starting": {
+        "first_kick": false,
+        "goal": false,
+        "fall": false,
+        "touch_s": null,
+        "right_ankle_to_ball_cm_at_original_touch": 30.341136755202285,
+        "saw_by_1.1s": false,
+        "right_ankle_forward_cm_at_1s": 2.849584975883725,
+        "left_ankle_forward_cm_at_1s": 9.549903200160395,
+        "waist_yaw_target_at_0.68s": -0.6259943842887878,
+        "waist_yaw_deg": {
+          "0.4": 3.898575782775879,
+          "0.58": 7.632382392883301,
+          "0.72": -24.39874839782715,
+          "0.82": -36.968467712402344,
+          "1.0": -31.798660278320312
+        }
+      },
+      "split": {
+        "first_kick": false,
+        "goal": false,
+        "fall": false,
+        "touch_s": null,
+        "right_ankle_to_ball_cm_at_original_touch": 30.252044781344665,
+        "saw_by_1.1s": false,
+        "right_ankle_forward_cm_at_1s": 2.910897360666151,
+        "left_ankle_forward_cm_at_1s": 8.385107552969327,
+        "waist_yaw_target_at_0.68s": -1.259613275527954,
+        "waist_yaw_deg": {
+          "0.4": 4.2547736167907715,
+          "0.58": 7.155398368835449,
+          "0.72": -29.7763614654541,
+          "0.82": -39.587711334228516,
+          "1.0": -32.47334289550781
+        }
+      },
+      "right_ankle_separation_cm": {
+        "0.4": 0.07090788785959376,
+        "0.58": 0.13360402557838366,
+        "0.72": 1.741744370548075,
+        "0.82": 2.2331657095576376,
+        "1.0": 8.02341690130302
+      }
+    }
+  ]
+}

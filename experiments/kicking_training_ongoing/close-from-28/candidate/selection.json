@@ -1,0 +1,64 @@
+{
+  "winner": "position",
+  "sha256": "a55a344291037b52835aa6e6c05b8b2be9cedaa555797bd2cacc9d770fffe446",
+  "module_sha256": "fc8614423fe34496300c139c6f80627d86d0f2338d830ed4c743cc6b1a45dd82",
+  "parent": "81ea414008e075fc1f38de693defa4a3b351a7ff21e39bfae313288bc77d6c4f",
+  "frozen_utc": "2026-12-06T07:39:26.473551+00:00",
+  "panels": [
+    "qualify",
+    "confirm"
+  ],
+  "candidates": [
+    {
+      "tag": "position",
+      "source": "router/selected-position.pt",
+      "sha256": "a55a344291037b52835aa6e6c05b8b2be9cedaa555797bd2cacc9d770fffe446",
+      "upright_first": 12,
+      "target_starts": 24,
+      "other_goals": 36,
+      "other_starts": 64,
+      "total_goals": 52,
+      "score": 10.170454545454545,
+      "falls": 11,
+      "rank": [
+        1.0625,
+        10.170454545454545,
+        -11
+      ]
+    },
+    {
+      "tag": "whole-demo",
+      "source": "whole/whole-demo.pt",
+      "sha256": "ee17108c54fd4a3451d10616d85f3caf307fe4ce0c06313b7b1085dbf52bff26",
+      "upright_first": 12,
+      "target_starts": 24,
+      "other_goals": 35,
+      "other_starts": 64,
+      "total_goals": 51,
+      "score": 10.099431818181818,
+      "falls": 10,
+      "rank": [
+        1.046875,
+        10.099431818181818,
+        -10
+      ]
+    },
+    {
+      "tag": "broad",
+      "source": "router/selected-broad.pt",
+      "sha256": "85ae731c2b6b7f11a86476fa80e9f30d3657e1bf19a2fa81f0ef15a73f93a9ef",
+      "upright_first": 12,
+      "target_starts": 24,
+      "other_goals": 33,
+      "other_starts": 64,
+      "total_goals": 49,
+      "score": 9.659090909090908,
+      "falls": 12,
+      "rank": [
+        1.015625,
+        9.659090909090908,
+        -12
+      ]
+    }
+  ]
+}

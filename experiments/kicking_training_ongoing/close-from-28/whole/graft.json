@@ -1,0 +1,51 @@
+{
+  "parent": "81ea414008e075fc1f38de693defa4a3b351a7ff21e39bfae313288bc77d6c4f",
+  "donor": "c3fde793f7b8dc39f4c9a48e3bcd90e7452784c58195bf46bfd0bebcb973977c",
+  "positive_seeds": [
+    23100400,
+    23100500,
+    23101302,
+    23101600,
+    23101700,
+    23102103,
+    21000000,
+    21000100,
+    21000700,
+    21001000,
+    21001101,
+    21600401,
+    21600500,
+    21600600
+  ],
+  "native_goal_times_s": [
+    1.072,
+    1.07,
+    1.12,
+    1.1280000000000001,
+    1.078,
+    1.094,
+    1.068,
+    1.16,
+    1.038,
+    1.184,
+    1.086,
+    1.242,
+    1.068,
+    1.092
+  ],
+  "trained_on_rescue_frames": 300,
+  "anchors": 3720,
+  "gate": {
+    "positive": 14,
+    "negative": 161,
+    "selected_true": 14,
+    "selected_false": 0
+  },
+  "regularization": 1200.0,
+  "control_steps_before_handoff": 109,
+  "sha256": {
+    "whole-demo": "ee17108c54fd4a3451d10616d85f3caf307fe4ce0c06313b7b1085dbf52bff26",
+    "whole-center": "34da6a33ab8fc04f592d2221c749e3367affbc41419a8a0d2c1f9d4f754a4cb3",
+    "whole-center-full": "9d3bdbe856caa47d28db5295344a9c707cadd8928b3413868dea9720d219274f"
+  }
+}
