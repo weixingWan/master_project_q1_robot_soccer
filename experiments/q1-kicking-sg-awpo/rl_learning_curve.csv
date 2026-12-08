@@ -1,0 +1,5 @@
+iteration,label,episodes,goals,goal_rate,first_goals,effective_kicks,falls,outs,course_score,mean_reward_sg
+0,RL_Iter0_Imitation_Prior,264,165,0.625,152,226,23,38,10.2699,11.2752
+1,RL_Iter1_SG_LocalQ_Conservative,264,197,0.7462,187,242,12,28,11.8419,13.2185
+2,RL_Iter2_SG_LocalQ_Balanced,264,202,0.7652,190,243,8,28,12.0786,13.5194
+3,RL_Iter3_SG_LocalQ_Sharp,264,205,0.7765,194,244,6,29,12.2112,13.7008

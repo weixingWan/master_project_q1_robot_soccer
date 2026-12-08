@@ -1,0 +1,34 @@
+{
+  "checked_forbidden_sources": [
+    "shared/supermimic/expert/checkpoints/model_17800.pth",
+    "historical-motion-source.pt (teacher actor state_dict)"
+  ],
+  "num_forbidden_tensors": 131,
+  "models": {
+    "ablation_no_residual.pt": {
+      "audited_parameter_tensors": 35,
+      "teacher_weight_collisions": 0,
+      "compliant": true
+    },
+    "iter0_closed_loop_imitation.pt": {
+      "audited_parameter_tensors": 140,
+      "teacher_weight_collisions": 0,
+      "compliant": true
+    },
+    "iter1_sg_critic.pt": {
+      "audited_parameter_tensors": 140,
+      "teacher_weight_collisions": 0,
+      "compliant": true
+    },
+    "iter2_sg_awpo_candidate.pt (frozen as best.pt)": {
+      "audited_parameter_tensors": 140,
+      "teacher_weight_collisions": 0,
+      "compliant": true
+    },
+    "iter3_sg_awpo_angle_sharp.pt": {
+      "audited_parameter_tensors": 140,
+      "teacher_weight_collisions": 0,
+      "compliant": true
+    }
+  }
+}

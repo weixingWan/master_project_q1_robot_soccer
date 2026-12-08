@@ -1,0 +1,7 @@
+model,episodes,goals,goal_rate,first_goals,effective_kicks,falls,outs,score_15,goals_0.4m,goals_0.8m,goals_1.5m,goals_3.0m
+incumbent_8layer_12.875,144,110,0.7639,109,140,8,24,12.2569,36/36,33/36,22/36,19/36
+ablation_single_openloop,144,21,0.1458,21,73,86,30,3.6979,7/36,3/36,8/36,3/36
+iter0_closed_loop_imitation,144,109,0.7569,106,138,6,24,12.1267,36/36,31/36,24/36,18/36
+iter1_sg_localq_conservative,144,113,0.7847,110,141,4,24,12.5,35/36,33/36,28/36,17/36
+iter2_sg_localq_balanced,144,120,0.8333,116,143,3,20,13.099,36/36,33/36,30/36,21/36
+iter3_sg_localq_sharp,144,119,0.8264,115,143,5,19,13.0208,35/36,34/36,31/36,19/36

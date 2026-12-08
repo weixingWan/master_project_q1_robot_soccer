@@ -1,0 +1,85 @@
+{
+  "format": "q1_neural_kicking_v1",
+  "task": "football-kicking",
+  "evaluator_protocol": "q1-course-evaluation-v3",
+  "upstream_evaluator_commit": "2fe66a5867559ad4799e2fab62c4d0431354c37a",
+  "teacher_weights_used_in_student": false,
+  "architecture": {
+    "value_net": {
+      "class": "SkillValueNet (Residual MLP)",
+      "input_dim": 14,
+      "features": [
+        "theta",
+        "sin(theta)",
+        "cos(theta)",
+        "sin(2*theta)",
+        "cos(2*theta)",
+        "sin(3*theta)",
+        "cos(3*theta)",
+        "sin(4*theta)",
+        "cos(4*theta)",
+        "world_gx",
+        "world_gy",
+        "dist",
+        "cos(yaw)",
+        "sin(yaw)"
+      ],
+      "hidden_dim": 320,
+      "num_options": 2086
+    },
+    "actor": {
+      "class": "ClosedLoopFeedbackActor",
+      "num_heads": 6,
+      "history_offsets": [0, 1, 2, 4, 7, 12, 20, 32, 49],
+      "proprio_encoder": [711, 384, 256],
+      "reference_encoder": [32, 224, 128],
+      "live_residual_encoder": [10, 96, 64],
+      "decoder": [448, 384, 256, 22],
+      "actor_use_residual": [false, false, false, false, false, true],
+      "actor_recovery_frames": [0, 0, 0, 0, 30, 0]
+    },
+    "validated_skill_bank": {
+      "total_skills": 121,
+      "base_skills": 81,
+      "flight_screened_unlocked_skills": 40,
+      "min_flight_validity": 0.72,
+      "by_distance": {
+        "0.4m": 16,
+        "0.8m": 31,
+        "1.5m": 40,
+        "3.0m": 34
+      }
+    }
+  },
+  "training": {
+    "closed_loop_actor": {
+      "init": "random_normal_kaiming",
+      "offline_steps": 11000,
+      "offline_batch_size": 512,
+      "offline_lr": 0.00055,
+      "active_dagger_episodes": 216,
+      "dagger_roll_in_schedule": [0.25, 0.55, 0.8],
+      "dagger_fit_steps": 4800,
+      "dagger_lr": 0.00012
+    },
+    "sg_awpo_local_q_critic": {
+      "dense_distillation_states": 7004,
+      "minibatch_size": 512,
+      "distillation_steps": 3200,
+      "distillation_lr": 0.003,
+      "weight_decay": 0.00015,
+      "kernel_bandwidth_deg": 1.75,
+      "kernel_bandwidth_dist_m": 0.045,
+      "strike_geometry_reward": "10*verified_success + 5*progress + 1.5*first_contact_goal + 1.0*aim_speed_margin - 2.2*fall - 0.3*multi_touch"
+    }
+  },
+  "seed_partitions": {
+    "offline_demonstrations": "6700000..6701151",
+    "active_dagger_rollouts": "40500000..40600215",
+    "sg_awpo_rl_exploration": "41000000..41004119",
+    "dense_distillation_grid": "42000000..42005999",
+    "independent_validation_panel_a": "51000000..51000071",
+    "independent_validation_panel_b": "52000000..52000071",
+    "official_evaluation_frozen": "20261103..20261142"
+  }
+}
