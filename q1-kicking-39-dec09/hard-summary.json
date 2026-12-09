@@ -1,0 +1,18 @@
+{
+  "fitted": {
+    "episodes": 12,
+    "goals": 0,
+    "touches": 4,
+    "before_touch_falls": 6,
+    "falls": 9,
+    "score": 1.25
+  },
+  "trained": {
+    "episodes": 12,
+    "goals": 3,
+    "touches": 10,
+    "before_touch_falls": 2,
+    "falls": 4,
+    "score": 5.833333333333333
+  }
+}
