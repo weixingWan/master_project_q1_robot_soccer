@@ -1,0 +1,27 @@
+{
+  "teacher_demo_weights_used": false,
+  "base_checkpoint": "q1-kicking-39-dec09/approach.pt",
+  "base_checkpoint_sha256": "69ce777e3c7dfe2ad0793dbbe2637a163af6d736159819ac22b2d3694ce297f6",
+  "models": {
+    "v4_conservative.pt": {
+      "actors_identical_to_approach_39of40": true,
+      "value_net_identical_to_approach_39of40": true,
+      "compliant": true
+    },
+    "v4_balanced.pt": {
+      "actors_identical_to_approach_39of40": true,
+      "value_net_identical_to_approach_39of40": true,
+      "compliant": true
+    },
+    "v4_sharp.pt": {
+      "actors_identical_to_approach_39of40": true,
+      "value_net_identical_to_approach_39of40": true,
+      "compliant": true
+    },
+    "best.pt": {
+      "actors_identical_to_approach_39of40": true,
+      "value_net_identical_to_approach_39of40": true,
+      "compliant": true
+    }
+  }
+}

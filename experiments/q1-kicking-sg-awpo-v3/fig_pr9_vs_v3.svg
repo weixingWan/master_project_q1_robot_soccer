@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" width="960" height="410" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <style>
+      .title { font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 12px; fill: #475569; }
+      .panel-title { font-size: 13.5px; font-weight: 700; fill: #1e293b; }
+      .axis { stroke: #cbd5e1; stroke-width: 1; }
+      .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; }
+      .tick { font-size: 11px; fill: #64748b; }
+      .cat { font-size: 11.5px; font-weight: 600; fill: #334155; }
+      .val { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .val-pos { font-size: 10.5px; font-weight: 700; fill: #059669; }
+      .legend { font-size: 11.5px; fill: #334155; }
+      .badge-bg { fill: #ecfdf5; stroke: #10b981; stroke-width: 1; }
+      .badge-txt { font-size: 11px; font-weight: 700; fill: #047857; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="960" height="410" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="28" y="34" class="title">Q1 Robot Soccer Kicking: PR #9 Baseline vs. Pure-Neural v3 (3.0m SG-AWPO)</text>
+  <text x="28" y="54" class="subtitle">Zero changes to student_policy.py · Zero teacher weight collisions · Dual official 40-ep SHA-256 identical</text>
+
+  <!-- Legend -->
+  <rect x="650" y="22" width="12" height="12" rx="2" fill="#94a3b8"/>
+  <text x="668" y="32" class="legend">PR #9 (36/40, 13.69/15)</text>
+  <rect x="815" y="22" width="12" height="12" rx="2" fill="#2563eb"/>
+  <text x="833" y="32" class="legend">v3 (37/40, 14.16/15)</text>
+
+  <!-- ================= LEFT PANEL: Official 40-ep Per-Distance Goal Rate ================= -->
+  <rect x="24" y="72" width="444" height="316" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="42" y="98" class="panel-title">Official 40-Episode Goal Rate by Distance</text>
+  <rect x="304" y="83" width="148" height="22" rx="11" class="badge-bg"/>
+  <text x="378" y="98" text-anchor="middle" class="badge-txt">40/40 Effective Kicks</text>
+
+  <!-- Y gridlines (0% to 100%, y=320 down to y=140, height=180) -->
+  <line x1="72" y1="320" x2="446" y2="320" class="axis"/>
+  <line x1="72" y1="275" x2="446" y2="275" class="grid"/>
+  <line x1="72" y1="230" x2="446" y2="230" class="grid"/>
+  <line x1="72" y1="185" x2="446" y2="185" class="grid"/>
+  <line x1="72" y1="140" x2="446" y2="140" class="grid"/>
+  <text x="64" y="324" text-anchor="end" class="tick">0%</text>
+  <text x="64" y="279" text-anchor="end" class="tick">25%</text>
+  <text x="64" y="234" text-anchor="end" class="tick">50%</text>
+  <text x="64" y="189" text-anchor="end" class="tick">75%</text>
+  <text x="64" y="144" text-anchor="end" class="tick">100%</text>
+
+  <!-- 0.4m: 100% vs 100% -->
+  <rect x="92" y="140" width="28" height="180" rx="3" fill="#94a3b8"/>
+  <rect x="124" y="140" width="28" height="180" rx="3" fill="#2563eb"/>
+  <text x="122" y="133" text-anchor="middle" class="val">12/12</text>
+  <text x="122" y="340" text-anchor="middle" class="cat">0.4 m</text>
+
+  <!-- 0.8m: 100% vs 100% -->
+  <rect x="184" y="140" width="28" height="180" rx="3" fill="#94a3b8"/>
+  <rect x="216" y="140" width="28" height="180" rx="3" fill="#2563eb"/>
+  <text x="214" y="133" text-anchor="middle" class="val">12/12</text>
+  <text x="214" y="340" text-anchor="middle" class="cat">0.8 m</text>
+
+  <!-- 1.5m: 100% vs 100% -->
+  <rect x="276" y="140" width="28" height="180" rx="3" fill="#94a3b8"/>
+  <rect x="308" y="140" width="28" height="180" rx="3" fill="#2563eb"/>
+  <text x="306" y="133" text-anchor="middle" class="val">10/10</text>
+  <text x="306" y="340" text-anchor="middle" class="cat">1.5 m</text>
+
+  <!-- 3.0m: 33.3% (60px) vs 50.0% (90px) -->
+  <rect x="368" y="260" width="28" height="60" rx="3" fill="#94a3b8"/>
+  <text x="382" y="253" text-anchor="middle" class="tick">2/6</text>
+  <rect x="400" y="230" width="28" height="90" rx="3" fill="#2563eb"/>
+  <text x="414" y="223" text-anchor="middle" class="val">3/6</text>
+  <text x="414" y="209" text-anchor="middle" class="val-pos">+16.7%</text>
+  <text x="398" y="340" text-anchor="middle" class="cat">3.0 m</text>
+
+  <text x="246" y="370" text-anchor="middle" class="subtitle">Score: 13.6875 -> 14.15625 / 15 (+0.46875) · Falls: 2 -> 1 · Rescued ep 22</text>
+
+  <!-- ================= RIGHT PANEL: Independent Unseen 216-ep Generalization ================= -->
+  <rect x="492" y="72" width="444" height="316" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="510" y="98" class="panel-title">Independent Unseen Validation (216 Episodes, 60s)</text>
+  <rect x="780" y="83" width="140" height="22" rx="11" class="badge-bg"/>
+  <text x="850" y="98" text-anchor="middle" class="badge-txt">3.0m Unseen +10 Goals</text>
+
+  <!-- Y gridlines (0% to 100%, y=320 down to y=140, height=180) -->
+  <line x1="540" y1="320" x2="914" y2="320" class="axis"/>
+  <line x1="540" y1="275" x2="914" y2="275" class="grid"/>
+  <line x1="540" y1="230" x2="914" y2="230" class="grid"/>
+  <line x1="540" y1="185" x2="914" y2="185" class="grid"/>
+  <line x1="540" y1="140" x2="914" y2="140" class="grid"/>
+  <text x="532" y="324" text-anchor="end" class="tick">0%</text>
+  <text x="532" y="279" text-anchor="end" class="tick">25%</text>
+  <text x="532" y="234" text-anchor="end" class="tick">50%</text>
+  <text x="532" y="189" text-anchor="end" class="tick">75%</text>
+  <text x="532" y="144" text-anchor="end" class="tick">100%</text>
+
+  <!-- Val144 Overall: 83.3% (150px) vs 86.1% (155px) -->
+  <rect x="576" y="170" width="32" height="150" rx="3" fill="#94a3b8"/>
+  <text x="592" y="163" text-anchor="middle" class="tick">120/144</text>
+  <rect x="614" y="165" width="32" height="155" rx="3" fill="#2563eb"/>
+  <text x="630" y="158" text-anchor="middle" class="val">124/144</text>
+  <text x="630" y="144" text-anchor="middle" class="val-pos">+4 net</text>
+  <text x="611" y="340" text-anchor="middle" class="cat">Val-144 All</text>
+
+  <!-- Val144 3.0m slice: 58.3% (105px) vs 66.7% (120px) -->
+  <rect x="698" y="215" width="32" height="105" rx="3" fill="#94a3b8"/>
+  <text x="714" y="208" text-anchor="middle" class="tick">21/36</text>
+  <rect x="736" y="200" width="32" height="120" rx="3" fill="#2563eb"/>
+  <text x="752" y="193" text-anchor="middle" class="val">24/36</text>
+  <text x="752" y="179" text-anchor="middle" class="val-pos">+8.3%</text>
+  <text x="733" y="340" text-anchor="middle" class="cat">Val-144 (3.0m)</text>
+
+  <!-- Extra 3.0m 72-ep Stress Panel: 33.3% (60px) vs 47.2% (85px) -->
+  <rect x="820" y="260" width="32" height="60" rx="3" fill="#94a3b8"/>
+  <text x="836" y="253" text-anchor="middle" class="tick">24/72</text>
+  <rect x="858" y="235" width="32" height="85" rx="3" fill="#2563eb"/>
+  <text x="874" y="228" text-anchor="middle" class="val">34/72</text>
+  <text x="874" y="214" text-anchor="middle" class="val-pos">+13.9%</text>
+  <text x="855" y="340" text-anchor="middle" class="cat">Extra 3.0m (72)</text>
+
+  <text x="714" y="370" text-anchor="middle" class="subtitle">Extra 3.0m Score: 6.91 -> 8.84 / 15 (+1.93) · Falls: 12 -> 9</text>
+</svg>

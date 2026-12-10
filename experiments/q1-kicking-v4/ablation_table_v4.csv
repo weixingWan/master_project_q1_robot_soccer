@@ -1,0 +1,5 @@
+model,valL22_goals,valL22_score,valL22_falls,val144_goals,val144_score,extra3m72_goals,extra3m72_score
+approach_39of40,15/24,10.5729,2,115/144,12.7344,27/72,7.5347
+v4_conservative,17/24,11.7188,2,115/144,12.7344,28/72,7.7257
+v4_balanced,15/24,10.7812,3,-,-,-,-
+v4_sharp,13/24,9.8438,4,-,-,-,-
