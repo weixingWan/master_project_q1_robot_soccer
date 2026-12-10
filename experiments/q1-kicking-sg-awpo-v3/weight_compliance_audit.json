@@ -1,0 +1,33 @@
+{
+  "teacher_demo_weights_used": false,
+  "checked_forbidden_sources": [],
+  "num_forbidden_tensors": 0,
+  "base_checkpoint": "experiments/q1-kicking-sg-awpo/best.pt",
+  "base_checkpoint_sha256": "c74838a490ffc6fbb35a8081719ae375485ba7f8afb7007fce4b1cb949c85b7f",
+  "models": {
+    "v3_conservative.pt": {
+      "audited_parameter_tensors": 140,
+      "teacher_weight_collisions": 0,
+      "actors_identical_to_audited_pr9": true,
+      "compliant": true
+    },
+    "v3_balanced.pt": {
+      "audited_parameter_tensors": 140,
+      "teacher_weight_collisions": 0,
+      "actors_identical_to_audited_pr9": true,
+      "compliant": true
+    },
+    "v3_sharp.pt": {
+      "audited_parameter_tensors": 140,
+      "teacher_weight_collisions": 0,
+      "actors_identical_to_audited_pr9": true,
+      "compliant": true
+    },
+    "best.pt": {
+      "audited_parameter_tensors": 140,
+      "teacher_weight_collisions": 0,
+      "actors_identical_to_audited_pr9": true,
+      "compliant": true
+    }
+  }
+}

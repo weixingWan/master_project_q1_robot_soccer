@@ -1,0 +1,246 @@
+{
+  "created_at": "2026-12-10T01:05:04+08:00",
+  "elapsed_s": 2264.62,
+  "selected_model": "v4_conservative",
+  "frozen_best_sha256": "5d9cf33293e65319a6010bea153c7963837afa5fbc1fa42a94bcc135f305427e",
+  "l22_validation_24": {
+    "approach_39of40": {
+      "label": "approach_39of40_ValL22_24",
+      "episodes": 24,
+      "goals": 15,
+      "goal_rate": 0.625,
+      "effective_kicks": 22,
+      "falls": 2,
+      "outs": 6,
+      "course_score": 10.5729,
+      "by_distance": {
+        "3.0": {
+          "episodes": 24,
+          "goals": 15,
+          "falls": 2,
+          "outs": 6,
+          "score": 10.5729
+        }
+      }
+    },
+    "v4_conservative": {
+      "label": "v4_conservative_ValL22_24",
+      "episodes": 24,
+      "goals": 17,
+      "goal_rate": 0.7083,
+      "effective_kicks": 24,
+      "falls": 2,
+      "outs": 5,
+      "course_score": 11.7188,
+      "by_distance": {
+        "3.0": {
+          "episodes": 24,
+          "goals": 17,
+          "falls": 2,
+          "outs": 5,
+          "score": 11.7188
+        }
+      }
+    },
+    "v4_balanced": {
+      "label": "v4_balanced_ValL22_24",
+      "episodes": 24,
+      "goals": 15,
+      "goal_rate": 0.625,
+      "effective_kicks": 24,
+      "falls": 3,
+      "outs": 6,
+      "course_score": 10.7812,
+      "by_distance": {
+        "3.0": {
+          "episodes": 24,
+          "goals": 15,
+          "falls": 3,
+          "outs": 6,
+          "score": 10.7812
+        }
+      }
+    },
+    "v4_sharp": {
+      "label": "v4_sharp_ValL22_24",
+      "episodes": 24,
+      "goals": 13,
+      "goal_rate": 0.5417,
+      "effective_kicks": 24,
+      "falls": 4,
+      "outs": 7,
+      "course_score": 9.8438,
+      "by_distance": {
+        "3.0": {
+          "episodes": 24,
+          "goals": 13,
+          "falls": 4,
+          "outs": 7,
+          "score": 9.8438
+        }
+      }
+    }
+  },
+  "validation_216": {
+    "approach_39of40": {
+      "combined_144": {
+        "label": "approach_39of40_Val144",
+        "episodes": 144,
+        "goals": 115,
+        "goal_rate": 0.7986,
+        "effective_kicks": 144,
+        "falls": 5,
+        "outs": 24,
+        "course_score": 12.7344,
+        "by_distance": {
+          "0.4": {
+            "episodes": 36,
+            "goals": 36,
+            "falls": 0,
+            "outs": 0,
+            "score": 15.0
+          },
+          "0.8": {
+            "episodes": 36,
+            "goals": 33,
+            "falls": 1,
+            "outs": 2,
+            "score": 14.0625
+          },
+          "1.5": {
+            "episodes": 36,
+            "goals": 30,
+            "falls": 1,
+            "outs": 5,
+            "score": 13.125
+          },
+          "3.0": {
+            "episodes": 36,
+            "goals": 16,
+            "falls": 3,
+            "outs": 17,
+            "score": 8.75
+          }
+        }
+      },
+      "extra_3m_72": {
+        "label": "approach_39of40_Extra3m72",
+        "episodes": 72,
+        "goals": 27,
+        "goal_rate": 0.375,
+        "effective_kicks": 61,
+        "falls": 10,
+        "outs": 31,
+        "course_score": 7.5347,
+        "by_distance": {
+          "3.0": {
+            "episodes": 72,
+            "goals": 27,
+            "falls": 10,
+            "outs": 31,
+            "score": 7.5347
+          }
+        }
+      }
+    },
+    "v4_conservative": {
+      "combined_144": {
+        "label": "v4_conservative_Val144",
+        "episodes": 144,
+        "goals": 115,
+        "goal_rate": 0.7986,
+        "effective_kicks": 144,
+        "falls": 5,
+        "outs": 24,
+        "course_score": 12.7344,
+        "by_distance": {
+          "0.4": {
+            "episodes": 36,
+            "goals": 36,
+            "falls": 0,
+            "outs": 0,
+            "score": 15.0
+          },
+          "0.8": {
+            "episodes": 36,
+            "goals": 33,
+            "falls": 1,
+            "outs": 2,
+            "score": 14.0625
+          },
+          "1.5": {
+            "episodes": 36,
+            "goals": 30,
+            "falls": 1,
+            "outs": 5,
+            "score": 13.125
+          },
+          "3.0": {
+            "episodes": 36,
+            "goals": 16,
+            "falls": 3,
+            "outs": 17,
+            "score": 8.75
+          }
+        }
+      },
+      "extra_3m_72": {
+        "label": "v4_conservative_Extra3m72",
+        "episodes": 72,
+        "goals": 28,
+        "goal_rate": 0.3889,
+        "effective_kicks": 61,
+        "falls": 9,
+        "outs": 31,
+        "course_score": 7.7257,
+        "by_distance": {
+          "3.0": {
+            "episodes": 72,
+            "goals": 28,
+            "falls": 9,
+            "outs": 31,
+            "score": 7.7257
+          }
+        }
+      }
+    }
+  },
+  "safe_l22_options": [
+    [
+      2,
+      16,
+      0,
+      4,
+      1
+    ],
+    [
+      2,
+      16,
+      0,
+      4,
+      0
+    ],
+    [
+      2,
+      16,
+      1,
+      0,
+      0
+    ],
+    [
+      3,
+      16,
+      2,
+      0,
+      1
+    ]
+  ],
+  "seed_isolation": {
+    "official_excluded": "20261103-20261142",
+    "stage1_screen_l22": "65000000+",
+    "stage2_refine_l22": "65100000+",
+    "val_l22_24": "66000000+",
+    "val_144": "51000000+ & 52000000+",
+    "val_3m_72": "53000000+"
+  }
+}
